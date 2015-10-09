@@ -1,8 +1,8 @@
-# Geliştirme Ortamının Kurulması
+# 1. Geliştirme Ortamının Kurulması
 ## SOAPUI Kurulumu
 ## Servis Alt Yapısının Hazırlanması
 ## Servislerin Çalıştırılması
-# CepBank Servisleri
+# 2.CepBank Servisleri
 ## ATM Şube Arama
 ## Bakiye sorgula
 ## Hareket listesi
@@ -21,7 +21,7 @@
 ## QR ile para Çekme
 
 
-# SanalPos Servisleri
+# 3. SanalPos Servisleri
 ## Satış
 ## Taksitli Satış
 ## Ön otorizasyon ve kapama
@@ -30,6 +30,6 @@
 ## Ödül Sorgu
 ## Ödül Kullanımı
 
-# Örnek Projeler
+# 4.Örnek Projeler
 ## Java Rest Client örneği
 ## JavaScript Rest Client Örneği
