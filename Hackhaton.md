@@ -211,8 +211,100 @@ Normal bir satış işlemine ek olarak, taksit bilgisinin InstallmentCnt alanın
 		</Transaction>
 	</GVPSRequest>
 ```
+
+Kapama, Ön otorizasyon yapılan bir işlemin kapamasının yapılabilmesi için kullanılan işlem tipidir. 
+
+"postauth" işlem tipi ile gönderimi yapılır. Kapaması yapılacak siparişin, orderID si ve kapama yapılacak tutarın yollanması zorunludur. Ön oto tutarının üstünde veya altında kapama işlemi yapılabilir. Bu durum için işyeri üzerindeki parametrelerin az ya da fazla kapamaya göre ayarlanması gereklidir.
+Cevap mesajı satış işlemi ile aynıdır.
+
+```xml
+	<GVPSRequest>
+		<Mode>TEST</Mode>
+		<Version>v0.1</Version>
+		<Terminal>
+			<ProvUserID>PROVAUT</ProvUserID>
+			<HashData>F17A6340B7FDCD1C02789542BDB69EF9381D0</HashData>
+			<UserID>DENE</UserID>
+			<ID>111995</ID>
+			<MerchantID>600218</MerchantID>
+		</Terminal>
+		<Customer>
+			<IPAddress>10.242.8.201</IPAddress>
+		</Customer>
+		<Order>
+			<OrderID>SIST2FE2A2B9F4834E43947704B5E1C806CB</OrderID>
+		</Order>
+		<Transaction>
+			<Type>postauth</Type>
+			<Amount>1000</Amount>
+			<CurrencyCode>949</CurrencyCode>
+			<OriginalRetrefNum>105811652549</OriginalRetrefNum>
+		</Transaction>
+	</GVPSRequest>
+```
+
 ## İptal
+İptal ve iade işlemlerinde provuserID alanında PROVRFN kullanıcısı bulunmalıdır. 
+İptal işlemi için işlem tipi “void” olarak gönderilmelidir.  
+OrderID alanında iptali yapılacak siparişin numarasının gönderilmesi gerekmektedir. 
+OrijinalRetrefnum alanında iptal edilecek işlemin numarası yollanmalıdır.
+Cevap mesajı satış işlemi ile aynıdır. 
+
+```xml
+	<GVPSRequest>
+		<Mode>TEST</Mode>
+		<Version>v0.1</Version>
+		<Terminal>
+			<ProvUserID>PROVRFN</ProvUserID>
+			<HashData>BDD59AA5748B84A2BB4DD15DB679CA84B5825</HashData>
+			<UserID>DENE</UserID>
+			<ID>111995</ID>
+			<MerchantID>600218</MerchantID>
+		</Terminal>
+		<Customer>
+			<IPAddress>10.242.8.201</IPAddress>
+		</Customer>
+		<Order>
+			<OrderID>SIST3EFD6B23364E41B0AE7174EEDAF34D</OrderID>
+		</Order>
+		<Transaction>
+			<Type>void</Type>
+			<OriginalRetrefNum>105810652541</OriginalRetrefNum>
+		</Transaction>
+	</GVPSRequest>
+```
 ## İade
+İptal ve iade işlemlerinde provuserID alanında PROVRFN kullanıcısı bulunmalıdır. 
+iadel işlemi için işlem tipi “refund” olarak gönderilmelidir.  
+OrderID alanında iadesi yapılacak siparişin numarasının gönderilmesi gerekmektedir. 
+Amount alanında yaspılan iade tutarı gönderilir. İade tutarı işlem tutarında yüksek bir tutar olamaz. 
+
+Cevap mesajı satış işlemi ile aynıdır. 
+
+```xml
+	<GVPSRequest>
+		<Mode>TEST</Mode>
+		<Version>v0.1</Version>
+		<Terminal>
+			<ProvUserID>PROVRFN</ProvUserID>
+			<HashData>DDF0D55F4666E1EF4746E25AABE19F77C3CE4</HashData>
+			<UserID>DENE</UserID>
+			<ID>111995</ID>
+			<MerchantID>600218</MerchantID>
+		</Terminal>
+		<Customer>
+			<IPAddress>10.242.8.201</IPAddress>
+		</Customer>
+		<Order>
+			<OrderID>SIST3EFD6B2D53364E41B0AE7174EEDAF34D</OrderID>
+		</Order>
+		<Transaction>
+			<Type>refund</Type>
+			<Amount>1001</Amount>
+			<CurrencyCode>949</CurrencyCode>
+		</Transaction>
+	</GVPSRequest>
+```
 ## Ödül Sorgu
 ## Ödül Kullanımı
 
