@@ -353,4 +353,9 @@ Satış işlemine ek olarak , ödül kullanımı yapılacak ise, kullanılacak �
 
 # 4.Örnek Projeler
 ## Java Rest Client örneği
+
+[rest-client-sample.rar](https://github.com/TGarantiBank/Hackhaton/blob/master/rest-client-sample.rar)
+
 ## JavaScript Rest Client Örneği
+
+[rest-client-web-sample.rar](https://github.com/TGarantiBank/Hackhaton/blob/master/rest-client-web-sample.rar)
