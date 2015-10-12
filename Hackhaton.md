@@ -32,6 +32,46 @@ Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştı
 
 # 3. SanalPos Servisleri
 ## Satış
+Satış; işlem tutarının karta peşin veya gönderilen taksit satısına bölünerek borç geçilmesini sağlayan provizyon işlemidir. 
+
+İşlem tipinin "sales" olarak gelmesi gerekmektedir.  
+Tutar alanında işlem tutarı kuruş ayracı olmadan gönderilir (örn : 1100 gönderilirse 11.00 TL dir. ). 
+Kur alanında işlem yapılacak kur bilgisinini gönderilmesi gerekmektedir.  
+Kart bilgisi alanında işlem yapılan kart datasının gönderilmesi gerekmektedir. 
+MotoInd alanında ecommerce işlem ise “N” mail order  işlem ise “Y” gönderilmelidir. 
+(mail order ; kart sahibinin bulunmadığı ortamda kart bilgilerinin kart sahibi dışında bir kişi tarafından girilerek yapılan işlem türüdür. )
+
+**İstek Mesajı**
+
+```xml
+        <GVPSRequest>
+	    <Mode>TEST</Mode>
+	    <ChannelCode>S</ChannelCode>
+	    <Version>v0.1</Version>
+	    <Terminal>
+		    <ProvUserID>PROVAUT</ProvUserID>
+		    <HashData>D39B6417E0387F90F261D93805FA84F6CB3F9B</HashData>
+		    <UserID>DENE</UserID>
+		    <ID>111995</ID>
+		    <MerchantID>600218</MerchantID>
+	    </Terminal>
+	    <Customer>
+		    <IPAddress>10.242.8.201</IPAddress>
+		    <EmailAddress>default@none.mail</EmailAddress>
+	    </Customer>
+	    <Card>
+		    <Number>467293******8011</Number>
+		    <ExpireDate>1212</ExpireDate>
+		    <CVV2></CVV2>
+	    </Card>
+	    <Transaction>
+		    <Type>sales</Type>
+		    <Amount>1100</Amount>
+		    <CurrencyCode>949</CurrencyCode>
+		    <MotoInd>N</MotoInd>
+	    </Transaction>
+    </GVPSRequest>
+```
 ## Taksitli Satış
 ## Ön otorizasyon ve kapama
 ## İptal
