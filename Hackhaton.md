@@ -305,7 +305,7 @@ Cevap mesajı satış işlemi ile aynıdır.
 		</Transaction>
 	</GVPSRequest>
 ```
-## Ödül Sorgu
+## Ödül Sorgu ve Ödül Kullanımı
 
 Satış işlemine ek olarak , ödül kullanımı yapılacak ise, kullanılacak ödül bilgisi rewardlist tagında gönderilir. Bonus kullanım işleminde ödül tipi bilgisi BNS olacaktır. Ödül tutarı , işlem tutarı gibi kuruş ayrımı olmadan gönderilir.  Cevap mesajı satış işlemi ile aynıdır.
 
@@ -349,7 +349,7 @@ Satış işlemine ek olarak , ödül kullanımı yapılacak ise, kullanılacak �
 		</Transaction>
 	</GVPSRequest>
 ```
-## Ödül Kullanımı
+
 
 # 4.Örnek Projeler
 ## Java Rest Client örneği
