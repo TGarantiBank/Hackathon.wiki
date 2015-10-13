@@ -16,7 +16,8 @@ Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracıl�
 
 Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştırma işlemi Windows için SoapUI'ın kurulduğu klasör içerisinde yer alan _bin_ klasörü altındaki _SoapUI.exe_ dosyasının çalıştırılması şeklinde yapılmaktadır.
 
-## Servislerin Çalıştırılması
+## Servislerin SoapUI Uygulamasına Import Edilmesi
+
 Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir.  İlgili projeleri çalıştırabilmek için  [GitHub Ana Sayfa](https://github.com/TGarantiBank/Hackhaton)'dan _Download Zip_ düğmesine tıklayalım. 
 
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/project-download.PNG)
@@ -36,7 +37,23 @@ Projenin yukarıdaki gibi açıldığını göreceksiniz. Bu proje Garanti Banka
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/proje_import_sonrasi.PNG)
 
 Yukarıda yaptığınız adımları tekrarlayarak bu defa da _garanti-sanalpos.xml_ projesini açın. Bu proje de Garanti Banka'sının sağladığı Sanal Pos servislerinin simülasyonunu içermektedir.
+
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/proje_import_sonrasi.PNG)
+
+## Servislerin Çalıştırılması
+
+Yukarıda SoapUI uygulamasına import ettiğimiz projeleri localhost sunucusu üzerinden çalıştırıyor olacağız. 
+Cep Bank servisleri 8888 portundan, sanal pos servisleri ise 9999 portundan hizmet verecektir. 
+
+Servisleri çalıştırabilmek için projenin üzerinde sağ tuşla tıkladığınızda açılan pop-up pencereden _restart_ düğmesine tıklayın. 
+
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/start_cep_bank.png)
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/start_sanalpos.png)
+
+Servislerin 8888 ve 9999 portlarından hizmet vermeye başladığını göreceksiniz:
+
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/cepbank-started.PNG)
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/sanalpos-started.PNG)
 
 # 2.CepBank Servisleri
 ## ATM Şube Arama
