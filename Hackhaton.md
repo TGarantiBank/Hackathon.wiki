@@ -3,8 +3,9 @@
 
 SoapUI çok yaygın kullanımı olan,  ücretsiz bir fonksiyonel test etme aracıdır. Özellikle API testlerinde kullanılmaktadır. SoapUI SOAP, REST, HTTP, JMS, AMF ve JDBC gibi çok çeşitli platformları desteklemektedir. 
 SoapUI kolay kullanımlı grafik arayüzü sayesinde ileri düzey testleri çok hızlı yaratmanızı imkan tanımaktadır.
+[http://www.soapui.org/](http://www.soapui.org/) web sitesinden SoapUI hakkında detaylı bilgilere ulaşabilirsiniz.
 
-## SOAPUI Uygulamasının Kurulması
+## SoapUI Uygulamasının Kurulması
 Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracılığı ile simüle edilmektedir. Bu nedenle kod geliştirmeye başlamadan önce SOAPUI'ın bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
 
 Öncelikle [http://www.soapui.org/](http://www.soapui.org/) adresine gidin ve **Downloads** linkine tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
@@ -15,9 +16,14 @@ Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracıl�
 
 Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştırma işlemi Windows için SoapUI'ın kurulduğu klasör içerisinde yer alan _bin_ klasörü altındaki _SoapUI.exe_ dosyasının çalıştırılması şeklinde yapılmaktadır.
 
-## Servis Alt Yapısının Hazırlanması
-
 ## Servislerin Çalıştırılması
+Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir.  İlgili kodlamayı indirebilmek için  [Ana Sayfa](https://github.com/TGarantiBank/Hackhaton)'dan _Download Zip_ düğmesine tıklayalım. 
+
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/project-download.PNG)
+
+Projenin tüm alt klasörleri ve dokümanları ile birlikte bir zip dosyası olarak bilgisayarınıza indirildiğini göreceksiniz. Bu zip dosyasını diskinizde uygun bir yere açın.
+
+
 # 2.CepBank Servisleri
 ## ATM Şube Arama
 ## Bakiye sorgula
