@@ -57,6 +57,22 @@ Servislerin 8888 ve 9999 portlarından hizmet vermeye başladığını göreceks
 
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/sanalpos-started.PNG)
 
+## Servislerin Test Edilmesi
+
+Local sunucuda çalıştırdığınız servisleri deneyebilmeniz için SoapUI kullanılabileceği gibi tarayıcılara eklenti olarak yüklenebilen _Rest Client_ uygulamaları da kullanılabilir. _Google Chrome_ üzerine yüklenebilen _Advanced Rest Client_ eklentisi buna bir örnektir.
+
+Servislerin tamamı _HTTP POST_ ile çalışmaktadır. 
+Aşağıdaki ekranlarda bir servise _Advanced Rest Client_ eklentisi üzerinden istek gönderilmesini ve gelen cevabı görmektesiniz:
+
+**Request:**
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/restclient_request_sample.png)
+
+**Response:**
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/restclient_response_sample.png)
+
+
+
+
 # 2.CepBank Servisleri
 ## ATM Şube Arama
 ## Bakiye sorgula
