@@ -48,11 +48,13 @@ Cep Bank servisleri 8888 portundan, sanal pos servisleri ise 9999 portundan hizm
 Servisleri çalıştırabilmek için projenin üzerinde sağ tuşla tıkladığınızda açılan pop-up pencereden _restart_ düğmesine tıklayın. 
 
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/start_cep_bank.png)
+
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/start_sanalpos.png)
 
 Servislerin 8888 ve 9999 portlarından hizmet vermeye başladığını göreceksiniz:
 
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/cepbank-started.PNG)
+
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/sanalpos-started.PNG)
 
 # 2.CepBank Servisleri
