@@ -17,11 +17,21 @@ Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracıl�
 Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştırma işlemi Windows için SoapUI'ın kurulduğu klasör içerisinde yer alan _bin_ klasörü altındaki _SoapUI.exe_ dosyasının çalıştırılması şeklinde yapılmaktadır.
 
 ## Servislerin Çalıştırılması
-Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir.  İlgili kodlamayı indirebilmek için  [Ana Sayfa](https://github.com/TGarantiBank/Hackhaton)'dan _Download Zip_ düğmesine tıklayalım. 
+Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir.  İlgili projeleri çalıştırabilmek için  [GitHub Ana Sayfa](https://github.com/TGarantiBank/Hackhaton)'dan _Download Zip_ düğmesine tıklayalım. 
 
 ![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/project-download.PNG)
 
 Projenin tüm alt klasörleri ve dokümanları ile birlikte bir zip dosyası olarak bilgisayarınıza indirildiğini göreceksiniz. Bu zip dosyasını diskinizde uygun bir yere açın.
+
+SoapUI uygulamasını çalıştırın ve _File_ menüsünden _Import Project_ adımını seçin. 
+
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/project-import.png)
+
+Dosya seçme penceresi açılacaktır. Bu pencereden daha önce zip olarak indirip uygun bir yere açtığınız proje klasörüne gidin ve _Servisler_ alt klasöründen _garanti-cepbank.xml_ dosyasını seçin ve _Open_ düğmesine basın.
+
+============import-services.PNG
+
+
 
 
 # 2.CepBank Servisleri
