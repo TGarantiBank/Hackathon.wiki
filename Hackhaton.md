@@ -29,10 +29,14 @@ SoapUI uygulamasını çalıştırın ve _File_ menüsünden _Import Project_ ad
 
 Dosya seçme penceresi açılacaktır. Bu pencereden daha önce zip olarak indirip uygun bir yere açtığınız proje klasörüne gidin ve _Servisler_ alt klasöründen _garanti-cepbank.xml_ dosyasını seçin ve _Open_ düğmesine basın.
 
-============import-services.PNG
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/import-services.PNG)
 
+Projenin yukarıdaki gibi açıldığını göreceksiniz. Bu proje Garanti Bankası'nın CepBank için sağladığı servislerin simülasyonunu içermektedir. 
 
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/proje_import_sonrasi.PNG)
 
+Yukarıda yaptığınız adımları tekrarlayarak bu defa da _garanti-sanalpos.xml_ projesini açın. Bu proje de Garanti Banka'sının sağladığı Sanal Pos servislerinin simülasyonunu içermektedir.
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/proje_import_sonrasi.PNG)
 
 # 2.CepBank Servisleri
 ## ATM Şube Arama
