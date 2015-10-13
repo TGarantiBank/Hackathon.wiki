@@ -1,10 +1,17 @@
 # 1. Geliştirme Ortamı Hazırlıkları
+## SoapUI Nedir?
+
+SoapUI çok yaygın kullanımı olan,  ücretsiz bir fonksiyonel test etme aracıdır. Özellikle API testlerinde kullanılmaktadır. SoapUI SOAP, REST, HTTP, JMS, AMF ve JDBC gibi çok çeşitli platformları desteklemektedir. 
+SoapUI kolay kullanımlı grafik arayüzü sayesinde ileri düzey testleri çok hızlı yaratmanızı imkan tanımaktadır.
+
 ## SOAPUI Uygulamasının Kurulması
 Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracılığı ile simüle edilmektedir. Bu nedenle kod geliştirmeye başlamadan önce SOAPUI'ın bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
 
-Bu amaçla [http://www.soapui.org/](http://www.soapui.org/) adresine gidin ve **Downloads** linkine tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
+Öncelikle [http://www.soapui.org/](http://www.soapui.org/) adresine gidin ve **Downloads** linkine tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
 
-İndirme tamamlandığında indirilen dosyayı bilgisayarınıza kurun. Kurma işlemi Windows için indirilen exe dosyasının çalıştırılmasından ibaret olup herhangi bir başka ayar gerekmemektedir. Windows dışındaki diğer işletim sistemleri için kurulum işlemi farklılık gösterebilecektir. Bu konuda işletim sistemi dokümanlarına başvurmanız gerekmektedir.
+![](https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/soapui-download.PNG)
+
+İndirme tamamlandığında indirilen dosyayı bilgisayarınıza kurun. Kurma işlemi, Windows için indirilen exe dosyasının çalıştırılmasından ibaret olup herhangi bir başka ayar gerekmemektedir. Windows dışındaki diğer işletim sistemleri için kurulum işlemi farklılık gösterebilecektir. Bu konuda işletim sistemi dokümanlarına başvurmanız gerekmektedir.
 
 Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştırma işlemi Windows için SoapUI'ın kurulduğu klasör içerisinde yer alan _bin_ klasörü altındaki _SoapUI.exe_ dosyasının çalıştırılması şeklinde yapılmaktadır.
 
