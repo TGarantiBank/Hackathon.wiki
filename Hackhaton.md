@@ -75,21 +75,829 @@ Aşağıdaki ekranlarda bir servise _Advanced Rest Client_ eklentisi üzerinden 
 
 # 2.CepBank Servisleri
 ## ATM Şube Arama
+**URL**
+
+/cepbankMobile/getunitinfo.json
+
+**İstek Mesajı**
+
+```json 
+
+{
+    "unitType": "C",
+    "latitude": 36.599104891017426,
+    "longitude": 30.561593821958457,
+    "distance": 2
+}
+```
+**Başarılı İşlem Cevabı**
+```json
+
+{
+    "unitList": [
+        {
+            "code": "01317CRS001",
+            "name": "KEMER BAĞLI ŞUBE         ",
+            "address": "ATATÜRK CADDESİ NO:18/A 07980                     ",
+            "city": "ANTALYA",
+            "town": "KEMER",
+            "model": "NCR BNAY       ",
+            "hasEnv": "H",
+            "hasCoin": "E",
+            "hasCashPayment": "E",
+            "hasUsd": "H",
+            "hasEur": "H",
+            "hasGbp": "H",
+            "latitude": "36.599308",
+            "longitude": "30.561323",
+            "openTime": 0,
+            "closeTime": 0,
+            "hasUsdCashPayment": "E",
+            "unitType": "atm",
+            "distance": 0.03
+        },
+        {
+            "code": 1317,
+            "name": "KEMER BAĞLI ŞUBE",
+            "type": "T",
+            "address1": "Atatürk Caddesi No: 18 / A 07980",
+            "address2": "",
+            "address3": "",
+            "zipCode": 7980,
+            "areaCode": 242,
+            "telephone": "8143398",
+            "fax": "8143506",
+            "cityCode": "007",
+            "townCode": "00014",
+            "cityName": "ANTALYA        ",
+            "townName": "KEMER",
+            "latitude": "36.600335337588",
+            "longitude": "30.560574531555",
+            "openAfternoon": "H",
+            "afternoonHours": "(12:30-13:30)",
+            "unitType": "branch",
+            "distance": 0.16
+        },
+        {
+            "code": "00904CRS056",
+            "name": "KEMER MARİNA             ",
+            "address": "KEMER YAT LİMANI LİMAN CADDESİ                    ",
+            "city": "ANTALYA",
+            "town": "KEMER",
+            "model": "NCR BNAY       ",
+            "hasEnv": "H",
+            "hasCoin": "E",
+            "hasCashPayment": "E",
+            "hasUsd": "E",
+            "hasEur": "E",
+            "hasGbp": "H",
+            "latitude": "36.599775",
+            "longitude": "30.563361",
+            "openTime": 0,
+            "closeTime": 0,
+            "hasUsdCashPayment": "N",
+            "unitType": "atm",
+            "distance": 0.17
+        }
+    ],
+    "returnMessage": "OK",
+    "returnCode": 0
+}
+
+```
+
 ## Bakiye sorgula
+
+**URL**
+
+/cepbankMobile/inquiryBalance.json   
+
+**İstek Mesajı**
+
+```json
+
+{
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-10.25.50.192",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt token",
+    "deviceName": "iPhone5,2",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android device id",
+    "pin": "****",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+
+```json 
+{
+    "phoneNumber": "5555555555",
+    "balance": 6.71,
+    "availableBalance": 656.71,
+    "deviceId": "apple or android device id",
+    "returnMessage": "CepBank hesap ELMA bakiyesi 6,71 TL ,Avans Hesap limiti 650,00 TL ,toplam kullanilabilir bakiyesi 656,71 TL 'dir.",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
 ## Hareket listesi
+**URL**
+
+/cepbankMobile/getActivities.json
+
+**İstek Mesajı**
+```json
+{
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-13.31.39.944",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt token",
+    "deviceName": "iPhone5,2",
+    "listType": "C",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android device id",
+    "pin": "****",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "activityList": [
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "8848686",
+            "date": "24/08/2015 13:30",
+            "trnAmnt": 7,
+            "trnsType": "S",
+            "trnsName": "Para İsteme",
+            "status": "I",
+            "tst": "2015-08-24-13.30.31.567589",
+            "targetNo": "7775555555",
+            "cflg": "Y"
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "6225612",
+            "date": "18/08/2015 14:59",
+            "trnAmnt": 2,
+            "trnsType": "S",
+            "trnsName": "Para İsteme",
+            "status": "I",
+            "tst": "2015-08-18-14.59.34.221923",
+            "targetNo": "444555555",
+            "cflg": "Y"
+        },                
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "0128576",
+            "date": "28/07/2015 14:01",
+            "trnAmnt": 2,
+            "trnsType": "S",
+            "trnsName": "Para İsteme",
+            "status": "I",
+            "tst": "2015-07-28-14.01.23.500704",
+            "targetNo": "6665555555",
+            "cflg": "Y"
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "1067431",
+            "date": "28/07/2015 14:00",
+            "trnAmnt": 2,
+            "trnsType": "S",
+            "trnsName": "Para İsteme",
+            "status": "I",
+            "tst": "2015-07-28-14.00.57.783140",
+            "targetNo": "2225555555",
+            "cflg": "Y"
+        }       
+    ],
+    "deviceId": "apple or android device id",
+    "returnMessage": "",
+    "statusCode": 0,
+    "channel": null
+}  
+```
 ## Kart borcu Ödeme
+
+**URL**
+
+/cepbankMobile/cardPayment.json 
+
+**İstek Mesajı**
+```json
+{
+    "applicationName": "CepBank",
+    "cardNum": "5555555555555555",
+    "timestamp": "2015-08-24-10.30.19.936",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "tranAmount": 2,
+    "operatingSystemType": "IOS",
+    "deviceName": "iPhone5,2",
+    "deviceToken": "unique gt id",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android id",
+    "pin": "****",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "phoneNumber": "1115555555",
+    "cardNum": "5555555555555555",
+    "tranAmount": 2,
+    "deviceId": "apple or android id",
+    "returnMessage": "",
+    "statusCode": 0,
+    "channel": null
+}
+```
 ## Para gönder
+
+**URL**
+
+/cepbankMobile/sendMoneyToPhone.json
+
+**İstek Mesajı**
+```json
+{
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-14.11.02.333",
+    "targetPhoneNum": "4444653926",
+    "msisdnToken": "",
+    "tranAmount": 6,
+    "operatingSystemType": "IOS",
+    "deviceName": "iPhone5,2",
+    "deviceToken": "unique gt id",
+    "crackFlag": "N",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android id",
+    "pin": "****",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+res:
+{
+    "phoneNumber": "1115555555",
+    "targetPhoneNum": "4445555555",
+    "tranAmount": 6,
+    "deviceId": "apple or android id",
+    "returnMessage": "Sayın müşterimiz, 4445555555 nolu cep telefonuna hesabınızdan 6,00 TL gönderilmiştir. İşlem referansınız:1111111",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
 ## Para gönder iptal
+
+**URL**
+
+/cepbankMobile/cancelSentMoney.json
+
+**İstek Mesajı**
+```json
+{
+    "referenceNum": "1111111",
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-14.11.59.009",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt id",
+    "deviceName": "iPhone5,2",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "android or apple id",
+    "pin": "****",
+    "cancelPhoneNum": "5426476212",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+res:{
+    "cancelPhoneNumber": "1115555555",
+    "referenceNum": "1111111",
+    "phoneNumber": "1115555555",
+    "deviceId": "android or apple id",
+    "returnMessage": "CepBank işleminiz iptal edilmiştir. İşlem tutarı ve işlem ücreti CepBank hesabınıza iade edilmiştir.",    
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
 ## Para isteme
+**URL**
+
+/cepbankMobile/requestMoney.json
+
+**İstek Mesajı**
+```json
+{
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-10.27.25.438",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt id",
+    "deviceName": "iPhone5,2",
+    "requestInfo": {
+        "tarPhone": "8885555555",
+        "tranAmnt": 4
+    },
+    "userPhoneNum": "",
+    "deviceId": "apple or android id",
+    "hashKey": "for security",
+    "requestType": "Para",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "requestType": "Para",
+    "requestInfo": {
+        "tarPhone": "8885555555",
+        "refNum": "1111111",
+        "tranAmnt": 4,
+        "stat": null
+    },
+    "phoneNumber": "1115555555",
+    "deviceId": "apple or android id",
+    "returnMessage": "",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
+
 ## Para isteme onay
+**URL**
+
+/cepbankMobile/confirmRequestedMoney.json
+
+**İstek Mesajı**
+```json
+{
+    "referenceNum": "1111111",
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-14.15.58.419",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt id",
+    "deviceName": "iPhone5,2",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple of android id",
+    "pin": "****",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "referenceNum": "1111111",
+    "phoneNumber": "1115555555",
+    "deviceId": "apple of android id",
+    "returnMessage": "<b>(530) 555 5555</b> nolu cep telefonuna hesabınızdan <b>9,00 TL </b> gönderilmiştir. İşlem referansınız <b>1111111</b>.",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
+
 ## Para isteme iptal
+**URL**
+
+/cepbankMobile/cancelRequestedMoney.json 
+
+**İstek Mesajı**
+```json
+{
+    "referenceNum": "1111111",
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-13.31.39.493",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt id",
+    "deviceName": "iPhone5,2",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android id",
+    "pin": "****",
+    "cancelPhoneNum": "1115555555",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "cancelPhoneNumber": "1115555555",
+    "referenceNum": "1111111",
+    "phoneNumber": "1115555555",
+    "deviceId": "apple or android id",
+    "returnMessage": "<b>1115555555</b> telefon numarasından gelen para isteme talebi iptal edilmiştir.",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
+
 ## TL yükleme
-## Atm Şube arama
+**URL**
+
+/cepbankMobile/gsmTLTopUpFromAccount.json
+
+**İstek Mesajı**
+```json
+{
+    "applicationName": "CepBank",
+    "targetOperator": "T",
+    "timestamp": "2015-08-24-10.28.01.771",
+    "targetPhoneNum": "5353558584",
+    "msisdnToken": "",
+    "tranAmount": 30,
+    "operatingSystemType": "IOS",
+    "deviceName": "iPhone5,2",
+    "deviceToken": "unique gt id",
+    "crackFlag": "N",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android id",
+    "pin": "****",
+    "operatingSystemName": "iPhone OS 9.0"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "phoneNumber": "1115555555",
+    "targetPhoneNum": "2225555555",
+    "targetOperator": "T",
+    "tranAmount": 30,
+    "deviceId": "apple or android id",
+    "returnMessage": "2225555555 nolu cep telefonuna 30TL yuklenmistir. Garanti Bankasi",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
 ## Kredi Lead
+**URL**
+/cepbankMobile/creditLead.json
+
+**İstek Mesajı**
+```json
+{
+    "nameText": "Mehmet",
+    "surnameText": "Yılmaz",
+    "mobilePhoneNum": 6474649,
+    "mobilePhoneAreaCode": 536,
+    "emailAddressText": "admin@hmail.com.tr",
+    "reason": "Evlilik"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+	"returnCode": "0000",
+    "explanationText": "Bilgileriniz Gönderilmiştir."
+}
+```
+
+
+
 ## Kredi Kart Lead
+**URL**
+
+**İstek Mesajı**
+```json
+{
+    "nameText": "Mehmet",
+    "surnameText": "Yılmaz",
+    "nationalNum": 11111111111,
+    "emailAddressText": "admin@hmail.com.tr",
+    "mobilePhoneNum": 1111111,
+    "mobilePhoneAreaCode": 533,
+    "homePhoneNum": 2221111,
+    "homePhoneAreaCode": 212,
+    "officePhoneNum": 6665544,
+    "officePhoneAreaCode": 212,
+    "productNum": 345,
+    "sourceCode": "5C060039"
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "returnCode": "0000",
+    "explanationText": "Başvurunuz alınmıştır."
+}
+```
+
+
+
 ## Döviz kurları
+**URL**
+
+/cepbankMobile/getcurrency.json
+
+**İstek Mesajı**
+```json
+
+data gönderilmemesi gerekmektedir.
+
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "date": "09092015",
+    "time": "0000",
+    "operation": "C",
+    "dovizKurlariList": [
+        {
+            "dovizKodu": "USD",
+            "dovizAdi": "Amerikan Doları",
+            "alisFiyatiS": "0.00000",
+            "satisFiyatiS": "0.00000",
+            "alisFiyatiM": "3.01450",
+            "satisFiyatiM": "3.01990",
+            "alisFiyatiA": "2.98000",
+            "satisFiyatiA": "3.04000"
+        },
+        {
+            "dovizKodu": "EUR",
+            "dovizAdi": "Euro",
+            "alisFiyatiS": "0.00000",
+            "satisFiyatiS": "0.00000",
+            "alisFiyatiM": "3.36820",
+            "satisFiyatiM": "3.37430",
+            "alisFiyatiA": "3.33240",
+            "satisFiyatiA": "3.39950"
+        },
+        {
+            "dovizKodu": "AUD",
+            "dovizAdi": "Avustralya Doları",
+            "alisFiyatiS": "2.10640",
+            "satisFiyatiS": "2.11700",
+            "alisFiyatiM": "2.09910",
+            "satisFiyatiM": "2.11280",
+            "alisFiyatiA": "2.09090",
+            "satisFiyatiA": "2.13300"
+        },
+        {
+            "dovizKodu": "CAD",
+            "dovizAdi": "Kanada Doları",
+            "alisFiyatiS": "2.27250",
+            "satisFiyatiS": "2.28390",
+            "alisFiyatiM": "2.27070",
+            "satisFiyatiM": "2.28090",
+            "alisFiyatiA": "2.25830",
+            "satisFiyatiA": "2.30370"
+        },
+        {
+            "dovizKodu": "CHF",
+            "dovizAdi": "İsviçre Frangı",
+            "alisFiyatiS": "3.06570",
+            "satisFiyatiS": "3.08110",
+            "alisFiyatiM": "3.08000",
+            "satisFiyatiM": "3.09980",
+            "alisFiyatiA": "3.04580",
+            "satisFiyatiA": "3.10710"
+        },
+        {
+            "dovizKodu": "DKK",
+            "dovizAdi": "Danimarka Kronu",
+            "alisFiyatiS": "0.45070",
+            "satisFiyatiS": "0.45300",
+            "alisFiyatiM": "0.45073",
+            "satisFiyatiM": "0.45294",
+            "alisFiyatiA": "0.44661",
+            "satisFiyatiA": "0.45560"
+        },
+        {
+            "dovizKodu": "GBP",
+            "dovizAdi": "İngiliz Sterlini",
+            "alisFiyatiS": "4.62180",
+            "satisFiyatiS": "4.64490",
+            "alisFiyatiM": "4.62620",
+            "satisFiyatiM": "4.65030",
+            "alisFiyatiA": "4.58130",
+            "satisFiyatiA": "4.67350"
+        },
+        {
+            "dovizKodu": "JPY",
+            "dovizAdi": "100 Japon Yeni",
+            "alisFiyatiS": "2.50550",
+            "satisFiyatiS": "2.51800",
+            "alisFiyatiM": "2.50630",
+            "satisFiyatiM": "2.52290",
+            "alisFiyatiA": "2.48950",
+            "satisFiyatiA": "2.53960"
+        },
+        {
+            "dovizKodu": "NOK",
+            "dovizAdi": "Norveç Kronu",
+            "alisFiyatiS": "0.36450",
+            "satisFiyatiS": "0.36630",
+            "alisFiyatiM": "0.36313",
+            "satisFiyatiM": "0.36557",
+            "alisFiyatiA": "0.36178",
+            "satisFiyatiA": "0.36906"
+        },
+        {
+            "dovizKodu": "SAR",
+            "dovizAdi": "S. Arabistan Riyali",
+            "alisFiyatiS": "0.80040",
+            "satisFiyatiS": "0.80440",
+            "alisFiyatiM": "0.80374",
+            "satisFiyatiM": "0.80519",
+            "alisFiyatiA": "0.79144",
+            "satisFiyatiA": "0.81386"
+        },
+        {
+            "dovizKodu": "SEK",
+            "dovizAdi": "İsveç Kronu",
+            "alisFiyatiS": "0.35710",
+            "satisFiyatiS": "0.35890",
+            "alisFiyatiM": "0.35572",
+            "satisFiyatiM": "0.35940",
+            "alisFiyatiA": "0.35432",
+            "satisFiyatiA": "0.36146"
+        }
+    ]
+}
+```
+
+
+
 ## Piyasa bilgileri
+**URL**
+
+/cepbankMobile/market.json
+
+**İstek Mesajı**
+```json
+data gönderilmemesi gerekmektedir.
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "marketList": [
+        {
+            "symbol": "XU100",
+            "desc": "BIST 100",
+            "last": "72.536",
+            "pernc": "0,67",
+            "pernc_number": "0.67",
+            "last_mod": "09.09.2015 13:42:30"
+        },
+        {
+            "symbol": "KUSD",
+            "desc": "USD",
+            "last": "3,0145",
+            "pernc": "0,00",
+            "pernc_number": "0.00",
+            "last_mod": "09.09.2015 13:56:43"
+        },
+        {
+            "symbol": "KEUR",
+            "desc": "EURO",
+            "last": "3,3605",
+            "pernc": "-0,33",
+            "pernc_number": "-0.33",
+            "last_mod": "09.09.2015 13:56:34"
+        },
+        {
+            "symbol": "KBP",
+            "desc": "GBP",
+            "last": "4,6318",
+            "pernc": "-0,15",
+            "pernc_number": "-0.15",
+            "last_mod": "09.09.2015 13:56:43"
+        },
+        {
+            "symbol": "EUR",
+            "desc": "EURO / USD",
+            "last": "1,1153",
+            "pernc": "-0,43",
+            "pernc_number": "-0.43",
+            "last_mod": "09.09.2015 13:58:55"
+        },
+        {
+            "symbol": "REPO1",
+            "desc": "O/N Repo",
+            "last": "9,67",
+            "pernc": "0",
+            "pernc_number": "0.00",
+            "last_mod": ""
+        },
+        {
+            "symbol": "KGC",
+            "desc": "Altın",
+            "last": "108,431",
+            "pernc": "-0,06",
+            "pernc_number": "-0.06",
+            "last_mod": "09.09.2015 13:57:39"
+        },
+        {
+            "symbol": "NASDAQ",
+            "desc": "NASDAQ",
+            "last": "4.811,93",
+            "pernc": "2,73",
+            "pernc_number": "2.73",
+            "last_mod": "08.09.2015 23:00:01"
+        }
+    ]
+}
+```
+
+
+
 ## QR ile para Çekme
+**URL**
+
+/cepbankMobile/qrwithdrawmoney.json
+
+**İstek Mesajı**
+```json
+{
+    "applicationName": "CepBank",
+    "timestamp": "2015-08-24-10.25.50.192",
+    "crackFlag": "N",
+    "msisdnToken": "",
+    "operatingSystemType": "IOS",
+    "deviceToken": "unique gt token",
+    "deviceName": "iPhone5,2",
+    "hashKey": "for security",
+    "userPhoneNum": "",
+    "deviceId": "apple or android device id",
+    "pin": "****",
+    "tranAmount": 50,
+    "qrCode" : "qr hash for the operation",
+    "operatingSystemName": "iPhone OS 9.0",
+    "latitude": 36.599104891017426,
+    "longitude": 30.561593821958457
+}
+```
+
+**Başarılı İşlem Cevabı**
+```json
+{
+    "deviceId": "apple or android id",
+    "returnMessage": "Sayın müşterimiz, 50 TL'lik başlattığınız para çekme işlemine Paramatik üzerinden devam edebilirsiniz.",
+    "statusCode": 0,
+    "channel": null
+}
+```
+
+
+
 
 
 # 3. SanalPos Servisleri
