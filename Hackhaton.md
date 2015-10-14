@@ -612,6 +612,8 @@ res:{
 ## Kredi Kart Lead
 **URL**
 
+/cepbankMobile/creditCardLead.json
+
 **İstek Mesajı**
 ```json
 {
