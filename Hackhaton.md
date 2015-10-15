@@ -61,14 +61,16 @@ Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştı
 Windows için SoapUI'ın kurulduğu klasör içerisinde yer alan *bin* klasörü
 altındaki *SoapUI.exe* dosyasının çalıştırılması şeklinde yapılmaktadır.
 
+ 
+
 Servislerin SoapUI Uygulamasına Import Edilmesi
 -----------------------------------------------
 
 Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal
 makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir. İlgili
 projeleri bilgisayarımıza indirebilmek için [Hackhaton ana
-sayfadan](<https://github.com/TGarantiBank/Hackhaton>)*Download Zip* düğmesine
-tıklayalım. *sssss*
+sayfadan](<https://github.com/TGarantiBank/Hackhaton>) **Download Zip**
+düğmesine tıklayalım.
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/project-download.PNG>)
 
@@ -98,6 +100,8 @@ servislerinin simülasyonunu içermektedir.
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/proje_import_sonrasi.PNG>)
 
+ 
+
 Servislerin Çalıştırılması
 --------------------------
 
@@ -117,6 +121,8 @@ Servislerin 8888 ve 9999 portlarından hizmet vermeye başladığını göreceks
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/cepbank-started.PNG>)
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/sanalpos-started.PNG>)
+
+ 
 
 Servislerin Test Edilmesi
 -------------------------
@@ -138,8 +144,10 @@ cevabı görmektesiniz:
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/restclient_response_sample.png>)
 
-4.CepBank Servisleri
+3.CepBank Servisleri
 ====================
+
+ 
 
 ATM Şube Arama
 --------------
@@ -234,6 +242,8 @@ ATM Şube Arama
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 Bakiye sorgula
 --------------
 
@@ -273,6 +283,8 @@ Bakiye sorgula
     "channel": null
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Hareket listesi
 ---------------
@@ -370,6 +382,8 @@ Hareket listesi
 }  
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 Kart borcu Ödeme
 ----------------
 
@@ -411,6 +425,8 @@ Kart borcu Ödeme
     "channel": null
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Para gönder
 -----------
@@ -455,6 +471,8 @@ res:
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 Para gönder iptal
 -----------------
 
@@ -496,6 +514,8 @@ res:{
     "channel": null
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Para isteme
 -----------
@@ -546,6 +566,8 @@ Para isteme
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 Para isteme onay
 ----------------
 
@@ -585,6 +607,8 @@ Para isteme onay
     "channel": null
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Para isteme iptal
 -----------------
@@ -627,6 +651,8 @@ Para isteme iptal
     "channel": null
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 TL yükleme
 ----------
@@ -672,6 +698,8 @@ TL yükleme
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 Kredi Lead
 ----------
 
@@ -698,6 +726,8 @@ Kredi Lead
     "explanationText": "Bilgileriniz Gönderilmiştir."
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Kredi Kart Lead
 ---------------
@@ -733,6 +763,8 @@ Kredi Kart Lead
     "explanationText": "Başvurunuz alınmıştır."
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Döviz kurları
 -------------
@@ -920,22 +952,6 @@ data gönderilmemesi gerekmektedir.
             "last_mod": "09.09.2015 13:56:43"
         },
         {
-            "symbol": "EUR",
-            "desc": "EURO / USD",
-            "last": "1,1153",
-            "pernc": "-0,43",
-            "pernc_number": "-0.43",
-            "last_mod": "09.09.2015 13:58:55"
-        },
-        {
-            "symbol": "REPO1",
-            "desc": "O/N Repo",
-            "last": "9,67",
-            "pernc": "0",
-            "pernc_number": "0.00",
-            "last_mod": ""
-        },
-        {
             "symbol": "KGC",
             "desc": "Altın",
             "last": "108,431",
@@ -954,6 +970,8 @@ data gönderilmemesi gerekmektedir.
     ]
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 QR ile para Çekme
 -----------------
@@ -996,8 +1014,30 @@ QR ile para Çekme
 }
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-3. SanalPos Servisleri
+ 
+
+4. SanalPos Servisleri
 ======================
+
+ 
+
+SanalPoS işlemlerinde Garanti’nin provizyon adresine hazırlanacak bir XML
+datasının paylaşılması beklenmektedir.  Hackathon sırasında Garanti Bankası’nın
+gerçek sistemlerine bağlanılmayacak, lokalinizdeki simülasyon sistemine
+bağlanılacaktır. Bu sistemin adresi de
+[http://localhost:9999/VPServlet](<http://localhost:9999/VPServlet>)
+şeklindedir.
+
+ 
+
+Aşağıda kullanılan XML yapısı, işlem tiplerine göre hangi alanların doldurulması
+gerektiği ve örnek mesaj yapıları paylaşılacaktır.
+
+Daha detay bilgiye ulaşmak isterseniz
+[http://www.garantipos.com.tr/mailing/GVP.zip](<http://www.garantipos.com.tr/mailing/GVP.zip>)
+adresinden sanal pos dokümanlarına ulaşabilirsiniz.
+
+ 
 
 Satış
 -----
@@ -1117,6 +1157,8 @@ türüdür. )
     </GVPSResponse>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 Taksitli Satış
 --------------
 
@@ -1156,6 +1198,8 @@ ile aynıdır.
         </Transaction>
     </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Ön otorizasyon ve kapama
 ------------------------
@@ -1234,6 +1278,8 @@ satış işlemi ile aynıdır.
     </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 İptal
 -----
 
@@ -1266,6 +1312,8 @@ yollanmalıdır. Cevap mesajı satış işlemi ile aynıdır.
         </Transaction>
     </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 İade
 ----
@@ -1302,6 +1350,8 @@ Cevap mesajı satış işlemi ile aynıdır.
         </Transaction>
     </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
 
 Ödül Sorgu ve Ödül Kullanımı
 ----------------------------
@@ -1350,15 +1400,119 @@ gönderilir. Cevap mesajı satış işlemi ile aynıdır.
     </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ 
+
 5.Örnek Projeler
 ================
 
-Java Rest Client örneği
------------------------
+ 
 
-[rest-client-sample.rar](<https://github.com/TGarantiBank/Hackhaton/blob/master/rest-client-sample.rar>)
+Java ile Yazılmış Örnekler
+--------------------------
 
-JavaScript Rest Client Örneği
------------------------------
+### SanalPos
 
-[rest-client-web-sample.rar](<https://github.com/TGarantiBank/Hackhaton/blob/master/rest-client-web-sample.rar>)
+Bir sanal pos servisinin Java programı ile çağrıldığı örnek projedir. Kodu
+deneyebilmek için SoapUI üzerinden Sanal Pos servislerini çalıştırıp proje
+içerisindeki \_SanalPosTest\_ sınıfını çalıştırmanız gerekmektedir.
+
+Aşağıdaki linkten projeyi indirebilirsiniz:
+
+ 
+
+[Sanalpos-Java-Sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/Java/SanalPos>)
+
+ 
+
+### CepBank
+
+Bir CepBank servisinin Java programı ile çağrıldığı örnek projedir. Kodu
+deneyebilmek için SoapUI üzerinden CepBank servislerini çalıştırıp proje
+içerisindeki \_CepBankTest\_ sınıfını çalıştırmanız gerekmektedir.
+
+Aşağıdaki linkten projeyi indirebilirsiniz:
+
+ 
+
+[CepBank-Java-Sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/Java/CepBank>)
+
+ 
+
+PHP ile Yazılmış Örnekler
+-------------------------
+
+### SanalPos
+
+### CepBank
+
+ 
+
+IOS ile yazılmış örnekler
+-------------------------
+
+### SanalPos
+
+### CepBank
+
+ 
+
+C\# ile Yazılmış Örnekler
+-------------------------
+
+### SanalPos
+
+### CepBank
+
+ 
+
+JavaScript ile Yazılmış Örnekler
+--------------------------------
+
+### SanalPos
+
+Bir sanal pos servisinin jquery ile çağrıldığı örnek projedir. Kodu deneyebilmek
+için SoapUI üzerinden Sanal Pos servislerini çalıştırmanız, ardından aşağıdaki
+linkten indireceğiniz projeyi bir uygulama sunucusuna deploy edip index.html
+dosyasını çalıştırmanız yeterlidir.
+
+ 
+
+ 
+
+[Sanalpos-jquery-sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/JavaScript/SanalPos>)
+
+ 
+
+### CepBank
+
+Bir CepBank servisinin jquery ile çağrıldığı örnek projedir. Kodu deneyebilmek
+için SoapUI üzerinden CepBank servislerini çalıştırmanız, ardından aşağıdaki
+linkten indireceğiniz projeyi bir uygulama sunucusuna deploy edip index.html
+dosyasını çalıştırmanız yeterlidir.
+
+ 
+
+[CepBank-jquery-sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/JavaScript/CepBank>)
+
+ 
+
+6.Faydalı Araçlar
+=================
+
+ 
+
+Advanced Rest Client
+--------------------
+
+Chrome tarayıcına eklenen bir Rest Client uygulamasıdır. Gireceğiniz bir adrese
+HTTP isteklerinin gönderilmesini ve cevabın alınmasını sağlar
+
+ 
+
+ 
+
+7.Hata Kodları
+==============
+
+8.SSS
+=====
