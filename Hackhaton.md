@@ -50,7 +50,7 @@ bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
 [Downloads](<http://www.soapui.org/downloads/soapui/open-source.html>) linkine
 tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
 
-[![](<https://github.com/TGarantiBank/Hackhaton/blob/master/Wiki/Assets/project-download.PNG>)](<https://github.com/TGarantiBank/Hackhaton/archive/master.zip>)
+![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/soapui-download.PNG>)
 
 İndirme tamamlandığında indirilen dosyayı bilgisayarınıza kurun. Kurma işlemi,
 Windows için indirilen exe dosyasının çalıştırılmasından ibaret olup herhangi
@@ -73,7 +73,7 @@ projeleri bilgisayarımıza indirebilmek için [Hackhaton ana
 sayfadan](<https://github.com/TGarantiBank/Hackhaton>) **Download Zip**
 düğmesine tıklayalım.
 
-![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/project-download.PNG>)
+[![](<https://github.com/TGarantiBank/Hackhaton/blob/master/Wiki/Assets/project-download.PNG>)](<https://github.com/TGarantiBank/Hackhaton/archive/master.zip>)
 
 Projenin tüm alt klasörleri ve dokümanları ile birlikte bir zip dosyası olarak
 bilgisayarınıza indirildiğini göreceksiniz. Bu zip dosyasını diskinizde uygun
