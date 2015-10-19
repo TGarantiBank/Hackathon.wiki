@@ -51,6 +51,9 @@ tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/soapui-download.PNG>)
 
+[![](<https://github.com/TGarantiBank/Hackhaton/blob/master/Wiki/Assets/project-download.PNG>)](<https://github.com/TGarantiBank/Hackhaton/archive/master.zip>)
+
+
 İndirme tamamlandığında indirilen dosyayı bilgisayarınıza kurun. Kurma işlemi,
 Windows için indirilen exe dosyasının çalıştırılmasından ibaret olup herhangi
 bir başka ayar gerekmemektedir. Windows dışındaki diğer işletim sistemleri için
