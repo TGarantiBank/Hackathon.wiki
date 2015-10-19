@@ -46,13 +46,11 @@ Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracıl�
 simüle edilmektedir. Bu nedenle kod geliştirmeye başlamadan önce SOAPUI'ın
 bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
 
-Öncelikle <http://www.soapui.org/> adresine gidin ve **Downloads** linkine
+Öncelikle <http://www.soapui.org/> adresine gidin ve
+[Downloads](<http://www.soapui.org/downloads/soapui/open-source.html>) linkine
 tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
 
-![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/soapui-download.PNG>)
-
 [![](<https://github.com/TGarantiBank/Hackhaton/blob/master/Wiki/Assets/project-download.PNG>)](<https://github.com/TGarantiBank/Hackhaton/archive/master.zip>)
-
 
 İndirme tamamlandığında indirilen dosyayı bilgisayarınıza kurun. Kurma işlemi,
 Windows için indirilen exe dosyasının çalıştırılmasından ibaret olup herhangi
@@ -1027,8 +1025,7 @@ QR ile para Çekme
 SanalPoS işlemlerinde Garanti’nin provizyon adresine hazırlanacak bir XML
 datasının paylaşılması beklenmektedir.  Hackathon sırasında Garanti Bankası’nın
 gerçek sistemlerine bağlanılmayacak, lokalinizdeki simülasyon sistemine
-bağlanılacaktır. Bu sistemin adresi de
-[http://localhost:9999/VPServlet](<http://localhost:9999/VPServlet>)
+bağlanılacaktır. Bu sistemin adresi de <http://localhost:9999/VPServlet>
 şeklindedir.
 
  
@@ -1037,8 +1034,8 @@ Aşağıda kullanılan XML yapısı, işlem tiplerine göre hangi alanların dol
 gerektiği ve örnek mesaj yapıları paylaşılacaktır.
 
 Daha detay bilgiye ulaşmak isterseniz
-[http://www.garantipos.com.tr/mailing/GVP.zip](<http://www.garantipos.com.tr/mailing/GVP.zip>)
-adresinden sanal pos dokümanlarına ulaşabilirsiniz.
+<http://www.garantipos.com.tr/mailing/GVP.zip> adresinden sanal pos
+dokümanlarına ulaşabilirsiniz.
 
  
 
