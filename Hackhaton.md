@@ -50,8 +50,7 @@ bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
 [Downloads](<http://www.soapui.org/downloads/soapui/open-source.html>) linkine
 tıklayarak bilgisayarınız ile uyumlu SOAPUI kurulum dosyasını indirin.
 
-[![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/soapui-download.PNG>)](<http://www.soapui.org/downloads/soapui/open-source.html>)
-
+<http://www.soapui.org/downloads/soapui/open-source.html>
 
 İndirme tamamlandığında indirilen dosyayı bilgisayarınıza kurun. Kurma işlemi,
 Windows için indirilen exe dosyasının çalıştırılmasından ibaret olup herhangi
@@ -74,7 +73,7 @@ projeleri bilgisayarımıza indirebilmek için [Hackhaton ana
 sayfadan](<https://github.com/TGarantiBank/Hackhaton>) **Download Zip**
 düğmesine tıklayalım.
 
-[![](<https://github.com/TGarantiBank/Hackhaton/blob/master/Wiki/Assets/project-download.PNG>)](<https://github.com/TGarantiBank/Hackhaton/archive/master.zip>)
+<https://github.com/TGarantiBank/Hackhaton/archive/master.zip>
 
 Projenin tüm alt klasörleri ve dokümanları ile birlikte bir zip dosyası olarak
 bilgisayarınıza indirildiğini göreceksiniz. Bu zip dosyasını diskinizde uygun
@@ -151,8 +150,113 @@ cevabı görmektesiniz:
 
  
 
+CepBank Nedir?
+--------------
+
+CepBank, İnternet Şubesi ve Cep Şubesi’ne giriş yapmadan,  istediğiniz kişinin
+cep telefonuna Garanti’de hesabı ya da kartı olmasa bile anında güvenli bir
+şekilde para gönderebilmenizi sağlayan Garanti Bankası’nın bir uygulamasıdır.
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank.PNG>)
+
+CepBank Mobil Uygulaması App Store, Android Store’ lardan ücretsiz indirilerek
+kullanıma başlanabilir.
+
+Cepbank; hiç banka kullanmayan veya az kullananlara yönelik sadece gönderenin
+Garantili olmasının yeterli olduğu basit setli uygulamadır. Alıcı kişinin
+telefon numarasının bilinmesi yeterlidir.
+
+ 
+
+CepBank uygulaması ile iPhone Cep Şubesi, Android Cep Şubesi, SMS ( 3333
+),İnternet bankacılığı, ATM kanallarından para gönderimi yapılabilir.
+
+ 
+
+Hackathon kapsamında kullanabileceğiniz CepBank kapsamında yer alan servisler
+aşağıda verilmiştir:
+
+ 
+
+-   Cüzdan uygulamaları için CepBank servisleri
+
+    1.  Para Gönder
+
+    2.  İptal Et
+
+    3.  Hareket Listele
+
+    4.  Para İste
+
+-   QR ile para çekme servisi
+
+-   ATM/Şube arama servisi
+
+-   Piyasa bilgileri/döviz kurları servisi
+
+-   Kredi başvuru servisi
+
+-   Kredi kartı başvuru servisi
+
+-   TL yükleme
+
+-   Kart borcu ödeme
+
+-   Bakiye Sorgulama
+
+ 
+
+Servislerin tamamı JSON objeleri ile çalışmaktadır. Bazı servislere input
+gönderilmemesi gerekmektedir.
+
+Eğer gönderdiğiniz data bozuksa ya da içerisindeki değerler işlenmek için
+yeterli/doğru değilse aşağıdaki JSON datası döndürülecektir.
+
+ 
+
+{ "errorID":"2023",
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+"exceptionInfo":"Özür dileriz, işleminizi şu anda gerçekleştiremiyoruz.
+Lütfen daha sonra tekrar deneyin.", "deviceId":null
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+}
+
+ 
+
+Bu durumda hatanın detayını görmek istiyorsanız SoapUI uygulamasındaki
+**errorlog** ve **script log** tablarını incelemeniz gerekmektedir.
+
+ 
+
+Aşağıda tüm servislerin açıklamalarını ve örnek request/response objelerini
+görebilirsiniz. Geliştirdiğiniz uygulamada verdiğimiz örnek dataları kullanmanız
+mümkün. Değerini bildiğiniz alanlar için (örneğin GSM Number, CreditCardNumber,
+Amount gibi ) elinizde olan değeri göndermeniz daha doğru olacaktır.  Servisler
+gerçek anlamda iş yapmadığı, yapıyormuş gibi davrandığından kartınız ya da gsm
+numaranız üzerinde gerçek sistemde bir işlem yapılmayacaktır.
+
+ 
+
+Burada kullandığınız API’lerin yapısı Garanti Banka’sının gerçek API’leri ile
+aynıdır. Ancak ileride gerçek API’leri kullanmak istediğinizde burada yaptığınız
+geliştirme üzerine farklı geliştirmeler de yapmak durumunda kalacaksınız.
+
+ 
+
 ATM Şube Arama
 --------------
+
+CepBank’ta size en yakın ATM/Şube bilgileri verilir.
+
+<http://www.garanti.com.tr/tr/bireysel/subesiz/cep_bankaciligi/cepbank/islemler/kredi_karti_ile_gsm_tl_yukleme.page?>
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-atm-sube-arama.PNG>)
+
+ 
 
 **URL**
 
@@ -249,6 +353,10 @@ ATM Şube Arama
 Bakiye sorgula
 --------------
 
+Cepbank’tan Bakiye Sorgulama işlemi yapabilirsiniz.
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-bakiye-sorgulama.PNG>)
+
 **URL**
 
 /cepbankMobile/inquiryBalance.json
@@ -290,6 +398,11 @@ Bakiye sorgula
 
 Hareket listesi
 ---------------
+
+CepBank Hareketler adımı ile Gönderilen veya İstenen para bilgileri bu alanda
+detaylıca gösterilir.
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-hareket-listesi.PNG>)
 
 **URL**
 
@@ -389,6 +502,13 @@ Hareket listesi
 Kart borcu Ödeme
 ----------------
 
+CepBank ile kendinize veya başkasına ait Garanti Bankası Kredi Kartının borcunu
+ödeyebilirsiniz
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-kart-borcu-odeme.PNG>)
+
 **URL**
 
 /cepbankMobile/cardPayment.json
@@ -432,6 +552,22 @@ Kart borcu Ödeme
 
 Para gönder
 -----------
+
+Türkiye’ nin her yerine üst limit 1000 TL olarak para gönderimini yapabilen
+uygulamadır. Gönderenin Garanti müşterisi olması gerekirken, alıcının Garanti
+müşterisi olmasına gerek yoktur. Para gönderilen kişi mesajla iletilen
+bilgilerle ATM’den parayı çekebilir. Gönderilen Para 7 gün içerisinde çekilmezse
+göndericinin hesabına iade edilir.
+
+Örnek mesaj:  "Togay Can Garanti CepBank ile size para gonderdi. Istediğiniz bir
+Garanti Paramatik ATM'sinden 7 gun icinde kartsiz cekebilirsiniz.Cebe para
+gönderme örnek mesaj: 5xx2223344 10 1234"
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-para-gonder.PNG>)
+
+ 
 
 **URL**
 
@@ -521,6 +657,17 @@ res:{
 
 Para isteme
 -----------
+
+ 
+
+Garanti Bankasında hesabı olmadan karşıdaki kişinin tanımlı CepBank uygulaması
+olması halinde
+
+anında para gönderimi sağlanabilir.
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-para-isteme.PNG>)
 
 **URL**
 
@@ -658,6 +805,11 @@ Para isteme iptal
 
 TL yükleme
 ----------
+
+Cepbank tanımlaması yapılan hesap üzerinden Turkcell, Avea, Vodafone hattınıza
+TL yüklemesi yapabilirsiniz.
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-TL-yukleme.PNG>)
 
 **URL**
 
@@ -977,6 +1129,19 @@ data gönderilmemesi gerekmektedir.
 
 QR ile para Çekme
 -----------------
+
+En yakın Garanti Paramatik’e giderek, kart kullanmadan sadece "GİRİŞ" tuşuna
+basın,
+
+1. Ana menüden "CepBank Para Çekme" adımını seçin,
+
+2. Gönderenin cep telefon numarasını, kendi cep telefon numaranızı, gönderilen
+tutarı (gönderenden öğrenebilirsiniz) ve kısa mesajda yer alan şifreyi girerek,
+parayı çekebilirsiniz
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-qr-ile-para-cekme.PNG>)
 
 **URL**
 
