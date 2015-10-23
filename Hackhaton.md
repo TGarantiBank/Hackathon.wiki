@@ -1183,16 +1183,44 @@ parayı çekebilirsiniz
 
  
 
-4. SanalPos Servisleri
-======================
+4. SanalPos İşlemleri
+=====================
 
  
 
-SanalPoS işlemlerinde Garanti’nin provizyon adresine hazırlanacak bir XML
-datasının paylaşılması beklenmektedir.  Hackathon sırasında Garanti Bankası’nın
-gerçek sistemlerine bağlanılmayacak, lokalinizdeki simülasyon sistemine
-bağlanılacaktır. Bu sistemin adresi de <http://localhost:9999/VPServlet>
-şeklindedir.
+Garanti SanalPoS uygulamasına
+
+ 
+
+-   Normal sanalPoS işlemleri
+
+-   3D Secure işlemler
+
+ 
+
+olmak üzere iki farklı entegrasyon ile işlem gönderilebilir.
+
+ 
+
+Normal SanalPoS işlemleri için ;
+
+ 
+
+<http://sanalposprov.garanti.com.tr/VPServlet>
+
+ 
+
+adresine kullanılacak işlem tipine uygun XML lerin oluşturulup post metodu ile
+işlemlerin bu adrese aktarılması beklenir.
+
+ 
+
+3D işlemleri için ise ayrı bir adres mevcuttur ancak Hackathon kapsamında 3D
+işlemleri bulunmadığından burada adresi verilmeyecektir.
+
+Hackathon sırasında Garanti Bankası’nın gerçek sistemlerine bağlanılmayacak,
+lokalinizdeki simülasyon sistemine bağlanılacaktır. Bu sistemin adresi de
+<http://localhost:9999/VPServlet> şeklinde olacaktır.
 
  
 
@@ -1205,21 +1233,1108 @@ dokümanlarına ulaşabilirsiniz.
 
  
 
+4.1 SanalPoS Mesajlaşma Yapısı
+------------------------------
+
+SanalPoS işlemlerinde Garanti’nin provizyon adresine hazırlanacak bir XML
+datasının paylaşılması beklenmektedir.  Aşağıda kullanılan XML yapısı, işlem
+tiplerine göre hangi alanların doldurulması gerektiği ve örnek mesaj yapıları
+paylaşılacaktır.
+
+4.1.1 Standart Alanlar
+----------------------
+
+### 4.1.1.1 Request (İstek ) Mesajları
+
+Garanti SanalPoS istek mesajı  **VPOSRequest**  datası içerisinde
+gönderilmektedir.
+
+\<VPOSRequest\>\</VPOSRequest\>
+
+**Dikkat edilecek konular**
+
+ 
+
+**Genel**
+
+\*\* XML başlığının “data” olarak gönderilmesi gerekmektedir.
+
+ 
+
+Data = \<GVPSRequest\>….\</GVPSRequest\>
+
+ 
+
+\*\* Tüm tutar alanlarında kuruş gösterimleri için  “.” Veya “,” ayracı
+kullanılmayacaktır. 
+
+ 
+
+1.00 TL için    \<Amount\>100\</Amount\>
+
+1.01  TL için    \<Amount\>101\</Amount\>
+
+ 
+
+şeklinde olacaktır.
+
+XML datası içerisinde işlem tipine göre değişen alanlar ve her işlem için
+standart bulunması gereken alanlar bulunmaktadır.  Ana taglar altında işlem
+tipine göre gönderilmesi gereken veya boş bırakılabilecek parametreler bulunur.
+
+ 
+
+Tüm parametreler ve bulundukları alanlar aşağı da yer almaktadır.
+
+\<VPOSRequest\>
+
+          \<Mode\>\</Mode\>
+
+          \<APIVersion\>\</APIVersion\>
+
+          \<Terminal\>
+
+                    \<ProvUserID\>\</ProvUserID\>
+
+                    \<HashData\>\</HashData\>
+
+                    \<UserID\>\</UserID\>
+
+                    \<ID\>\</ID\>
+
+                    \<MerchantID\>\</MerchantID\>
+
+          \</Terminal\>
+
+          \<Customer\>
+
+                        \<IPAddress\>\</IPAddress\>
+
+                    \<EmailAddr\>\</EmailAddr\>
+
+          \</Customer\>
+
+          \<Card\>
+
+                    \<Number\>\</Number\>
+
+                    \<ExpireDate\>\</ExpireDate\>
+
+                    \<CVV2\>\</CVV2\>
+
+          \</Card\>
+
+          \<Order\>
+
+                    \<ID\>\</ID\>
+
+                    \<GroupID\>\</GroupID\>
+
+                    \<ItemList\>
+
+                              \<Item\>
+
+                                       \<Number\>\</Number\>
+
+                                       \<ProductID\>\</ProductID\>
+
+                                       \<ProductCode\>\</ProductCode\>
+
+                                       \<Quantity\>\</Quantity\>
+
+                                       \<Price\>\</Price\>
+
+                                       \<TotalAmount\>\</TotalAmount\>
+
+                                       \<Description\>\</Description\>
+
+                              \</Item\>
+
+                    \</ItemList\>
+
+                    \<AddressList\>
+
+                              \<Address\>
+
+                                       \<Type\>\</Type\>
+
+                                       \<Name\>\</Name\>
+
+                                       \<LastName\>\</LastName\>
+
+                                        \<Company\>\</Company\>
+
+                                       \<Text\>\</Text\>
+
+                                       \<District\>\</District\>
+
+                                       \<City\>\</City\>
+
+                                       \<PostalCode\>\</PostalCode\>
+
+                                       \<Country\>\</Country\>
+
+                                       \<PhoneNumber\>\</PhoneNumber\>
+
+                              \</Address\>
+
+                    \</AddressList\>
+
+                    \<Recurring\>
+
+                              \<Type\>\</Type\>
+
+                              \<TotalPaymentNum\>\</TotalPaymentNum\>
+
+                              \<FrequencyType\>\</FrequencyType\>
+
+                              \<FrequencyInterval\>\</FrequencyInterval\>
+
+                              \<StartDate\>\</StartDate\>
+
+                              \<PaymentNum\>\</PaymentNum\>
+
+                              \<PaymentList\>
+
+                                       \<Payment\>
+
+                                                 \< PaymentNum \>\</ PaymentNum
+\>
+
+                                                 \< Amount \>\</ Amount \>
+
+                                       \</Payment\>
+
+                              \</PaymentList\>
+
+                    \</ Recurring \>
+
+                    \<CommentList\>              
+
+                              \<Comment\>
+
+                                       \<Number\>\</Number\>               
+
+                                       \<Text\>\</Text\>
+
+                              \</Comment\>
+
+                    \</CommentList\>
+
+\<StartDate\>01/12/2010 11:11\</StartDate\>   
+
+                    \<EndDate\>08/12/2010 11:11\</EndDate\>
+
+                    \<ListPageNum\>\</ ListPageNum \>
+
+          \</Order\>
+
+          \<Transaction\>
+
+                    \<Type\>\</Type\>
+
+          \<SubType\>extre\</SubType\>
+
+                    \<ChannelCode\>\</ChannelCode\>
+
+                    \<InstallmentCnt\>\</InstallmentCnt\>
+
+                    \<Amount\>\</Amount\>
+
+                    \<CurrencyCode\>\</CurrencyCode\>
+
+                    \<OriginalRetrefNum\>\</OriginalRetrefNum\>
+
+                    \<DelayDayCount\>\</DelayDayCount\>
+
+                    \<DownPaymentRate\>\</DownPaymentRate\>
+
+                   
+\<CardholderPresentCode\>\</CardholderPresentCode\>          
+
+                    \<MotoInd\>\</MotoInd\> \<!-- E/H --\>
+
+                    \<BatchNum\>546\</BatchNum\>
+
+\<CampaingCode\>51170390\</CampaingCode\> 
+
+\<FirmCardNo\>6072140039194927\</FirmCardNo\>
+
+                              \<UtilityPaymentInq\>
+
+                              \<InstitutionCode\>\</InstitutionCode\>
+
+                              \<SubscriberCode\>\</SubscriberCode\>
+
+                    \</UtilityPaymentInq\>
+
+                    \<UtilityPaymentVoidInq\>
+
+                              \<InstitutionCode\>\</InstitutionCode\>
+
+                              \<SubscriberCode\>\</SubscriberCode\>
+
+                    \</UtilityPaymentVoidInq\>
+
+                    \<GSMUnitInq\>
+
+                              \<InstitutionCode\>\</InstitutionCode\>
+
+                              \<SubscriberCode\>\</SubscriberCode\>
+
+                              \<Quantity\>\</Quantity\>
+
+                    \</GSMUnitInq\>
+
+                    \<UtilityPayment\>
+
+                              \<InstitutionCode\>\</InstitutionCode\>
+
+                              \<SubscriberCode\>\</SubscriberCode\>
+
+                              \<InvoiceID\>\</InvoiceID\>
+
+                              \<Amount\>\</Amount\>
+
+                    \</UtilityPayment\>
+
+                    \<GSMUnitSales\>
+
+                              \<InstitutionCode\>\</InstitutionCode\>
+
+                              \<SubscriberCode\>\</SubscriberCode\>
+
+                              \<UnitID\>\</UnitID\>
+
+                              \<Quantity\>\</Quantity\>
+
+                              \<Amount\>\</Amount\>
+
+                    \</GSMUnitSales\>
+
+                    \<CepBank\>
+
+                              \<GSMNumber\>\</GSMNumber\>
+
+                              \<PaymentType\>Credit / Debit /
+Account\</PaymentType\>
+
+                    \</CepBank\>
+
+                    \<CepBankInq\>
+
+                              \<GSMNumber\>\</GSMNumber\>
+
+                    \</CepBankInq\>
+
+                    \<3DSecure\>
+
+                              \<AuthenticationCode\>\</AuthenticationCode\>
+
+                              \<SecurityLevel\>\</SecurityLevel\>
+
+                              \<TxnID\>\</TxnID\>
+
+                              \<MD\>\</MD\>
+
+                    \</3DSecure\>
+
+                    \<RewardList\>
+
+                              \<Reward\>
+
+                                       \<Type\>\</Type\>
+
+                                       \<UsedAmount\>\</UsedAmount\>
+
+                                       \<GainedAmount\>\</GainedAmount\>
+
+                              \</Reward\>
+
+                    \</RewardList\>
+
+                    \<ChequeList\>
+
+                              \<Cheque\>
+
+                                       \<Type\>Player / Sözünüze
+Ürün\</Type\>          
+
+                                       \<Amount\>\</Amount\>
+
+                                       \<Count\>\</Count\> \<!-- Player --\>
+
+                                       \<ID\>\</ID\> \<!-- Sözünüze Ürün--\>
+
+                                       \<Bitmap\>\</Bitmap\>
+
+                              \</Cheque\>
+
+                    \</ChequeList\>
+
+                    \<MoneyCard\>
+
+                              \<InvoiceAmount\>\</InvoiceAmount\>
+
+                             
+\<MigrosCCDiscountAmount\>\</MigrosCCDiscountAmount\>
+
+                              \<PaymentAmount\>\</PaymentAmount\>
+
+                              \<ExtraDiscountAmount\>\</ExtraDiscountAmount\>
+
+                             
+\<ProductBasedDiscountAmount\>\</ProductBasedDiscountAmount\>
+
+                    \</MoneyCard\>
+
+\<BINInq\>
+
+          \<Group\>A\</Group\>
+
+          \<CardType\>A\</CardType\>
+
+\</BINInq\>
+
+\<Verification\>
+
+\<Identity\>51766596320\</Identity\>
+
+\</Verification\>
+
+\<DCC\>
+
+\<Currency\>949\</Currency\>
+
+\</DCC\>
+
+\<DelayedSales\>
+
+\<DelayedSalesType\>1\</DelayedSalesType\>
+
+\<PaymentList\>
+
+ \<Payment\>
+
+   \<PaymentNum\>1\</PaymentNum\>
+
+   \<DueDate\>20110501\</DueDate\>
+
+   \<Amount\>1010\</Amount\>
+
+  \</Payment\>
+
+ \</PaymentList\>
+
+\</DelayedSales\>
+
+\<Prepaid\>
+
+\<UniqueID\>200510534479\</UniqueID\>
+
+\</Prepaid\>
+
+          \</Transaction\>
+
+\<SettlementInq\>
+
+                    \<Date\>20110301\</Date\>
+
+\</SettlementInq\>
+
+\</VPOSRequest\>
+
+ 
+
+ 
+
+VPOSRequest içerisinde her işlem için doğdurulması gereken alanlar;
+
+ 
+
+**Mode ;** Test ya da prod işlemi olduğu burada taşınır.
+
+**APIVersion;** Kullanılan API nin versiyonunu içeren bilgidir.
+
+**Terminal ;**  İşyeri ve terminal bilgilerinin taşındığı alandır.
+
+**ProvUserID ;** kullanılan provizyon kullanıcı adının gönderildiği alandır. 
+PROVAUT ve PROVRFN ifadelerini alabilir.  PROVAUT provizyon kullanıcısı olarak
+kullanılır. PROVRFN iptal ve iade işlemleri için kullanılan kullanıcıdır.
+
+**HashData;** gelen işyeri ve kullanıcı datasının doğrulanması için kullanılan
+alandır.
+
+**UserID;** işlemi yapan kullanıcı bilgisidir.
+
+**ID;** Terminal numarasının yollandığı alandır.
+
+**MerchantID;** İşyeri numarasının yollandığı alandır.
+
+**Customer;** İşlem yapılan CardHoldera  ait IP ve mail adresi bilgisinin
+taşındığı alandır.
+
+**Card;** İşlem yapılacak kart bilgilerinini yollandığı alandır.
+
+**Order;** Siparişle ilgili bilgilerin yollandığı alandır.
+
+**Transaction;** yapılan işlemle ilgili bilgilerin gönderildiği alandır. işlem
+tiplerine göre, özel alanların gönderilmesi gerekiyor ise bunlar oluşturulan
+taglar ile Transaction tagı altına bulunur.
+
+ 
+
+**SettlementInq;** günsonu sorgusu için kullanılan alandır.    
+
+ 
+
+### 4.1.1.2 Response(Cevap ) Mesajları
+
+Garanti SanalPoS istek mesajı  **VPOSResponse**  datası içerisinde
+gönderilmektedir.
+
+\<VPOSResponse\>\</VPOSResponse\>
+
+Her sorgu işlemi için cevap mesajında işlem tipine özel bir sorgu tagı ile
+cevaplar döndürülmektedir.
+
+VPOSResponse tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibidir.  
+
+ 
+
+\<VPOSResponse\>
+
+	\<Mode\>\</Mode\>
+
+	\<Order\>
+
+		\<OrderID\>\</OrderID\>
+
+		\<GroupID\>\</GroupID\>
+
+		\<CommercialCardLimit\>257217315\</CommercialCardLimit\>
+
+		\<GroupID\>
+
+			\<ChargeType\>\</ChargeType\>
+
+			\<PreAuthAmount\>\</PreAuthAmount\>
+
+			\<PreAuthDate\>\</PreAuthDate\>
+
+			\<AuthAmount\>\</AuthAmount\>
+
+			\<AuthDate\>
+
+			\</AuthDate\>
+
+		\</GroupID\>
+
+		\<OrderHistInqResult\>
+
+			\<OrderHistInqResult\>
+
+				\<OrderTxn\>
+
+					\<Type\>\</Type\>
+
+					\<Status\>\</Status\>
+
+					\<PreAuthAmount\>\</PreAuthAmount\>
+
+					\<AuthAmount\>\</AuthAmount\>
+
+					\<PreAuthDate\>
+
+					\</PreAuthDate\>
+
+					\<AuthDate\>
+
+					\</AuthDate\>
+
+					\<VoidDate\>
+
+					\</VoidDate\>
+
+					\<RetrefNum\>
+
+					\</RetrefNum\>
+
+					\<AuthCode\>
+
+					\</AuthCode\>
+
+					\<ReturnCode\>
+
+					\</ReturnCode\>
+
+					\<BatchNum\>
+
+					\</BatchNum\>
+
+				\</OrderTxn\>
+
+			\</OrderHistInqResult\>
+
+		\</OrderHistInqResult\>
+
+		\<OrderListInqResult\>
+
+			\<OrderTxnList\>
+
+				\<TotalTxnCount\>13\</TotalTxnCount\>
+
+				\<TotalPageCount\>1\</TotalPageCount\>
+
+				\<ActPageNum\>1\</ActPageNum\>
+
+				\<OrderTxn\>
+
+					\<Id\>1\</Id\>
+
+					\<LastTrxDate\>2010-12-01 11:50:38\</LastTrxDate\>
+
+					\<TrxType\>Satis\</TrxType\>
+
+					\<OrderID\>ZAMAN123456789XYZ142\</OrderID\>
+
+					\<Name /\>
+
+					\<CardNumberMasked\>\</CardNumberMasked\>
+
+					\<ExpireDate\>1212\</ExpireDate\>
+
+					\<BankBin\>467293\</BankBin\>
+
+					\<BatchNum\>53400\</BatchNum\>
+
+					\<AuthCode\>552343\</AuthCode\>
+
+					\<RetrefNum\>033511648343\</RetrefNum\>
+
+					\<OrigRetrefNum /\>
+
+					\<InstallmentCnt\>Pesin\</InstallmentCnt\>
+
+					\<Status\>Basarili\</Status\>
+
+					\<AuthAmount\>100\</AuthAmount\>
+
+					\<CurrencyCode\>TL\</CurrencyCode\>
+
+					\<SafeType /\>
+
+					\<Comment1 /\>
+
+					\<Comment2 /\>
+
+					\<Comment3 /\>
+
+					\<UserId\>PROVAUT\</UserId\>
+
+					\<Settlement\>Y\</Settlement\>
+
+					\<EmailAddress /\>
+
+					\<RecurringTotalPaymentNum\>\</RecurringTotalPaymentNum\>
+
+					\<RecurringLastPaymentNum\>0\</RecurringLastPaymentNum\>
+
+					\<RecurringTxnAmount\>null\</RecurringTxnAmount\>
+
+					\<ResponseCode\>00\</ResponseCode\>
+
+					\<SysErrMsg /\>
+
+				\</OrderTxn\>
+
+				\<OrderListInqResult\>
+
+					\<OrderTxnList\>
+
+						\<ItemInqResult\>
+
+							\<ItemInqList\>
+
+								\<Item\>
+
+									\<Number\>1\</Number\>
+
+									\<ProductID\>1063616729\</ProductID\>
+
+									\<ProductCode\>1063616729\</ProductCode\>
+
+									\<Quantity\>1\</Quantity\>
+
+									\<Price\>100\</Price\>
+
+									\<TotalAmount\>100\</TotalAmount\>
+
+									\<Description\>Cvv Control\</Description\>
+
+									\<TrxRetrefNum\>214316664556\</TrxRetrefNum\>
+
+									\<TrxResponseMessage\>Declined\</TrxResponseMessage\>
+
+									\<TrxResponseCode\>58\</TrxResponseCode\>
+
+									\<TrxReasonCode\>58\</TrxReasonCode\>
+
+								\</Item\>
+
+							\</ItemInqList\>
+
+						\</ItemInqResult\>
+
+						\<CardListInqResult\>
+
+							\<CardTxnList\>
+
+								\<TotalTxnCount\>22\</TotalTxnCount\>
+
+								\<TotalPageCount\>1\</TotalPageCount\>
+
+								\<ActPageNum\>1\</ActPageNum\>
+
+								\<CardTxn\>
+
+									\<Id\>1\</Id\>
+
+									\<LastTrxDate\>2010-12-01 11:04:49\</LastTrxDate\>
+
+									\<TrxType\>Satis\</TrxType\>
+
+									\<OrderID\>SISTCE1D937EA508A002375\</OrderID\>
+
+									\<Name /\>
+
+									\<CardNumberMasked\>\</CardNumberMasked\>
+
+									\<BankBin\>554960\</BankBin\>
+
+									\<BatchNum\>53400\</BatchNum\>
+
+									\<AuthCode\>831579\</AuthCode\>
+
+									\<RetrefNum\>033511648341\</RetrefNum\>
+
+									\<InstallmentCnt\>Pesin\</InstallmentCnt\>
+
+									\<Status\>Basarili\</Status\>
+
+									\<AuthAmount\>100\</AuthAmount\>
+
+									\<CurrencyCode\>TL\</CurrencyCode\>
+
+									\<SafeType /\>
+
+									\<Comment1 /\>
+
+									\<Comment2 /\>
+
+									\<Comment3 /\>
+
+								\</CardTxn\>
+
+							\</CardTxnList\>
+
+						\</CardListInqResult\>
+
+	\</Order\>
+
+	\<Transaction\>
+
+		\<Response\>
+
+			\<Source\>HOST\</Source\>
+
+			\<Code\>96\</Code\>
+
+			\<ReasonCode\>9600\</ReasonCode\>
+
+			\<Message\>Declined\</Message\>
+
+			\<ErrorMsg\>Expire card\</ErrorMsg\>
+
+			\<SysErrMsg\>Son kullanma tarihi hatali\</SysErrMsg\>
+
+			\<HashData\>\</HashData\>
+
+		\</Response\>
+
+		\<RetrefNum\>\</RetrefNum\>
+
+		\<AuthCode\>\</AuthCode\>
+
+		\<BatchNum\>\</BatchNum\>
+
+		\<SequenceNum\>\</SequenceNum\>
+
+		\<ProvDate\>\</ProvDate\>
+
+		\<CardNumberMasked\>558699\*\*\*\*\*\*8019\</CardNumberMasked\>
+
+		\<CardHolderName\>\</CardHolderName\>
+
+		\<CardType\>ORTAK\</CardType\>
+
+		\<HostMsgList\>
+
+			\<HostMsg\>\</HostMsg\>
+
+		\</HostMsgList\>
+
+		\<ExtendedCreditResult\>
+
+			\<TotalAmount\>\</TotalAmount\>
+
+			\<InterestAmount\>\</InterestAmount\>
+
+			\<BITTAmount\>\</BITTAmount\>
+
+			\<RUSFAmount\>\</RUSFAmount\>
+
+			\<InterestRate\>\</InterestRate\>
+
+			\<BITTRate\>\</BITTRate\>
+
+			\<RUSFRate\>\</RUSFRate\>
+
+			\<InstallmentCnt\>\</InstallmentCnt\>
+
+			\<PaymentList\>
+
+				\<Payment\>
+
+					\<InstallmentNumber\>\</InstallmentNumber\>
+
+ 
+
+					\<DueDate\>\</DueDate\>
+
+					\<Amount\>\</Amount\>
+
+				\</Payment\>
+
+			\</PaymentList\>
+
+		\</ExtendedCreditResult\>
+
+		\<RewardInqResult\>
+
+			\<RewardList\>
+
+				\<Reward\>
+
+					\<Type\> BNS, FirmBasedBns\</Type\>
+
+					\<TotalAmount\>\</TotalAmount\>
+
+					\<LastTxnGainAmount\>\</LastTxnGainAmount\>
+
+				\</Reward\>
+
+			\</RewardList\>
+
+			\<ChequeList\>
+
+				\<Cheque\>
+
+					\<Type\>Player / Sozunuze Urun\</Type\>
+
+					\<Count\>\</Count\> \<!-- Player --\>
+
+					\<ExpireDate\>\</ExpireDate\>
+
+					\<Amount\>\</Amount\>
+
+					\<UsageRate\>\</UsageRate\>
+
+					\<MinTxnAmount\>\</MinTxnAmount\>
+
+					\<CampaignID\>\</CampaignID\> \<!-- Player --\>
+
+					\<ID\>\</ID\> \<!-- Sozunuze Urun --\>
+
+					\<Bitmap\>\</Bitmap\>
+
+				\</Cheque\>
+
+			\</ChequeList\>
+
+		\</RewardInqResult\>
+
+		\<UtilityPaymentInqResult\>
+
+			\<InstitutionCode\>\</InstitutionCode\>
+
+			\<SubscriberCode\>\</SubscriberCode\>
+
+			\<SubscriberName\>\</SubscriberName\>
+
+			\<InvoiceCount\>\</InvoiceCount\>
+
+			\<InvoiceList\>
+
+				\<Invoice\>
+
+					\<ID\>\</ID\>
+
+					\<DueDate\>\</DueDate\>
+
+					\<Amount\>\</Amount\>
+
+					\<AmountChangeInd\>\</AmountChangeInd\>
+
+					\<CommissionAmount\>\</CommissionAmount\>
+
+					\<RewardAmount\>\</RewardAmount\>
+
+					\<RetrefNum\>\</RetrefNum\>
+
+ 
+
+				\</Invoice\>
+
+			\</InvoiceList\>
+
+		\</UtilityPaymentInqResult\>
+
+		\<GSMUnitInqResult\>
+
+			\<InstitutionCode\>\</InstitutionCode\>
+
+			\<SubscriberCode\>\</SubscriberCode\>
+
+			\<SubscriberName\>\</SubscriberName\>
+
+			\<ItemCount\>\</ItemCount\>
+
+			\<ItemList\>
+
+				\<Item\>
+
+					\<UnitID\>\</UnitID\>
+
+					\<Quantity\>\</Quantity\>
+
+					\<Amount\>\</Amount\>
+
+					\<CommissionAmount\>\</CommissionAmount\>
+
+				\</Item\>
+
+			\</ItemList\>
+
+		\</GSMUnitInqResult\>
+
+		\<UtilityPaymentVoidInqResult\>
+
+			\<InstitutionCode\>\</InstitutionCode\>
+
+			\<SubscriberCode\>\</SubscriberCode\>
+
+			\<SubscriberName\>\</SubscriberName\>
+
+			\<InvoiceCount\>\</InvoiceCount\>
+
+			\<InvoiceList\>
+
+				\<Invoice\>
+
+					\<ID\>\</ID\>
+
+					\<DueDate\>\</DueDate\>
+
+					\<Amount\>\</Amount\>
+
+					\<RetrefNum\>\</RetrefNum\>
+
+				\</Invoice\>
+
+			\</InvoiceList\>
+
+		\</UtilityPaymentVoidInqResult\>
+
+		\<CepBankInqResult\>
+
+			\<GSMNumber\>\</GSMNumber\>
+
+			\<TxnStatusCode\>\</TxnStatusCode\>
+
+			\<SentClient\>\</SentClient\>
+
+			\<PaymentType\>Credit / Debit / Account\</PaymentType\>
+
+			\<TxnAmount\>\</TxnAmount\>
+
+			\<BonusAmount\>\</BonusAmount\>
+
+			\<InstallmentCnt\>\</InstallmentCnt\>
+
+			\<Status\>\</Status\>
+
+			\<Message\>\</Message\>
+
+		\</CepBankInqResult\>
+
+	\</Transaction\>
+
+	\<SettlementInqResult\>
+
+		\<Date\>\</Date\>
+
+		\<TransactionSummList\>
+
+			\<TransactionSumm\>
+
+				\<Type\>\</Type\>
+
+				\<Count\>\</Count\>
+
+				\<Amount\>\</Amount\>
+
+			\</TransactionSumm\>
+
+		\</TransactionSummList\>
+
+	\</SettlementInqResult\>
+
+	\<DCCInqResult\>
+
+		\<Count\>01\</Count\>
+
+		\<Markup\>0300\</Markup\>
+
+		\<CommisionRate\>0100\</CommisionRate\>
+
+		\<DCC\>
+
+			\<Currency\>0124\</Currency\>
+
+			\<CurrencySymbol\>CAD\</CurrencySymbol\>
+
+			\<TrxAmount\>000000005889\</TrxAmount\>
+
+			\<DecimalPoint\>02\</DecimalPoint\>
+
+			\<Display\>0001\</Display\>
+
+			\<ExchangeRate\>017681\</ExchangeRate\>
+
+		\</DCC\>
+
+	\</DCCInqResult\>
+
+	\<BatchInqResult\>
+
+		\<BatchInqList\>
+
+			\<TotalTxnCount\>85\</TotalTxnCount\>
+
+			\<TotalPageCount\>1\</TotalPageCount\>
+
+			\<ActPageNum\>1\</ActPageNum\>
+
+			\<BathcTxn\>
+
+				\<ID\>1\</ID\>
+
+				\<OrderID\>SIST0D26254CEB885146523E2E8D2B\</OrderID\>
+
+				\<TrxType\>On Otorizasyon Kapama\</TrxType\>
+
+				\<RetrefNum\>035815648971\</RetrefNum\>
+
+				\<CardNumberMasked\>37\*\*\*\*\*015\</CardNumberMasked\>
+
+				\<TxnAmount\>1000\</TxnAmount\>
+
+				\<Currency\>949\</Currency\>
+
+				\<InstallmentCnt\>0\</InstallmentCnt\>
+
+				\<ProvDate\>2010-12-24 15:29:13.296\</ProvDate\>
+
+			\</BathcTxn\>
+
+		\</BatchInqList\>
+
+	\</BatchInqResult\>
+
+\</VPOSResponse\>
+
+ 
+
+ 
+
+**Order;** bu alanda işlemle ilgili bilgilerin dönüşü sağlanmaktadır.          
+
+**Transaction ;** yollanılan işlemle ilgili durum bilgisinin dönüldüğü alandır.
+Sorgulama isteklerinde sorgu işleminin durumuyla ilgili cevap bu alanda
+döndürülür. Sorgu cevabı işleme özel cevap tagında yer alır.
+
+**DCCInqResult;** DCC sorgu işleminde DCC sonuç bilgilerinin dönüldüğü alandır.
+
+**BatchInqResult;** BatchInq sorgu işleminde sonuç bilgilerinin dönüldüğü
+alandır.
+
+ 
+
+4.1.2 İşlem Servisleri
+----------------------
+
 Satış
 -----
 
 Satış; işlem tutarının karta peşin veya gönderilen taksit satısına bölünerek
 borç geçilmesini sağlayan provizyon işlemidir.
 
-İşlem tipinin "sales" olarak gelmesi gerekmektedir.  
+İşlem tipinin "sales" olarak gelmesi gerekmektedir.
+
+\<Type\>sales\</Type\>  
 Tutar alanında işlem tutarı kuruş ayracı olmadan gönderilir (örn : 1100
 gönderilirse 11.00 TL dir. ). Kur alanında işlem yapılacak kur bilgisinini
-gönderilmesi gerekmektedir.  
-Kart bilgisi alanında işlem yapılan kart datasının gönderilmesi gerekmektedir.
-MotoInd alanında ecommerce işlem ise “N” mail order işlem ise “Y”
-gönderilmelidir. (mail order ; kart sahibinin bulunmadığı ortamda kart
-bilgilerinin kart sahibi dışında bir kişi tarafından girilerek yapılan işlem
-türüdür. )
+gönderilmesi gerekmektedir. Kart bilgisi alanında işlem yapılan kart datasının
+gönderilmesi gerekmektedir.
+
+ 
+
+**Zorunlu alanlar**
+
+ 
+
+\<Mode\>
+
+\<Version\>
+
+\<ProvUserID
+
+\<HashData\>
+
+\<UserID\>
+
+\<ID\>
+
+\<MerchantID\>
+
+\<IPAddress\>
+
+\<EmailAddress\>
+
+\<Number\>
+
+\<ExpireDate\>
+
+\<Type\>
+
+\<Amount\>
+
+\<CurrencyCode\>
+
+\<MotoInd\>
+
+ 
 
 **İstek Mesajı**
 
@@ -1329,8 +2444,55 @@ Taksitli Satış
 --------------
 
 Normal bir satış işlemine ek olarak, taksit bilgisinin InstallmentCnt alanında
-gönderilmesi gerekmektedir. Mesajlaşma yapısı ve cevap mesajları satış işlemi
-ile aynıdır.
+gönderilmesi gerekmektedir.
+
+Garanti ve Bonus markası ile anılan kartlara yapılan işlemlerin vadelenmesini
+sağlayan sistemdir.  Girilen işlem tutarı taksit sayısına bölünerek müşterinin
+ödeyeceği taksit tutarları belirlenir.
+
+Mesajlaşma yapısı ve cevap mesajları satış işlemi ile aynıdır.
+
+İşlem tipi : sales olacaktır. installmentCnt alanında yapılmak istenilen taksit
+sayısı yollanılacaktır. Taksit sayısı 2 ve üstü olmalıdır. Taksit yapılmayacaksa
+bu alanda değer gönderilmemelidir.
+
+            \<Type\>sales\</Type\>
+
+**Zorunlu alanlar**
+
+ 
+
+\<Mode\>
+
+\<Version\>
+
+\<ProvUserID
+
+\<HashData\>
+
+\<UserID\>
+
+\<ID\>
+
+\<MerchantID\>
+
+\<IPAddress\>
+
+\<EmailAddress\>
+
+\<Number\>
+
+\<ExpireDate\>
+
+\<Type\>
+
+\<Amount\>
+
+\<CurrencyCode\>
+
+\<MotoInd\>
+
+\<InstallmentCnt\>
 
 **İstek mesajı**
 
@@ -1372,10 +2534,54 @@ ile aynıdır.
 
 Ön otorizasyon, kart üzerindeki limite bloke konulup (konulan bloke 10 gün
 civarında bir süre ile saklanır), bir ön otorizasyon kapama isteği ile bloke
-konulan limitin karta borç geçilmesini sağlayan yapıdır. Mesajlaşma yapısı satış
-işlemi ile aynıdır. Sales işlem tipi yerine “preauth” işlem tipinin
-gönderilmesiyle gerçekleştirilir. Ön otorizasyon isteği, ön oto kapaması
-gelemediği sürece işyeri hesaplarına ve kart dönem içi işlemlerine yansımaz.
+konulan limitin karta borç geçilmesini sağlayan yapıdır. Ön otorizasyon
+mesajlaşma yapısı satış işlemi ile aynıdır. Sales işlem tipi yerine “preauth”
+işlem tipinin gönderilmesiyle gerçekleştirilir.
+
+\<Type\>preauth\</Type\>
+
+ 
+
+Ön otorizasyon isteği, ön oto kapaması gelemediği sürece işyeri hesaplarına ve
+kart dönem içi işlemlerine yansımaz.       
+
+ 
+
+**Zorunlu alanlar**
+
+ 
+
+\<Mode\>
+
+\<Version\>
+
+\<ProvUserID
+
+\<HashData\>
+
+\<UserID\>
+
+\<ID\>
+
+\<MerchantID\>
+
+\<IPAddress\>
+
+\<EmailAddress\>
+
+\<Number\>
+
+\<ExpireDate\>
+
+\<Type\>
+
+\<Amount\>
+
+\<CurrencyCode\>
+
+\<MotoInd\>
+
+ 
 
 **İstek mesajı**
 
@@ -1415,8 +2621,23 @@ kullanılan işlem tipidir.
 "postauth" işlem tipi ile gönderimi yapılır. Kapaması yapılacak siparişin,
 orderID si ve kapama yapılacak tutarın yollanması zorunludur. Ön oto tutarının
 üstünde veya altında kapama işlemi yapılabilir. Bu durum için işyeri üzerindeki
-parametrelerin az ya da fazla kapamaya göre ayarlanması gereklidir. Cevap mesajı
-satış işlemi ile aynıdır.
+parametrelerin az ya da fazla kapamaya göre ayarlanması gereklidir.
+
+İşlem tipi postauth olacaktır. Order ID alanında ön otorizasyon kapaması
+yapılacak sipariş numarası yollanmalıdır.  Amount alanında kapama tutarı
+gönderilir.
+
+ 
+
+\<OrderID\>SIST2FE2A2B9F4834E43947704B5E1C806CB\</OrderID\>
+
+\<Type\>postauth\</Type\>
+
+\<Amount\>1000\</Amount\>
+
+ 
+
+Cevap mesajı satış işlemi ile aynıdır.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     <GVPSRequest>
@@ -1449,8 +2670,51 @@ satış işlemi ile aynıdır.
 İptal
 -----
 
+İptal, yapılan bir işlemin gün içerisinde geçersiz olması için yapılan işlemdir.
+İşlemler aynı gün içerisinde iptal edilebilir. Takip eden günler için işlemin
+iptal edilmesi gerekiyorsa yapılması gereken işlem iadedir.
+
+ 
+
+İptal işleminin iptali yoktur. Bu sebeple yanlışlıkla bir iptal yapılırsa bu
+durumda ipal edilen işlemin tekrar yaptırılması gerekmektedir.
+
+**Zorunlu alanlar**
+
+ 
+
+\<Mode\>
+
+\<Version\>
+
+\<ProvUserID\>
+
+\<OrderID\>
+
+\<HashData\>
+
+\<UserID\>
+
+\<ID\>
+
+\<MerchantID\>
+
+\<IPAddress\>
+
+\<Type\>
+
+\<Amount\>
+
+\<MotoInd\>
+
+\<OriginalRetrefNum\>
+
 İptal ve iade işlemlerinde provuserID alanında PROVRFN kullanıcısı bulunmalıdır.
-İptal işlemi için işlem tipi “void” olarak gönderilmelidir.  
+İptal işlemi için işlem tipi “void” olarak gönderilmelidir.
+
+\<Type\>void\</Type\>
+
+  
 OrderID alanında iptali yapılacak siparişin numarasının gönderilmesi
 gerekmektedir. OrijinalRetrefnum alanında iptal edilecek işlemin numarası
 yollanmalıdır. Cevap mesajı satış işlemi ile aynıdır.
@@ -1484,8 +2748,45 @@ yollanmalıdır. Cevap mesajı satış işlemi ile aynıdır.
 İade
 ----
 
+İade bir işlemin aynı gün içerisinde kısmi tutarının ya da takip eden günler
+için tamamının ya da bir kısminın karta geri yansıtılması için yapılan işlemdir.
+
+**Zorunlu alanlar**
+
+ 
+
+\<Mode\>
+
+\<Version\>
+
+\<ProvUserID\>
+
+\<OrderID\>
+
+\<HashData\>
+
+\<UserID\>
+
+\<ID\>
+
+\<MerchantID\>
+
+\<IPAddress\>
+
+\<Type\>
+
+\<Amount\>
+
+\<MotoInd\>
+
+\<OriginalRetrefNum\>
+
 İptal ve iade işlemlerinde provuserID alanında PROVRFN kullanıcısı bulunmalıdır.
-iadel işlemi için işlem tipi “refund” olarak gönderilmelidir.  
+iadel işlemi için işlem tipi “refund” olarak gönderilmelidir.
+
+\<Type\>refund\</Type\>
+
+  
 OrderID alanında iadesi yapılacak siparişin numarasının gönderilmesi
 gerekmektedir. Amount alanında yaspılan iade tutarı gönderilir. İade tutarı
 işlem tutarında yüksek bir tutar olamaz.
@@ -1519,13 +2820,234 @@ Cevap mesajı satış işlemi ile aynıdır.
 
  
 
-Ödül Sorgu ve Ödül Kullanımı
-----------------------------
+Ödül Sorgu
+----------
 
-Satış işlemine ek olarak , ödül kullanımı yapılacak ise, kullanılacak ödül
-bilgisi rewardlist tagında gönderilir. Bonus kullanım işleminde ödül tipi
-bilgisi BNS olacaktır. Ödül tutarı , işlem tutarı gibi kuruş ayrımı olmadan
-gönderilir. Cevap mesajı satış işlemi ile aynıdır.
+Bonus sorgulama işlemi ile işlem yapılan kartta var olan tüm ödül tipleri ile
+çek tanımı olup olmadığı kontrol edilir.  
+
+Satış işlemi ile aynı yapıdadır. Sadece işlem tipi alanında sales yerine
+“rewardinq” ifadesinin yollanması gerekir.
+
+\<Type\>rewardinq\</Type\>
+
+Sorgulama sonucunda “RewardInqResult” alanında kartta var BNS, FBB bonus
+miktarları ayrıca çek tanımı varsa tanımlı olan çekler döner.
+
+ 
+
+Amount alanı boş gönderilmemelidir. Minimun 1 değerinin gönderilmesi
+gerekmektedir.
+
+ 
+
+**İstek Mesajı**
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<?xml version="1.0" encoding="UTF-8"?>
+<GVPSRequest>
+	<Mode>PROD</Mode>
+	<Version>v0.01</Version>
+	<ChannelCode></ChannelCode>
+	<Terminal>
+		<ProvUserID>PROVAUT</ProvUserID>
+		<HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
+		<UserID>XXXX</UserID>
+		<ID>30691292</ID>
+		<MerchantID>3424113</MerchantID>
+	</Terminal>
+	<Customer>
+		<IPAddress>127.0.0.1</IPAddress>
+		<EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+	</Customer>
+	<Card>
+		<Number>5549609023403012</Number>
+		<ExpireDate>1015</ExpireDate>
+		<CVV2>788</CVV2>
+	</Card>
+	<Order>
+		<OrderID></OrderID>
+		<GroupID></GroupID>
+		<AddressList>
+			<Address>
+				<Type>S</Type>
+				<Name></Name>
+				<LastName></LastName>
+				<Company></Company>
+				<Text></Text>
+				<District></District>
+				<City></City>
+				<PostalCode></PostalCode>
+				<Country></Country>
+				<PhoneNumber></PhoneNumber>
+			</Address>
+		</AddressList>
+	</Order>
+	<Transaction>
+		<Type>rewardinq</Type>
+		<InstallmentCnt></InstallmentCnt>
+		<Amount>1</Amount>
+		<CurrencyCode>949</CurrencyCode>
+		<CardholderPresentCode>0</CardholderPresentCode>
+		<MotoInd>N</MotoInd>
+		<Secure3D>
+			<AuthenticationCode></AuthenticationCode>
+			<SecurityLevel></SecurityLevel>
+			<TxnID></TxnID>
+			<Md></Md>
+		</Secure3D>
+	</Transaction>
+</GVPSRequest>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
+
+**Başarılı İşlem Mesajı**
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<GVPSResponse>
+	<Mode />
+	<Terminal>
+		<ProvUserID>PROVAUT</ProvUserID>
+		<UserID>XXXX</UserID>
+		<ID>30691292</ID>
+		<MerchantID>3424113</MerchantID>
+	</Terminal>
+	<Customer>
+		<IPAddress>127.0.0.1</IPAddress>
+		<EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+	</Customer>
+	<Order>
+		<OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
+		<GroupID />
+	</Order>
+	<Transaction>
+		<Response>
+			<Source>HOST</Source>
+			<Code>00</Code>
+			<ReasonCode>00</ReasonCode>
+			<Message>Approved</Message>
+			<ErrorMsg />
+			<SysErrMsg />
+		</Response>
+		<RetrefNum>311615674611</RetrefNum>
+		<AuthCode />
+		<BatchNum>000008</BatchNum>
+		<SequenceNum>000014</SequenceNum>
+		<ProvDate>20130426 15:34:34</ProvDate>
+		<CardNumberMasked>554960******3012</CardNumberMasked>
+		<CardHolderName />
+		<CardType>BONUS</CardType>
+		<HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
+		<HostMsgList />
+		<RewardInqResult>
+			<RewardList>
+				<Reward>
+					<Type>FBB</Type>
+					<TotalAmount>148988</TotalAmount>
+					<LastTxnGainAmount>0</LastTxnGainAmount>
+				</Reward>
+				<Reward>
+					<Type>BNS</Type>
+					<TotalAmount>4494</TotalAmount>
+					<LastTxnGainAmount>0</LastTxnGainAmount>
+				</Reward>
+			</RewardList>
+			<ChequeList>
+				<Cheque>
+					<Type>P</Type>
+					<Amount>500</Amount>
+					<Count>280</Count>
+					<ExpireDate>20200101</ExpireDate>
+					<UsageRate>0000</UsageRate>
+					<MinTxnAmount>1</MinTxnAmount>
+					<ID>0000006533</ID>
+					<Bitmap>3C00</Bitmap>
+					<Description />
+				</Cheque>
+			</ChequeList>
+		</RewardInqResult>
+	</Transaction>
+</GVPSResponse>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Başarısız İşlem Mesajı**
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<GVPSResponse>
+	<Mode>
+	</Mode>
+	<Order>
+		<OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
+		<GroupID>
+		</GroupID>
+	</Order>
+	<Transaction>
+		<Response>
+			<Source>HOST</Source>
+			<Code>54</Code>
+			<ReasonCode>54</ReasonCode>
+			<Message>Declined</Message>
+			<ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
+			<SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
+		</Response>
+		<RetrefNum>105809652540</RetrefNum>
+		<AuthCode>
+		</AuthCode>
+		<BatchNum>000574</BatchNum>
+		<SequenceNum>000510</SequenceNum>
+		<ProvDate>20110227 09:40:48</ProvDate>
+		<CardNumberMasked></CardNumberMasked>
+		<CardHolderName>HA*** YIL***</CardHolderName>
+		<HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
+		<HostMsgList>
+		</HostMsgList>
+		<RewardInqResult>
+			<RewardList>
+			</RewardList>
+			<ChequeList>
+			</ChequeList>
+		</RewardInqResult>
+	</Transaction>
+</GVPSResponse>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
+
+Ödül Kullanımlı Satış
+---------------------
+
+Bonus ile satın alma yapılmasını sağlayan işlem tipidir. Mesajlaşma yapısı satış
+ile aynıdır. Sadece satın alma yapılırken ödül kullanımı da yapılacaksa
+kullanılacak ödül bilgisi rewardlist tagında gönderilir. Bonus kullanım
+işleminde ödül tipi bilgisi BNS olacaktır. Ödül tutarı , işlem tutarı gibi kuruş
+ayrımı olmadan gönderilir.
+
+Amount alanında toplam işlem tutarı yollanılır. UsedAmount alanında kullanılacak
+bonus oranı yollanılır.  Kart tarafına amount – usedbonus  tutarı kadar borç
+geçilir. Kullanılan bonus kart bonuslarından  düşürülür.
+
+ 
+
+**İşleme Özel Alanlar**
+
+ 
+
+\<RewardList\>
+
+\<Reward\>
+
+\<Type\>BNS\</Type\>
+
+\<UsedAmount\>955\</UsedAmount\>
+
+\</Reward\>
+
+\</RewardList\>
+
+ 
+
+Cevap mesajı satış işlemi ile aynıdır.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     <GVPSRequest>
@@ -1565,6 +3087,10 @@ gönderilir. Cevap mesajı satış işlemi ile aynıdır.
         </Transaction>
     </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
+
+Kart üzerindeki bonus bilgisinin alınması için kullanılan işlem tipidir.
 
  
 
