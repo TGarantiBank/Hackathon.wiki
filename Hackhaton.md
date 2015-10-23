@@ -1286,363 +1286,185 @@ tipine göre gönderilmesi gereken veya boş bırakılabilecek parametreler bulu
 
 Tüm parametreler ve bulundukları alanlar aşağı da yer almaktadır.
 
-\<VPOSRequest\>
-
-          \<Mode\>\</Mode\>
-
-          \<APIVersion\>\</APIVersion\>
-
-          \<Terminal\>
-
-                    \<ProvUserID\>\</ProvUserID\>
-
-                    \<HashData\>\</HashData\>
-
-                    \<UserID\>\</UserID\>
-
-                    \<ID\>\</ID\>
-
-                    \<MerchantID\>\</MerchantID\>
-
-          \</Terminal\>
-
-          \<Customer\>
-
-                        \<IPAddress\>\</IPAddress\>
-
-                    \<EmailAddr\>\</EmailAddr\>
-
-          \</Customer\>
-
-          \<Card\>
-
-                    \<Number\>\</Number\>
-
-                    \<ExpireDate\>\</ExpireDate\>
-
-                    \<CVV2\>\</CVV2\>
-
-          \</Card\>
-
-          \<Order\>
-
-                    \<ID\>\</ID\>
-
-                    \<GroupID\>\</GroupID\>
-
-                    \<ItemList\>
-
-                              \<Item\>
-
-                                       \<Number\>\</Number\>
-
-                                       \<ProductID\>\</ProductID\>
-
-                                       \<ProductCode\>\</ProductCode\>
-
-                                       \<Quantity\>\</Quantity\>
-
-                                       \<Price\>\</Price\>
-
-                                       \<TotalAmount\>\</TotalAmount\>
-
-                                       \<Description\>\</Description\>
-
-                              \</Item\>
-
-                    \</ItemList\>
-
-                    \<AddressList\>
-
-                              \<Address\>
-
-                                       \<Type\>\</Type\>
-
-                                       \<Name\>\</Name\>
-
-                                       \<LastName\>\</LastName\>
-
-                                        \<Company\>\</Company\>
-
-                                       \<Text\>\</Text\>
-
-                                       \<District\>\</District\>
-
-                                       \<City\>\</City\>
-
-                                       \<PostalCode\>\</PostalCode\>
-
-                                       \<Country\>\</Country\>
-
-                                       \<PhoneNumber\>\</PhoneNumber\>
-
-                              \</Address\>
-
-                    \</AddressList\>
-
-                    \<Recurring\>
-
-                              \<Type\>\</Type\>
-
-                              \<TotalPaymentNum\>\</TotalPaymentNum\>
-
-                              \<FrequencyType\>\</FrequencyType\>
-
-                              \<FrequencyInterval\>\</FrequencyInterval\>
-
-                              \<StartDate\>\</StartDate\>
-
-                              \<PaymentNum\>\</PaymentNum\>
-
-                              \<PaymentList\>
-
-                                       \<Payment\>
-
-                                                 \< PaymentNum \>\</ PaymentNum
-\>
-
-                                                 \< Amount \>\</ Amount \>
-
-                                       \</Payment\>
-
-                              \</PaymentList\>
-
-                    \</ Recurring \>
-
-                    \<CommentList\>              
-
-                              \<Comment\>
-
-                                       \<Number\>\</Number\>               
-
-                                       \<Text\>\</Text\>
-
-                              \</Comment\>
-
-                    \</CommentList\>
-
-\<StartDate\>01/12/2010 11:11\</StartDate\>   
-
-                    \<EndDate\>08/12/2010 11:11\</EndDate\>
-
-                    \<ListPageNum\>\</ ListPageNum \>
-
-          \</Order\>
-
-          \<Transaction\>
-
-                    \<Type\>\</Type\>
-
-          \<SubType\>extre\</SubType\>
-
-                    \<ChannelCode\>\</ChannelCode\>
-
-                    \<InstallmentCnt\>\</InstallmentCnt\>
-
-                    \<Amount\>\</Amount\>
-
-                    \<CurrencyCode\>\</CurrencyCode\>
-
-                    \<OriginalRetrefNum\>\</OriginalRetrefNum\>
-
-                    \<DelayDayCount\>\</DelayDayCount\>
-
-                    \<DownPaymentRate\>\</DownPaymentRate\>
-
-                   
-\<CardholderPresentCode\>\</CardholderPresentCode\>          
-
-                    \<MotoInd\>\</MotoInd\> \<!-- E/H --\>
-
-                    \<BatchNum\>546\</BatchNum\>
-
-\<CampaingCode\>51170390\</CampaingCode\> 
-
-\<FirmCardNo\>6072140039194927\</FirmCardNo\>
-
-                              \<UtilityPaymentInq\>
-
-                              \<InstitutionCode\>\</InstitutionCode\>
-
-                              \<SubscriberCode\>\</SubscriberCode\>
-
-                    \</UtilityPaymentInq\>
-
-                    \<UtilityPaymentVoidInq\>
-
-                              \<InstitutionCode\>\</InstitutionCode\>
-
-                              \<SubscriberCode\>\</SubscriberCode\>
-
-                    \</UtilityPaymentVoidInq\>
-
-                    \<GSMUnitInq\>
-
-                              \<InstitutionCode\>\</InstitutionCode\>
-
-                              \<SubscriberCode\>\</SubscriberCode\>
-
-                              \<Quantity\>\</Quantity\>
-
-                    \</GSMUnitInq\>
-
-                    \<UtilityPayment\>
-
-                              \<InstitutionCode\>\</InstitutionCode\>
-
-                              \<SubscriberCode\>\</SubscriberCode\>
-
-                              \<InvoiceID\>\</InvoiceID\>
-
-                              \<Amount\>\</Amount\>
-
-                    \</UtilityPayment\>
-
-                    \<GSMUnitSales\>
-
-                              \<InstitutionCode\>\</InstitutionCode\>
-
-                              \<SubscriberCode\>\</SubscriberCode\>
-
-                              \<UnitID\>\</UnitID\>
-
-                              \<Quantity\>\</Quantity\>
-
-                              \<Amount\>\</Amount\>
-
-                    \</GSMUnitSales\>
-
-                    \<CepBank\>
-
-                              \<GSMNumber\>\</GSMNumber\>
-
-                              \<PaymentType\>Credit / Debit /
-Account\</PaymentType\>
-
-                    \</CepBank\>
-
-                    \<CepBankInq\>
-
-                              \<GSMNumber\>\</GSMNumber\>
-
-                    \</CepBankInq\>
-
-                    \<3DSecure\>
-
-                              \<AuthenticationCode\>\</AuthenticationCode\>
-
-                              \<SecurityLevel\>\</SecurityLevel\>
-
-                              \<TxnID\>\</TxnID\>
-
-                              \<MD\>\</MD\>
-
-                    \</3DSecure\>
-
-                    \<RewardList\>
-
-                              \<Reward\>
-
-                                       \<Type\>\</Type\>
-
-                                       \<UsedAmount\>\</UsedAmount\>
-
-                                       \<GainedAmount\>\</GainedAmount\>
-
-                              \</Reward\>
-
-                    \</RewardList\>
-
-                    \<ChequeList\>
-
-                              \<Cheque\>
-
-                                       \<Type\>Player / Sözünüze
-Ürün\</Type\>          
-
-                                       \<Amount\>\</Amount\>
-
-                                       \<Count\>\</Count\> \<!-- Player --\>
-
-                                       \<ID\>\</ID\> \<!-- Sözünüze Ürün--\>
-
-                                       \<Bitmap\>\</Bitmap\>
-
-                              \</Cheque\>
-
-                    \</ChequeList\>
-
-                    \<MoneyCard\>
-
-                              \<InvoiceAmount\>\</InvoiceAmount\>
-
-                             
-\<MigrosCCDiscountAmount\>\</MigrosCCDiscountAmount\>
-
-                              \<PaymentAmount\>\</PaymentAmount\>
-
-                              \<ExtraDiscountAmount\>\</ExtraDiscountAmount\>
-
-                             
-\<ProductBasedDiscountAmount\>\</ProductBasedDiscountAmount\>
-
-                    \</MoneyCard\>
-
-\<BINInq\>
-
-          \<Group\>A\</Group\>
-
-          \<CardType\>A\</CardType\>
-
-\</BINInq\>
-
-\<Verification\>
-
-\<Identity\>51766596320\</Identity\>
-
-\</Verification\>
-
-\<DCC\>
-
-\<Currency\>949\</Currency\>
-
-\</DCC\>
-
-\<DelayedSales\>
-
-\<DelayedSalesType\>1\</DelayedSalesType\>
-
-\<PaymentList\>
-
- \<Payment\>
-
-   \<PaymentNum\>1\</PaymentNum\>
-
-   \<DueDate\>20110501\</DueDate\>
-
-   \<Amount\>1010\</Amount\>
-
-  \</Payment\>
-
- \</PaymentList\>
-
-\</DelayedSales\>
-
-\<Prepaid\>
-
-\<UniqueID\>200510534479\</UniqueID\>
-
-\</Prepaid\>
-
-          \</Transaction\>
-
-\<SettlementInq\>
-
-                    \<Date\>20110301\</Date\>
-
-\</SettlementInq\>
-
-\</VPOSRequest\>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<VPOSRequest>
+	<Mode></Mode>
+	<APIVersion></APIVersion>
+	<Terminal>
+		<ProvUserID></ProvUserID>
+		<HashData></HashData>
+		<UserID></UserID>
+		<ID></ID>
+		<MerchantID></MerchantID>
+	</Terminal>
+	<Customer>
+		<IPAddress></IPAddress>
+		<EmailAddr></EmailAddr>
+	</Customer>
+	<Card>
+		<Number></Number>
+		<ExpireDate></ExpireDate>
+		<CVV2></CVV2>
+	</Card>
+
+	<Order>
+		<ID></ID>
+		<GroupID></GroupID>
+		<ItemList>
+			<Item>
+				<Number></Number>
+				<ProductID></ProductID>
+				<ProductCode></ProductCode>
+				<Quantity></Quantity>
+				<Price></Price>
+				<TotalAmount></TotalAmount>
+				<Description></Description>
+			</Item>
+		</ItemList>
+		<AddressList>
+			<Address>
+				<Type></Type>
+				<Name></Name>
+				<LastName></LastName>
+				<Company></Company>
+				<Text></Text>
+				<District></District>
+				<City></City>
+				<PostalCode></PostalCode>
+				<Country></Country>
+				<PhoneNumber></PhoneNumber>
+			</Address>
+		</AddressList>
+		<Recurring>
+			<Type></Type>
+			<TotalPaymentNum></TotalPaymentNum>
+			<FrequencyType></FrequencyType>
+			<FrequencyInterval></FrequencyInterval>
+			<StartDate></StartDate>
+			<PaymentNum></PaymentNum>
+			<PaymentList>
+				<Payment>
+					< PaymentNum ></ PaymentNum >
+					< Amount ></ Amount >
+				</Payment>
+			</PaymentList>
+			</ Recurring >
+			<CommentList>
+				<Comment>
+					<Number></Number>
+					<Text></Text>
+				</Comment>
+			</CommentList>
+			<StartDate>01/12/2010 11:11</StartDate>
+			<EndDate>08/12/2010 11:11</EndDate>
+			<ListPageNum></ ListPageNum >
+	</Order>
+	<Transaction>
+		<Type></Type>
+		<SubType>extre</SubType>
+		<ChannelCode></ChannelCode>
+		<InstallmentCnt></InstallmentCnt>
+		<Amount></Amount>
+		<CurrencyCode></CurrencyCode>
+		<OriginalRetrefNum></OriginalRetrefNum>
+		<DelayDayCount></DelayDayCount>
+		<DownPaymentRate></DownPaymentRate>
+		<CardholderPresentCode></CardholderPresentCode>
+		<MotoInd></MotoInd> <!-- E/H -->
+		<BatchNum>546</BatchNum>
+		<CampaingCode>51170390</CampaingCode>
+		<FirmCardNo>6072140039194927</FirmCardNo>
+		<UtilityPaymentInq>
+			<InstitutionCode></InstitutionCode>
+			<SubscriberCode></SubscriberCode>
+		</UtilityPaymentInq>
+		<UtilityPaymentVoidInq>
+			<InstitutionCode></InstitutionCode>
+			<SubscriberCode></SubscriberCode>
+		</UtilityPaymentVoidInq>
+		<GSMUnitInq>
+			<InstitutionCode></InstitutionCode>
+			<SubscriberCode></SubscriberCode>
+			<Quantity></Quantity>
+		</GSMUnitInq>
+		<UtilityPayment>
+			<InstitutionCode></InstitutionCode>
+			<SubscriberCode></SubscriberCode>
+			<InvoiceID></InvoiceID>
+			<Amount></Amount>
+		</UtilityPayment>
+		<GSMUnitSales>
+			<InstitutionCode></InstitutionCode>
+			<SubscriberCode></SubscriberCode>
+			<UnitID></UnitID>
+			<Quantity></Quantity>
+			<Amount></Amount>
+		</GSMUnitSales>
+		<CepBank>
+			<GSMNumber></GSMNumber>
+			<PaymentType>Credit / Debit / Account</PaymentType>
+		</CepBank>
+		<CepBankInq>
+			<GSMNumber></GSMNumber>
+		</CepBankInq>
+		<3DSecure>
+		<AuthenticationCode></AuthenticationCode>
+		<SecurityLevel></SecurityLevel>
+		<TxnID></TxnID>
+		<MD></MD>
+		</3DSecure>
+		<RewardList>
+			<Reward>
+				<Type></Type>
+				<UsedAmount></UsedAmount>
+				<GainedAmount></GainedAmount>
+			</Reward>
+		</RewardList>
+		<ChequeList>
+			<Cheque>
+				<Type>Player / Sözünüze Ürün</Type>
+				<Amount></Amount>
+				<Count></Count> <!-- Player -->
+				<ID></ID> <!-- Sözünüze Ürün -->
+				<Bitmap></Bitmap>
+			</Cheque>
+		</ChequeList>
+		<MoneyCard>
+			<InvoiceAmount></InvoiceAmount>
+			<MigrosCCDiscountAmount></MigrosCCDiscountAmount>
+			<PaymentAmount></PaymentAmount>
+			<ExtraDiscountAmount></ExtraDiscountAmount>
+			<ProductBasedDiscountAmount></ProductBasedDiscountAmount>
+		</MoneyCard>
+		BINInq>
+		<Group>A</Group>
+		<CardType>A</CardType>
+	</BINInq>
+		<Verification>
+			<Identity>51766596320</Identity>
+		</Verification>
+		<DCC>
+			<Currency>949</Currency>
+		</DCC>
+		<DelayedSales>
+			<DelayedSalesType>1</DelayedSalesType>
+			<PaymentList>
+				<Payment>
+					<PaymentNum>1</PaymentNum>
+					<DueDate>20110501</DueDate>
+					<Amount>1010</Amount>
+				</Payment>
+			</PaymentList>
+		</DelayedSales>
+		<Prepaid>
+			<UniqueID>200510534479</UniqueID>
+		</Prepaid>
+	</Transaction>
+	<SettlementInq>
+		<Date>20110301</Date>
+	</SettlementInq>
+</VPOSRequest>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
 
@@ -1702,567 +1524,281 @@ VPOSResponse tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibid
 
  
 
-\<VPOSResponse\>
-
-	\<Mode\>\</Mode\>
-
-	\<Order\>
-
-		\<OrderID\>\</OrderID\>
-
-		\<GroupID\>\</GroupID\>
-
-		\<CommercialCardLimit\>257217315\</CommercialCardLimit\>
-
-		\<GroupID\>
-
-			\<ChargeType\>\</ChargeType\>
-
-			\<PreAuthAmount\>\</PreAuthAmount\>
-
-			\<PreAuthDate\>\</PreAuthDate\>
-
-			\<AuthAmount\>\</AuthAmount\>
-
-			\<AuthDate\>
-
-			\</AuthDate\>
-
-		\</GroupID\>
-
-		\<OrderHistInqResult\>
-
-			\<OrderHistInqResult\>
-
-				\<OrderTxn\>
-
-					\<Type\>\</Type\>
-
-					\<Status\>\</Status\>
-
-					\<PreAuthAmount\>\</PreAuthAmount\>
-
-					\<AuthAmount\>\</AuthAmount\>
-
-					\<PreAuthDate\>
-
-					\</PreAuthDate\>
-
-					\<AuthDate\>
-
-					\</AuthDate\>
-
-					\<VoidDate\>
-
-					\</VoidDate\>
-
-					\<RetrefNum\>
-
-					\</RetrefNum\>
-
-					\<AuthCode\>
-
-					\</AuthCode\>
-
-					\<ReturnCode\>
-
-					\</ReturnCode\>
-
-					\<BatchNum\>
-
-					\</BatchNum\>
-
-				\</OrderTxn\>
-
-			\</OrderHistInqResult\>
-
-		\</OrderHistInqResult\>
-
-		\<OrderListInqResult\>
-
-			\<OrderTxnList\>
-
-				\<TotalTxnCount\>13\</TotalTxnCount\>
-
-				\<TotalPageCount\>1\</TotalPageCount\>
-
-				\<ActPageNum\>1\</ActPageNum\>
-
-				\<OrderTxn\>
-
-					\<Id\>1\</Id\>
-
-					\<LastTrxDate\>2010-12-01 11:50:38\</LastTrxDate\>
-
-					\<TrxType\>Satis\</TrxType\>
-
-					\<OrderID\>ZAMAN123456789XYZ142\</OrderID\>
-
-					\<Name /\>
-
-					\<CardNumberMasked\>\</CardNumberMasked\>
-
-					\<ExpireDate\>1212\</ExpireDate\>
-
-					\<BankBin\>467293\</BankBin\>
-
-					\<BatchNum\>53400\</BatchNum\>
-
-					\<AuthCode\>552343\</AuthCode\>
-
-					\<RetrefNum\>033511648343\</RetrefNum\>
-
-					\<OrigRetrefNum /\>
-
-					\<InstallmentCnt\>Pesin\</InstallmentCnt\>
-
-					\<Status\>Basarili\</Status\>
-
-					\<AuthAmount\>100\</AuthAmount\>
-
-					\<CurrencyCode\>TL\</CurrencyCode\>
-
-					\<SafeType /\>
-
-					\<Comment1 /\>
-
-					\<Comment2 /\>
-
-					\<Comment3 /\>
-
-					\<UserId\>PROVAUT\</UserId\>
-
-					\<Settlement\>Y\</Settlement\>
-
-					\<EmailAddress /\>
-
-					\<RecurringTotalPaymentNum\>\</RecurringTotalPaymentNum\>
-
-					\<RecurringLastPaymentNum\>0\</RecurringLastPaymentNum\>
-
-					\<RecurringTxnAmount\>null\</RecurringTxnAmount\>
-
-					\<ResponseCode\>00\</ResponseCode\>
-
-					\<SysErrMsg /\>
-
-				\</OrderTxn\>
-
-				\<OrderListInqResult\>
-
-					\<OrderTxnList\>
-
-						\<ItemInqResult\>
-
-							\<ItemInqList\>
-
-								\<Item\>
-
-									\<Number\>1\</Number\>
-
-									\<ProductID\>1063616729\</ProductID\>
-
-									\<ProductCode\>1063616729\</ProductCode\>
-
-									\<Quantity\>1\</Quantity\>
-
-									\<Price\>100\</Price\>
-
-									\<TotalAmount\>100\</TotalAmount\>
-
-									\<Description\>Cvv Control\</Description\>
-
-									\<TrxRetrefNum\>214316664556\</TrxRetrefNum\>
-
-									\<TrxResponseMessage\>Declined\</TrxResponseMessage\>
-
-									\<TrxResponseCode\>58\</TrxResponseCode\>
-
-									\<TrxReasonCode\>58\</TrxReasonCode\>
-
-								\</Item\>
-
-							\</ItemInqList\>
-
-						\</ItemInqResult\>
-
-						\<CardListInqResult\>
-
-							\<CardTxnList\>
-
-								\<TotalTxnCount\>22\</TotalTxnCount\>
-
-								\<TotalPageCount\>1\</TotalPageCount\>
-
-								\<ActPageNum\>1\</ActPageNum\>
-
-								\<CardTxn\>
-
-									\<Id\>1\</Id\>
-
-									\<LastTrxDate\>2010-12-01 11:04:49\</LastTrxDate\>
-
-									\<TrxType\>Satis\</TrxType\>
-
-									\<OrderID\>SISTCE1D937EA508A002375\</OrderID\>
-
-									\<Name /\>
-
-									\<CardNumberMasked\>\</CardNumberMasked\>
-
-									\<BankBin\>554960\</BankBin\>
-
-									\<BatchNum\>53400\</BatchNum\>
-
-									\<AuthCode\>831579\</AuthCode\>
-
-									\<RetrefNum\>033511648341\</RetrefNum\>
-
-									\<InstallmentCnt\>Pesin\</InstallmentCnt\>
-
-									\<Status\>Basarili\</Status\>
-
-									\<AuthAmount\>100\</AuthAmount\>
-
-									\<CurrencyCode\>TL\</CurrencyCode\>
-
-									\<SafeType /\>
-
-									\<Comment1 /\>
-
-									\<Comment2 /\>
-
-									\<Comment3 /\>
-
-								\</CardTxn\>
-
-							\</CardTxnList\>
-
-						\</CardListInqResult\>
-
-	\</Order\>
-
-	\<Transaction\>
-
-		\<Response\>
-
-			\<Source\>HOST\</Source\>
-
-			\<Code\>96\</Code\>
-
-			\<ReasonCode\>9600\</ReasonCode\>
-
-			\<Message\>Declined\</Message\>
-
-			\<ErrorMsg\>Expire card\</ErrorMsg\>
-
-			\<SysErrMsg\>Son kullanma tarihi hatali\</SysErrMsg\>
-
-			\<HashData\>\</HashData\>
-
-		\</Response\>
-
-		\<RetrefNum\>\</RetrefNum\>
-
-		\<AuthCode\>\</AuthCode\>
-
-		\<BatchNum\>\</BatchNum\>
-
-		\<SequenceNum\>\</SequenceNum\>
-
-		\<ProvDate\>\</ProvDate\>
-
-		\<CardNumberMasked\>558699\*\*\*\*\*\*8019\</CardNumberMasked\>
-
-		\<CardHolderName\>\</CardHolderName\>
-
-		\<CardType\>ORTAK\</CardType\>
-
-		\<HostMsgList\>
-
-			\<HostMsg\>\</HostMsg\>
-
-		\</HostMsgList\>
-
-		\<ExtendedCreditResult\>
-
-			\<TotalAmount\>\</TotalAmount\>
-
-			\<InterestAmount\>\</InterestAmount\>
-
-			\<BITTAmount\>\</BITTAmount\>
-
-			\<RUSFAmount\>\</RUSFAmount\>
-
-			\<InterestRate\>\</InterestRate\>
-
-			\<BITTRate\>\</BITTRate\>
-
-			\<RUSFRate\>\</RUSFRate\>
-
-			\<InstallmentCnt\>\</InstallmentCnt\>
-
-			\<PaymentList\>
-
-				\<Payment\>
-
-					\<InstallmentNumber\>\</InstallmentNumber\>
-
- 
-
-					\<DueDate\>\</DueDate\>
-
-					\<Amount\>\</Amount\>
-
-				\</Payment\>
-
-			\</PaymentList\>
-
-		\</ExtendedCreditResult\>
-
-		\<RewardInqResult\>
-
-			\<RewardList\>
-
-				\<Reward\>
-
-					\<Type\> BNS, FirmBasedBns\</Type\>
-
-					\<TotalAmount\>\</TotalAmount\>
-
-					\<LastTxnGainAmount\>\</LastTxnGainAmount\>
-
-				\</Reward\>
-
-			\</RewardList\>
-
-			\<ChequeList\>
-
-				\<Cheque\>
-
-					\<Type\>Player / Sozunuze Urun\</Type\>
-
-					\<Count\>\</Count\> \<!-- Player --\>
-
-					\<ExpireDate\>\</ExpireDate\>
-
-					\<Amount\>\</Amount\>
-
-					\<UsageRate\>\</UsageRate\>
-
-					\<MinTxnAmount\>\</MinTxnAmount\>
-
-					\<CampaignID\>\</CampaignID\> \<!-- Player --\>
-
-					\<ID\>\</ID\> \<!-- Sozunuze Urun --\>
-
-					\<Bitmap\>\</Bitmap\>
-
-				\</Cheque\>
-
-			\</ChequeList\>
-
-		\</RewardInqResult\>
-
-		\<UtilityPaymentInqResult\>
-
-			\<InstitutionCode\>\</InstitutionCode\>
-
-			\<SubscriberCode\>\</SubscriberCode\>
-
-			\<SubscriberName\>\</SubscriberName\>
-
-			\<InvoiceCount\>\</InvoiceCount\>
-
-			\<InvoiceList\>
-
-				\<Invoice\>
-
-					\<ID\>\</ID\>
-
-					\<DueDate\>\</DueDate\>
-
-					\<Amount\>\</Amount\>
-
-					\<AmountChangeInd\>\</AmountChangeInd\>
-
-					\<CommissionAmount\>\</CommissionAmount\>
-
-					\<RewardAmount\>\</RewardAmount\>
-
-					\<RetrefNum\>\</RetrefNum\>
-
- 
-
-				\</Invoice\>
-
-			\</InvoiceList\>
-
-		\</UtilityPaymentInqResult\>
-
-		\<GSMUnitInqResult\>
-
-			\<InstitutionCode\>\</InstitutionCode\>
-
-			\<SubscriberCode\>\</SubscriberCode\>
-
-			\<SubscriberName\>\</SubscriberName\>
-
-			\<ItemCount\>\</ItemCount\>
-
-			\<ItemList\>
-
-				\<Item\>
-
-					\<UnitID\>\</UnitID\>
-
-					\<Quantity\>\</Quantity\>
-
-					\<Amount\>\</Amount\>
-
-					\<CommissionAmount\>\</CommissionAmount\>
-
-				\</Item\>
-
-			\</ItemList\>
-
-		\</GSMUnitInqResult\>
-
-		\<UtilityPaymentVoidInqResult\>
-
-			\<InstitutionCode\>\</InstitutionCode\>
-
-			\<SubscriberCode\>\</SubscriberCode\>
-
-			\<SubscriberName\>\</SubscriberName\>
-
-			\<InvoiceCount\>\</InvoiceCount\>
-
-			\<InvoiceList\>
-
-				\<Invoice\>
-
-					\<ID\>\</ID\>
-
-					\<DueDate\>\</DueDate\>
-
-					\<Amount\>\</Amount\>
-
-					\<RetrefNum\>\</RetrefNum\>
-
-				\</Invoice\>
-
-			\</InvoiceList\>
-
-		\</UtilityPaymentVoidInqResult\>
-
-		\<CepBankInqResult\>
-
-			\<GSMNumber\>\</GSMNumber\>
-
-			\<TxnStatusCode\>\</TxnStatusCode\>
-
-			\<SentClient\>\</SentClient\>
-
-			\<PaymentType\>Credit / Debit / Account\</PaymentType\>
-
-			\<TxnAmount\>\</TxnAmount\>
-
-			\<BonusAmount\>\</BonusAmount\>
-
-			\<InstallmentCnt\>\</InstallmentCnt\>
-
-			\<Status\>\</Status\>
-
-			\<Message\>\</Message\>
-
-		\</CepBankInqResult\>
-
-	\</Transaction\>
-
-	\<SettlementInqResult\>
-
-		\<Date\>\</Date\>
-
-		\<TransactionSummList\>
-
-			\<TransactionSumm\>
-
-				\<Type\>\</Type\>
-
-				\<Count\>\</Count\>
-
-				\<Amount\>\</Amount\>
-
-			\</TransactionSumm\>
-
-		\</TransactionSummList\>
-
-	\</SettlementInqResult\>
-
-	\<DCCInqResult\>
-
-		\<Count\>01\</Count\>
-
-		\<Markup\>0300\</Markup\>
-
-		\<CommisionRate\>0100\</CommisionRate\>
-
-		\<DCC\>
-
-			\<Currency\>0124\</Currency\>
-
-			\<CurrencySymbol\>CAD\</CurrencySymbol\>
-
-			\<TrxAmount\>000000005889\</TrxAmount\>
-
-			\<DecimalPoint\>02\</DecimalPoint\>
-
-			\<Display\>0001\</Display\>
-
-			\<ExchangeRate\>017681\</ExchangeRate\>
-
-		\</DCC\>
-
-	\</DCCInqResult\>
-
-	\<BatchInqResult\>
-
-		\<BatchInqList\>
-
-			\<TotalTxnCount\>85\</TotalTxnCount\>
-
-			\<TotalPageCount\>1\</TotalPageCount\>
-
-			\<ActPageNum\>1\</ActPageNum\>
-
-			\<BathcTxn\>
-
-				\<ID\>1\</ID\>
-
-				\<OrderID\>SIST0D26254CEB885146523E2E8D2B\</OrderID\>
-
-				\<TrxType\>On Otorizasyon Kapama\</TrxType\>
-
-				\<RetrefNum\>035815648971\</RetrefNum\>
-
-				\<CardNumberMasked\>37\*\*\*\*\*015\</CardNumberMasked\>
-
-				\<TxnAmount\>1000\</TxnAmount\>
-
-				\<Currency\>949\</Currency\>
-
-				\<InstallmentCnt\>0\</InstallmentCnt\>
-
-				\<ProvDate\>2010-12-24 15:29:13.296\</ProvDate\>
-
-			\</BathcTxn\>
-
-		\</BatchInqList\>
-
-	\</BatchInqResult\>
-
-\</VPOSResponse\>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<VPOSResponse>
+          <Mode></Mode>
+          <Order>
+                    <OrderID></OrderID>
+                    <GroupID></GroupID>
+<CommercialCardLimit>257217315</CommercialCardLimit> 
+                    <GroupID>
+                              <ChargeType></ChargeType>
+                              <PreAuthAmount></PreAuthAmount>
+                              <PreAuthDate></PreAuthDate>
+                              <AuthAmount></AuthAmount>
+                              <AuthDate> </AuthDate>
+                    </GroupID>
+                    <OrderHistInqResult>
+                              <OrderHistInqResult>
+                                       <OrderTxn>
+                                                 <Type></Type>
+                                                 <Status></Status>
+                                                 <PreAuthAmount></PreAuthAmount>
+                                                 <AuthAmount></AuthAmount>
+                                                 <PreAuthDate> </PreAuthDate>
+                                                 <AuthDate> </AuthDate>
+                                                 <VoidDate> </VoidDate>
+                                                 <RetrefNum> </RetrefNum>
+                                                 <AuthCode> </AuthCode>
+                                                 <ReturnCode> </ReturnCode>
+                                                 <BatchNum> </BatchNum>
+                                       </OrderTxn>
+                              </OrderHistInqResult>
+                    </OrderHistInqResult>
+<OrderListInqResult>
+<OrderTxnList>
+<TotalTxnCount>13</TotalTxnCount> 
+<TotalPageCount>1</TotalPageCount> 
+<ActPageNum>1</ActPageNum> 
+<OrderTxn>
+<Id>1</Id> 
+<LastTrxDate>2010-12-01 11:50:38</LastTrxDate> 
+<TrxType>Satis</TrxType> 
+<OrderID>ZAMAN123456789XYZ142</OrderID> 
+<Name /> 
+<CardNumberMasked></CardNumberMasked> 
+<ExpireDate>1212</ExpireDate> 
+<BankBin>467293</BankBin> 
+<BatchNum>53400</BatchNum> 
+<AuthCode>552343</AuthCode> 
+<RetrefNum>033511648343</RetrefNum> 
+<OrigRetrefNum /> 
+<InstallmentCnt>Pesin</InstallmentCnt> 
+<Status>Basarili</Status> 
+<AuthAmount>100</AuthAmount> 
+<CurrencyCode>TL</CurrencyCode> 
+<SafeType /> 
+<Comment1 /> 
+<Comment2 /> 
+<Comment3 /> 
+<UserId>PROVAUT</UserId> 
+<Settlement>Y</Settlement> 
+<EmailAddress /> 
+<RecurringTotalPaymentNum></RecurringTotalPaymentNum> 
+<RecurringLastPaymentNum>0</RecurringLastPaymentNum> 
+<RecurringTxnAmount>null</RecurringTxnAmount> 
+<ResponseCode>00</ResponseCode> 
+<SysErrMsg /> 
+</OrderTxn>
+                              <OrderListInqResult>
+<OrderTxnList>
+<ItemInqResult>
+<ItemInqList>
+<Item>
+<Number>1</Number> 
+<ProductID>1063616729</ProductID> 
+<ProductCode>1063616729</ProductCode> 
+<Quantity>1</Quantity> 
+<Price>100</Price> 
+<TotalAmount>100</TotalAmount> 
+<Description>Cvv Control</Description> 
+<TrxRetrefNum>214316664556</TrxRetrefNum> 
+<TrxResponseMessage>Declined</TrxResponseMessage> 
+<TrxResponseCode>58</TrxResponseCode> 
+<TrxReasonCode>58</TrxReasonCode> 
+</Item>
+</ItemInqList>
+</ItemInqResult>
+<CardListInqResult>
+<CardTxnList>
+<TotalTxnCount>22</TotalTxnCount> 
+<TotalPageCount>1</TotalPageCount> 
+<ActPageNum>1</ActPageNum> 
+<CardTxn>
+<Id>1</Id> 
+<LastTrxDate>2010-12-01 11:04:49</LastTrxDate> 
+<TrxType>Satis</TrxType> 
+<OrderID>SISTCE1D937EA508A002375</OrderID> 
+<Name /> 
+<CardNumberMasked></CardNumberMasked> 
+<BankBin>554960</BankBin> 
+<BatchNum>53400</BatchNum> 
+<AuthCode>831579</AuthCode> 
+<RetrefNum>033511648341</RetrefNum> 
+<InstallmentCnt>Pesin</InstallmentCnt> 
+<Status>Basarili</Status> 
+<AuthAmount>100</AuthAmount> 
+<CurrencyCode>TL</CurrencyCode> 
+<SafeType /> 
+<Comment1 /> 
+<Comment2 /> 
+<Comment3 /> 
+</CardTxn>
+</CardTxnList>
+</CardListInqResult>
+          </Order>
+          <Transaction>
+                    <Response>
+                              <Source>HOST</Source>
+                              <Code>96</Code>
+                              <ReasonCode>9600</ReasonCode>
+                              <Message>Declined</Message>
+                              <ErrorMsg>Expire card</ErrorMsg>
+                              <SysErrMsg>Son kullanma tarihi hatali</SysErrMsg>
+                              <HashData></HashData>
+                    </Response>
+                    <RetrefNum></RetrefNum>
+                    <AuthCode></AuthCode>
+                    <BatchNum></BatchNum>
+                    <SequenceNum></SequenceNum>
+                    <ProvDate></ProvDate>
+                    <CardNumberMasked>558699******8019</CardNumberMasked> 
+<CardHolderName></CardHolderName > 
+<CardType>ORTAK</CardType> 
+                    <HostMsgList>
+                              <HostMsg></HostMsg>
+                    </HostMsgList>
+                    <ExtendedCreditResult>
+                              <TotalAmount></TotalAmount>
+                              <InterestAmount></InterestAmount>
+                              <BITTAmount></BITTAmount>
+                              <RUSFAmount></RUSFAmount>
+                              <InterestRate></InterestRate>
+                              <BITTRate></BITTRate>
+                              <RUSFRate></RUSFRate>
+                              <InstallmentCnt></InstallmentCnt>
+                              <PaymentList>
+                                       <Payment> 
+                                                 <InstallmentNumber></InstallmentNumber>
+
+                                                 <DueDate></DueDate>
+                                                 <Amount></Amount>
+                                       </Payment>
+                              </PaymentList>
+                    </ExtendedCreditResult>
+                    <RewardInqResult>
+                              <RewardList>
+                                       <Reward>
+                                                 <Type> BNS, FirmBasedBns</Type>
+                                                 <TotalAmount></TotalAmount>
+                                                 <LastTxnGainAmount></LastTxnGainAmount>
+                                       </Reward>
+                              </RewardList>
+                              <ChequeList>
+                                       <Cheque>
+                                                 <Type>Player / Sozunuze Urun</Type>
+                                                 <Count></Count> <!-- Player -->
+                                                 <ExpireDate></ExpireDate>
+                                                 <Amount></Amount>
+                                                 <UsageRate></UsageRate>
+                                                 <MinTxnAmount></MinTxnAmount>
+                                                 <CampaignID></CampaignID> <!-- Player -->
+                                                 <ID></ID> <!-- Sozunuze Urun -->
+                                                 <Bitmap></Bitmap>
+                                       </Cheque>
+                              </ChequeList>
+                    </RewardInqResult>
+                    <UtilityPaymentInqResult>
+                              <InstitutionCode></InstitutionCode>
+                              <SubscriberCode></SubscriberCode>
+                              <SubscriberName></SubscriberName>
+                              <InvoiceCount></InvoiceCount>
+                              <InvoiceList>
+                                       <Invoice>
+                                                 <ID></ID>
+                                                 <DueDate></DueDate>
+                                                 <Amount></Amount>
+                                                 <AmountChangeInd></AmountChangeInd> 
+                                                 <CommissionAmount></CommissionAmount>
+                                                 <RewardAmount></RewardAmount> 
+                                                 <RetrefNum></RetrefNum>
+
+                                       </Invoice>
+                              </InvoiceList>
+                    </UtilityPaymentInqResult>
+                    <GSMUnitInqResult>
+                              <InstitutionCode></InstitutionCode>
+                              <SubscriberCode></SubscriberCode>
+                              <SubscriberName></SubscriberName>
+                              <ItemCount></ItemCount>
+                              <ItemList>
+                                       <Item>
+                                                 <UnitID></UnitID>
+                                                 <Quantity></Quantity>
+                                                 <Amount></Amount>
+                                                 <CommissionAmount></CommissionAmount>
+                                       </Item>
+                              </ItemList>
+                    </GSMUnitInqResult>
+                    <UtilityPaymentVoidInqResult>
+                              <InstitutionCode></InstitutionCode>
+                              <SubscriberCode></SubscriberCode>
+                              <SubscriberName></SubscriberName>
+                              <InvoiceCount></InvoiceCount>
+                              <InvoiceList>
+                                       <Invoice>
+                                                 <ID></ID>
+                                                 <DueDate></DueDate>
+                                                 <Amount></Amount>
+                                                 <RetrefNum></RetrefNum>
+                                       </Invoice>
+                              </InvoiceList>
+                    </UtilityPaymentVoidInqResult>
+                    <CepBankInqResult>
+                              <GSMNumber></GSMNumber>
+                              <TxnStatusCode></TxnStatusCode>
+                              <SentClient></SentClient>
+                              <PaymentType>Credit / Debit / Account</PaymentType>
+                              <TxnAmount></TxnAmount>
+                              <BonusAmount></BonusAmount>
+                              <InstallmentCnt></InstallmentCnt>
+                              <Status></Status>
+                              <Message></Message>
+                    </CepBankInqResult>
+          </Transaction>
+          <SettlementInqResult>
+                    <Date></Date>
+                    <TransactionSummList>
+                              <TransactionSumm>
+                                       <Type></Type>
+                                       <Count></Count>
+                                       <Amount></Amount>
+                              </TransactionSumm>
+                    </TransactionSummList>
+          </SettlementInqResult>
+<DCCInqResult>
+<Count>01</Count> 
+<Markup>0300</Markup> 
+<CommisionRate>0100</CommisionRate> 
+<DCC>
+<Currency>0124</Currency> 
+<CurrencySymbol>CAD</CurrencySymbol> 
+<TrxAmount>000000005889</TrxAmount> 
+<DecimalPoint>02</DecimalPoint> 
+<Display>0001</Display> 
+<ExchangeRate>017681</ExchangeRate> 
+</DCC>
+</DCCInqResult>
+<BatchInqResult>
+<BatchInqList>
+<TotalTxnCount>85</TotalTxnCount> 
+<TotalPageCount>1</TotalPageCount> 
+<ActPageNum>1</ActPageNum> 
+<BathcTxn>
+<ID>1</ID> 
+<OrderID>SIST0D26254CEB885146523E2E8D2B</OrderID> 
+<TrxType>On Otorizasyon Kapama</TrxType> 
+<RetrefNum>035815648971</RetrefNum> 
+<CardNumberMasked>37*****015</CardNumberMasked> 
+<TxnAmount>1000</TxnAmount> 
+<Currency>949</Currency> 
+<InstallmentCnt>0</InstallmentCnt> 
+<ProvDate>2010-12-24 15:29:13.296</ProvDate> 
+</BathcTxn>
+</BatchInqList>
+</BatchInqResult>
+</VPOSResponse>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
 
