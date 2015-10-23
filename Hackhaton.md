@@ -133,9 +133,12 @@ kullanılabileceği gibi tarayıcılara eklenti olarak yüklenebilen *Rest Clien
 uygulamaları da kullanılabilir. *Google Chrome* üzerine yüklenebilen *Advanced
 Rest Client* eklentisi buna bir örnektir.
 
-Servislerin tamamı *HTTP POST* ile çalışmaktadır. Aşağıdaki ekranlarda bir
-servise *Advanced Rest Client* eklentisi üzerinden istek gönderilmesini ve gelen
-cevabı görmektesiniz:
+Servislerin tamamı *HTTP POST* ile çalışmaktadır.
+
+ 
+
+Aşağıda bir CepBank servisinin *Advanced Rest Client* eklentisi üzerinden
+çağrılmasının ekran görüntüleri yer almaktadır:
 
 **Request:**
 
@@ -144,6 +147,19 @@ cevabı görmektesiniz:
 **Response:**
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/restclient_response_sample.png>)
+
+ 
+
+Aşağıda bir SanalPos servisinin *Advanced Rest Client* eklentisi üzerinden
+çağrılmasının ekran görüntüleri yer almaktadır:
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/sanalpos_request_sample.png>)
+
+ 
+
+![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/sanalpos_response_sample.png>)
 
 3.CepBank Servisleri
 ====================
@@ -1227,9 +1243,23 @@ lokalinizdeki simülasyon sistemine bağlanılacaktır. Bu sistemin adresi de
 Aşağıda kullanılan XML yapısı, işlem tiplerine göre hangi alanların doldurulması
 gerektiği ve örnek mesaj yapıları paylaşılacaktır.
 
-Daha detay bilgiye ulaşmak isterseniz
-<http://www.garantipos.com.tr/mailing/GVP.zip> adresinden sanal pos
-dokümanlarına ulaşabilirsiniz.
+ 
+
+Geliştirdiğiniz uygulamada verdiğimiz örnek dataları kullanabilirsiniz. Değerini
+bildiğiniz alanlar için (örneğin GSM Number, CreditCardNumber, Amount gibi )
+elinizde olan değeri göndermeniz daha doğru olacaktır.  Servisler gerçek anlamda
+iş yapmadığı, yapıyormuş gibi davrandığından kartınız ya da gsm numaranız
+üzerinde gerçek sistemde bir işlem yapılmayacaktır.
+
+ 
+
+Burada kullandığınız API’lerin yapısı Garanti Banka’sının gerçek API’leri ile
+aynıdır. Ancak ileride gerçek API’leri kullanmak istediğinizde burada yaptığınız
+geliştirme üzerine farklı geliştirmeler de yapmak durumunda kalacaksınız.
+
+Sanalpos hakkında daha detay bilgiye ulaşmak isterseniz
+<http://www.garantipos.com.tr/mailing/GVP.zip> adresinden dokümanlarına
+ulaşabilirsiniz.
 
  
 
@@ -1810,6 +1840,33 @@ VPOSResponse tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibid
 Sorgulama isteklerinde sorgu işleminin durumuyla ilgili cevap bu alanda
 döndürülür. Sorgu cevabı işleme özel cevap tagında yer alır.
 
+        **Response;**  bu alanda işlemle ilgili cevap bilgisi geri
+        döndürülmektedir.
+
+        Response  tag yapısı ve tag altında bununa tüm alanlar aşağıdaki
+        gibidir. Code değeri 00 ise işlem başarılı demektir.
+
+         
+
+                \<Response\>
+
+                            \<Source\>HOST\</Source\>
+
+                            \<Code\>96\</Code\>
+
+                            \<ReasonCode\>9600\</ReasonCode\>
+
+                            \<Message\>Declined\</Message\>
+
+                            \<ErrorMsg\>Expire card\</ErrorMsg\>
+
+                            \<SysErrMsg\>Son kullanma tarihi
+        hatali\</SysErrMsg\>
+
+                            \<HashData\>\</HashData\>
+
+                  \</Response\>
+
 **DCCInqResult;** DCC sorgu işleminde DCC sonuç bilgilerinin dönüldüğü alandır.
 
 **BatchInqResult;** BatchInq sorgu işleminde sonuç bilgilerinin dönüldüğü
@@ -1989,7 +2046,7 @@ sağlayan sistemdir.  Girilen işlem tutarı taksit sayısına bölünerek mü�
 Mesajlaşma yapısı ve cevap mesajları satış işlemi ile aynıdır.
 
 İşlem tipi : sales olacaktır. installmentCnt alanında yapılmak istenilen taksit
-sayısı yollanılacaktır. Taksit sayısı 2 ve üstü olmalıdır. Taksit yapılmayacaksa
+sayısı yollanacaktır. Taksit sayısı 2 ve üstü olmalıdır. Taksit yapılmayacaksa
 bu alanda değer gönderilmemelidir.
 
             \<Type\>sales\</Type\>
@@ -2209,8 +2266,6 @@ Cevap mesajı satış işlemi ile aynıdır.
 İptal, yapılan bir işlemin gün içerisinde geçersiz olması için yapılan işlemdir.
 İşlemler aynı gün içerisinde iptal edilebilir. Takip eden günler için işlemin
 iptal edilmesi gerekiyorsa yapılması gereken işlem iadedir.
-
- 
 
 İptal işleminin iptali yoktur. Bu sebeple yanlışlıkla bir iptal yapılırsa bu
 durumda ipal edilen işlemin tekrar yaptırılması gerekmektedir.
