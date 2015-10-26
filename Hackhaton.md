@@ -1,5 +1,6 @@
 1. Garanti Hackathon Nedir?
 ===========================
+
 Proje üretmekten zevk alan yazılımcı, tasarımcı ve girişimcilere sınırlı süre
 içerisinde fikirlerini ürüne dönüştürme imkanı veren Garanti Bankası’nın
 HACKATHON etkinliğidir.
@@ -12,6 +13,7 @@ Başvuru ve detay bilgi için: <https://hackathon.garanti.com.tr/>
 
 2. Geliştirme Ortamı Hazırlıkları
 =================================
+
 Fikrinizi geliştireceğiniz projede Garanti Bankası servislerini kullanmanız
 gerekecektir. Bu amaçla size bankamızın servislerini simüle ettiğimiz bir servis
 alt yapısı sağlamaktayız. Kullanım kolaylığı sağlayabilmek için, sistemi kendi
@@ -21,6 +23,7 @@ kurabilirsiniz.
 
 SoapUI Nedir?
 -------------
+
 SoapUI çok yaygın kullanımı olan, ücretsiz bir fonksiyonel test etme aracıdır.
 Özellikle API testlerinde kullanılmaktadır. SoapUI SOAP, REST, HTTP, JMS, AMF ve
 JDBC gibi çok çeşitli platformları desteklemektedir. SoapUI kolay kullanımlı
@@ -29,7 +32,8 @@ tanımaktadır. <http://www.soapui.org/> web sitesinden SoapUI hakkında detayl�
 bilgilere ulaşabilirsiniz.
 
  SoapUI Uygulamasının Kurulması
-------------------------------
+-------------------------------
+
 Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracılığı ile
 simüle edilmektedir. Bu nedenle kod geliştirmeye başlamadan önce SOAPUI'ın
 bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
@@ -52,6 +56,7 @@ altındaki *SoapUI.exe* dosyasının çalıştırılması şeklinde yapılmaktad
 
 Servislerin SoapUI Uygulamasına Import Edilmesi
 -----------------------------------------------
+
 Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal
 makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir. İlgili
 projeleri bilgisayarımıza indirebilmek için [Hackhaton ana
@@ -90,6 +95,7 @@ servislerinin simülasyonunu içermektedir.
 
 Servislerin Çalıştırılması
 --------------------------
+
 Yukarıda SoapUI uygulamasına import ettiğimiz projeleri localhost sunucusu
 üzerinden çalıştırıyor olacağız. Cep Bank servisleri 8888 portundan, sanal pos
 servisleri ise 9999 portundan hizmet verecektir.
@@ -109,6 +115,7 @@ Servislerin 8888 ve 9999 portlarından hizmet vermeye başladığını göreceks
 
 Servislerin Test Edilmesi
 -------------------------
+
 Local sunucuda çalıştırdığınız servisleri deneyebilmeniz için SoapUI
 kullanılabileceği gibi tarayıcılara eklenti olarak yüklenebilen *Rest Client*
 uygulamaları da kullanılabilir. *Google Chrome* üzerine yüklenebilen *Advanced
@@ -136,8 +143,10 @@ Aşağıda bir SanalPos servisinin *Advanced Rest Client* eklentisi üzerinden
 
 3.CepBank Servisleri
 ====================
+
 CepBank Nedir?
 --------------
+
 CepBank, İnternet Şubesi ve Cep Şubesi’ne giriş yapmadan,  istediğiniz kişinin
 cep telefonuna Garanti’de hesabı ya da kartı olmasa bile anında güvenli bir
 şekilde para gönderebilmenizi sağlayan Garanti Bankası’nın bir uygulamasıdır.
@@ -162,16 +171,27 @@ aşağıda verilmiştir:
 -   Cüzdan uygulamaları için CepBank servisleri
 
     1.  Para Gönder
+
     2.  İptal Et
+
     3.  Hareket Listele
+
     4.  Para İste
+
 -   QR ile para çekme servisi
+
 -   ATM/Şube arama servisi
+
 -   Piyasa bilgileri/döviz kurları servisi
+
 -   Kredi başvuru servisi
+
 -   Kredi kartı başvuru servisi
+
 -   TL yükleme
+
 -   Kart borcu ödeme
+
 -   Bakiye Sorgulama
 
  
@@ -203,7 +223,7 @@ Bu durumda hatanın detayını görmek istiyorsanız SoapUI uygulamasındaki
 Aşağıda tüm servislerin açıklamalarını ve örnek request/response objelerini
 görebilirsiniz. Geliştirdiğiniz uygulamada verdiğimiz örnek dataları kullanmanız
 mümkün. Değerini bildiğiniz alanlar için (örneğin GSM Number, CreditCardNumber,
-Amount gibi ) elinizde olan değeri göndermeniz daha doğru olacaktır.  Servisler
+Amount gibi ) elinizde olan değeri göndermeniz daha doğru olacaktır. Servisler
 gerçek anlamda iş yapmadığı, yapıyormuş gibi davrandığından kartınız ya da gsm
 numaranız üzerinde gerçek sistemde bir işlem yapılmayacaktır.
 
@@ -660,7 +680,6 @@ res:
     "statusCode": 0,
     "channel": null
 }
-
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Para gönder iptal
@@ -703,7 +722,6 @@ Para gönder iptal
     "statusCode": 0,
     "channel": null
 }
-
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -1158,7 +1176,7 @@ data gönderilmemesi gerekmektedir.
             "pernc_number": "-0.15",
             "last_mod": "09.09.2015 13:56:43"
         },
-		       {
+               {
             "symbol": "EUR",
             "desc": "EURO / USD",
             "last": "1,1153",
@@ -1202,11 +1220,11 @@ QR ile para Çekme
 En yakın Garanti Paramatik’e giderek, kart kullanmadan sadece "GİRİŞ" tuşuna
 basın,
 
-1. Ana menüden "CepBank Para Çekme" adımını seçin,
+1.  Ana menüden "CepBank Para Çekme" adımını seçin,
 
-2. Gönderenin cep telefon numarasını, kendi cep telefon numaranızı, gönderilen
-tutarı (gönderenden öğrenebilirsiniz) ve kısa mesajda yer alan şifreyi girerek,
-parayı çekebilirsiniz
+2.  Gönderenin cep telefon numarasını, kendi cep telefon numaranızı, gönderilen
+    tutarı (gönderenden öğrenebilirsiniz) ve kısa mesajda yer alan şifreyi
+    girerek, parayı çekebilirsiniz
 
  
 
@@ -1300,7 +1318,7 @@ gerektiği ve örnek mesaj yapıları paylaşılacaktır.
 
 Geliştirdiğiniz uygulamada verdiğimiz örnek dataları kullanabilirsiniz. Değerini
 bildiğiniz alanlar için (örneğin GSM Number, CreditCardNumber, Amount gibi )
-elinizde olan değeri göndermeniz daha doğru olacaktır.  Servisler gerçek anlamda
+elinizde olan değeri göndermeniz daha doğru olacaktır. Servisler gerçek anlamda
 iş yapmadığı, yapıyormuş gibi davrandığından kartınız ya da gsm numaranız
 üzerinde gerçek sistemde bir işlem yapılmayacaktır.
 
@@ -1371,181 +1389,181 @@ Tüm parametreler ve bulundukları alanlar aşağı da yer almaktadır.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <VPOSRequest>
-	<Mode></Mode>
-	<APIVersion></APIVersion>
-	<Terminal>
-		<ProvUserID></ProvUserID>
-		<HashData></HashData>
-		<UserID></UserID>
-		<ID></ID>
-		<MerchantID></MerchantID>
-	</Terminal>
-	<Customer>
-		<IPAddress></IPAddress>
-		<EmailAddr></EmailAddr>
-	</Customer>
-	<Card>
-		<Number></Number>
-		<ExpireDate></ExpireDate>
-		<CVV2></CVV2>
-	</Card>
+    <Mode></Mode>
+    <APIVersion></APIVersion>
+    <Terminal>
+        <ProvUserID></ProvUserID>
+        <HashData></HashData>
+        <UserID></UserID>
+        <ID></ID>
+        <MerchantID></MerchantID>
+    </Terminal>
+    <Customer>
+        <IPAddress></IPAddress>
+        <EmailAddr></EmailAddr>
+    </Customer>
+    <Card>
+        <Number></Number>
+        <ExpireDate></ExpireDate>
+        <CVV2></CVV2>
+    </Card>
 
-	<Order>
-		<ID></ID>
-		<GroupID></GroupID>
-		<ItemList>
-			<Item>
-				<Number></Number>
-				<ProductID></ProductID>
-				<ProductCode></ProductCode>
-				<Quantity></Quantity>
-				<Price></Price>
-				<TotalAmount></TotalAmount>
-				<Description></Description>
-			</Item>
-		</ItemList>
-		<AddressList>
-			<Address>
-				<Type></Type>
-				<Name></Name>
-				<LastName></LastName>
-				<Company></Company>
-				<Text></Text>
-				<District></District>
-				<City></City>
-				<PostalCode></PostalCode>
-				<Country></Country>
-				<PhoneNumber></PhoneNumber>
-			</Address>
-		</AddressList>
-		<Recurring>
-			<Type></Type>
-			<TotalPaymentNum></TotalPaymentNum>
-			<FrequencyType></FrequencyType>
-			<FrequencyInterval></FrequencyInterval>
-			<StartDate></StartDate>
-			<PaymentNum></PaymentNum>
-			<PaymentList>
-				<Payment>
-					< PaymentNum ></ PaymentNum >
-					< Amount ></ Amount >
-				</Payment>
-			</PaymentList>
-			</ Recurring >
-			<CommentList>
-				<Comment>
-					<Number></Number>
-					<Text></Text>
-				</Comment>
-			</CommentList>
-			<StartDate>01/12/2010 11:11</StartDate>
-			<EndDate>08/12/2010 11:11</EndDate>
-			<ListPageNum></ ListPageNum >
-	</Order>
-	<Transaction>
-		<Type></Type>
-		<SubType>extre</SubType>
-		<ChannelCode></ChannelCode>
-		<InstallmentCnt></InstallmentCnt>
-		<Amount></Amount>
-		<CurrencyCode></CurrencyCode>
-		<OriginalRetrefNum></OriginalRetrefNum>
-		<DelayDayCount></DelayDayCount>
-		<DownPaymentRate></DownPaymentRate>
-		<CardholderPresentCode></CardholderPresentCode>
-		<MotoInd></MotoInd> <!-- E/H -->
-		<BatchNum>546</BatchNum>
-		<CampaingCode>51170390</CampaingCode>
-		<FirmCardNo>6072140039194927</FirmCardNo>
-		<UtilityPaymentInq>
-			<InstitutionCode></InstitutionCode>
-			<SubscriberCode></SubscriberCode>
-		</UtilityPaymentInq>
-		<UtilityPaymentVoidInq>
-			<InstitutionCode></InstitutionCode>
-			<SubscriberCode></SubscriberCode>
-		</UtilityPaymentVoidInq>
-		<GSMUnitInq>
-			<InstitutionCode></InstitutionCode>
-			<SubscriberCode></SubscriberCode>
-			<Quantity></Quantity>
-		</GSMUnitInq>
-		<UtilityPayment>
-			<InstitutionCode></InstitutionCode>
-			<SubscriberCode></SubscriberCode>
-			<InvoiceID></InvoiceID>
-			<Amount></Amount>
-		</UtilityPayment>
-		<GSMUnitSales>
-			<InstitutionCode></InstitutionCode>
-			<SubscriberCode></SubscriberCode>
-			<UnitID></UnitID>
-			<Quantity></Quantity>
-			<Amount></Amount>
-		</GSMUnitSales>
-		<CepBank>
-			<GSMNumber></GSMNumber>
-			<PaymentType>Credit / Debit / Account</PaymentType>
-		</CepBank>
-		<CepBankInq>
-			<GSMNumber></GSMNumber>
-		</CepBankInq>
-		<3DSecure>
-		<AuthenticationCode></AuthenticationCode>
-		<SecurityLevel></SecurityLevel>
-		<TxnID></TxnID>
-		<MD></MD>
-		</3DSecure>
-		<RewardList>
-			<Reward>
-				<Type></Type>
-				<UsedAmount></UsedAmount>
-				<GainedAmount></GainedAmount>
-			</Reward>
-		</RewardList>
-		<ChequeList>
-			<Cheque>
-				<Type>Player / Sözünüze Ürün</Type>
-				<Amount></Amount>
-				<Count></Count> <!-- Player -->
-				<ID></ID> <!-- Sözünüze Ürün -->
-				<Bitmap></Bitmap>
-			</Cheque>
-		</ChequeList>
-		<MoneyCard>
-			<InvoiceAmount></InvoiceAmount>
-			<MigrosCCDiscountAmount></MigrosCCDiscountAmount>
-			<PaymentAmount></PaymentAmount>
-			<ExtraDiscountAmount></ExtraDiscountAmount>
-			<ProductBasedDiscountAmount></ProductBasedDiscountAmount>
-		</MoneyCard>
-		BINInq>
-		<Group>A</Group>
-		<CardType>A</CardType>
-	</BINInq>
-		<Verification>
-			<Identity>51766596320</Identity>
-		</Verification>
-		<DCC>
-			<Currency>949</Currency>
-		</DCC>
-		<DelayedSales>
-			<DelayedSalesType>1</DelayedSalesType>
-			<PaymentList>
-				<Payment>
-					<PaymentNum>1</PaymentNum>
-					<DueDate>20110501</DueDate>
-					<Amount>1010</Amount>
-				</Payment>
-			</PaymentList>
-		</DelayedSales>
-		<Prepaid>
-			<UniqueID>200510534479</UniqueID>
-		</Prepaid>
-	</Transaction>
-	<SettlementInq>
-		<Date>20110301</Date>
-	</SettlementInq>
+    <Order>
+        <ID></ID>
+        <GroupID></GroupID>
+        <ItemList>
+            <Item>
+                <Number></Number>
+                <ProductID></ProductID>
+                <ProductCode></ProductCode>
+                <Quantity></Quantity>
+                <Price></Price>
+                <TotalAmount></TotalAmount>
+                <Description></Description>
+            </Item>
+        </ItemList>
+        <AddressList>
+            <Address>
+                <Type></Type>
+                <Name></Name>
+                <LastName></LastName>
+                <Company></Company>
+                <Text></Text>
+                <District></District>
+                <City></City>
+                <PostalCode></PostalCode>
+                <Country></Country>
+                <PhoneNumber></PhoneNumber>
+            </Address>
+        </AddressList>
+        <Recurring>
+            <Type></Type>
+            <TotalPaymentNum></TotalPaymentNum>
+            <FrequencyType></FrequencyType>
+            <FrequencyInterval></FrequencyInterval>
+            <StartDate></StartDate>
+            <PaymentNum></PaymentNum>
+            <PaymentList>
+                <Payment>
+                    < PaymentNum ></ PaymentNum >
+                    < Amount ></ Amount >
+                </Payment>
+            </PaymentList>
+            </ Recurring >
+            <CommentList>
+                <Comment>
+                    <Number></Number>
+                    <Text></Text>
+                </Comment>
+            </CommentList>
+            <StartDate>01/12/2010 11:11</StartDate>
+            <EndDate>08/12/2010 11:11</EndDate>
+            <ListPageNum></ ListPageNum >
+    </Order>
+    <Transaction>
+        <Type></Type>
+        <SubType>extre</SubType>
+        <ChannelCode></ChannelCode>
+        <InstallmentCnt></InstallmentCnt>
+        <Amount></Amount>
+        <CurrencyCode></CurrencyCode>
+        <OriginalRetrefNum></OriginalRetrefNum>
+        <DelayDayCount></DelayDayCount>
+        <DownPaymentRate></DownPaymentRate>
+        <CardholderPresentCode></CardholderPresentCode>
+        <MotoInd></MotoInd> <!-- E/H -->
+        <BatchNum>546</BatchNum>
+        <CampaingCode>51170390</CampaingCode>
+        <FirmCardNo>6072140039194927</FirmCardNo>
+        <UtilityPaymentInq>
+            <InstitutionCode></InstitutionCode>
+            <SubscriberCode></SubscriberCode>
+        </UtilityPaymentInq>
+        <UtilityPaymentVoidInq>
+            <InstitutionCode></InstitutionCode>
+            <SubscriberCode></SubscriberCode>
+        </UtilityPaymentVoidInq>
+        <GSMUnitInq>
+            <InstitutionCode></InstitutionCode>
+            <SubscriberCode></SubscriberCode>
+            <Quantity></Quantity>
+        </GSMUnitInq>
+        <UtilityPayment>
+            <InstitutionCode></InstitutionCode>
+            <SubscriberCode></SubscriberCode>
+            <InvoiceID></InvoiceID>
+            <Amount></Amount>
+        </UtilityPayment>
+        <GSMUnitSales>
+            <InstitutionCode></InstitutionCode>
+            <SubscriberCode></SubscriberCode>
+            <UnitID></UnitID>
+            <Quantity></Quantity>
+            <Amount></Amount>
+        </GSMUnitSales>
+        <CepBank>
+            <GSMNumber></GSMNumber>
+            <PaymentType>Credit / Debit / Account</PaymentType>
+        </CepBank>
+        <CepBankInq>
+            <GSMNumber></GSMNumber>
+        </CepBankInq>
+        <3DSecure>
+        <AuthenticationCode></AuthenticationCode>
+        <SecurityLevel></SecurityLevel>
+        <TxnID></TxnID>
+        <MD></MD>
+        </3DSecure>
+        <RewardList>
+            <Reward>
+                <Type></Type>
+                <UsedAmount></UsedAmount>
+                <GainedAmount></GainedAmount>
+            </Reward>
+        </RewardList>
+        <ChequeList>
+            <Cheque>
+                <Type>Player / Sözünüze Ürün</Type>
+                <Amount></Amount>
+                <Count></Count> <!-- Player -->
+                <ID></ID> <!-- Sözünüze Ürün -->
+                <Bitmap></Bitmap>
+            </Cheque>
+        </ChequeList>
+        <MoneyCard>
+            <InvoiceAmount></InvoiceAmount>
+            <MigrosCCDiscountAmount></MigrosCCDiscountAmount>
+            <PaymentAmount></PaymentAmount>
+            <ExtraDiscountAmount></ExtraDiscountAmount>
+            <ProductBasedDiscountAmount></ProductBasedDiscountAmount>
+        </MoneyCard>
+        BINInq>
+        <Group>A</Group>
+        <CardType>A</CardType>
+    </BINInq>
+        <Verification>
+            <Identity>51766596320</Identity>
+        </Verification>
+        <DCC>
+            <Currency>949</Currency>
+        </DCC>
+        <DelayedSales>
+            <DelayedSalesType>1</DelayedSalesType>
+            <PaymentList>
+                <Payment>
+                    <PaymentNum>1</PaymentNum>
+                    <DueDate>20110501</DueDate>
+                    <Amount>1010</Amount>
+                </Payment>
+            </PaymentList>
+        </DelayedSales>
+        <Prepaid>
+            <UniqueID>200510534479</UniqueID>
+        </Prepaid>
+    </Transaction>
+    <SettlementInq>
+        <Date>20110301</Date>
+    </SettlementInq>
 </VPOSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -1893,32 +1911,34 @@ VPOSResponse tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibid
 Sorgulama isteklerinde sorgu işleminin durumuyla ilgili cevap bu alanda
 döndürülür. Sorgu cevabı işleme özel cevap tagında yer alır.
 
-        **Response;**  bu alanda işlemle ilgili cevap bilgisi geri
-        döndürülmektedir.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    **Response;**  bu alanda işlemle ilgili cevap bilgisi geri
+    döndürülmektedir.
 
-        Response  tag yapısı ve tag altında bununa tüm alanlar aşağıdaki
-        gibidir. Code değeri 00 ise işlem başarılı demektir.
+    Response  tag yapısı ve tag altında bununa tüm alanlar aşağıdaki
+    gibidir. Code değeri 00 ise işlem başarılı demektir.
 
-         
+     
 
-                \<Response\>
+            \<Response\>
 
-                            \<Source\>HOST\</Source\>
+                        \<Source\>HOST\</Source\>
 
-                            \<Code\>96\</Code\>
+                        \<Code\>96\</Code\>
 
-                            \<ReasonCode\>9600\</ReasonCode\>
+                        \<ReasonCode\>9600\</ReasonCode\>
 
-                            \<Message\>Declined\</Message\>
+                        \<Message\>Declined\</Message\>
 
-                            \<ErrorMsg\>Expire card\</ErrorMsg\>
+                        \<ErrorMsg\>Expire card\</ErrorMsg\>
 
-                            \<SysErrMsg\>Son kullanma tarihi
-        hatali\</SysErrMsg\>
+                        \<SysErrMsg\>Son kullanma tarihi
+    hatali\</SysErrMsg\>
 
-                            \<HashData\>\</HashData\>
+                        \<HashData\>\</HashData\>
 
-                  \</Response\>
+              \</Response\>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **DCCInqResult;** DCC sorgu işleminde DCC sonuç bilgilerinin dönüldüğü alandır.
 
@@ -2358,7 +2378,6 @@ durumda ipal edilen işlemin tekrar yaptırılması gerekmektedir.
 
 \<Type\>void\</Type\>
 
-  
 OrderID alanında iptali yapılacak siparişin numarasının gönderilmesi
 gerekmektedir. OrijinalRetrefnum alanında iptal edilecek işlemin numarası
 yollanmalıdır. Cevap mesajı satış işlemi ile aynıdır.
@@ -2430,7 +2449,6 @@ iadel işlemi için işlem tipi “refund” olarak gönderilmelidir.
 
 \<Type\>refund\</Type\>
 
-  
 OrderID alanında iadesi yapılacak siparişin numarasının gönderilmesi
 gerekmektedir. Amount alanında yaspılan iade tutarı gönderilir. İade tutarı
 işlem tutarında yüksek bir tutar olamaz.
@@ -2490,57 +2508,57 @@ gerekmektedir.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <?xml version="1.0" encoding="UTF-8"?>
 <GVPSRequest>
-	<Mode>PROD</Mode>
-	<Version>v0.01</Version>
-	<ChannelCode></ChannelCode>
-	<Terminal>
-		<ProvUserID>PROVAUT</ProvUserID>
-		<HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
-		<UserID>XXXX</UserID>
-		<ID>30691292</ID>
-		<MerchantID>3424113</MerchantID>
-	</Terminal>
-	<Customer>
-		<IPAddress>127.0.0.1</IPAddress>
-		<EmailAddress>eticaret@garanti.com.tr</EmailAddress>
-	</Customer>
-	<Card>
-		<Number>5549609023403012</Number>
-		<ExpireDate>1015</ExpireDate>
-		<CVV2>788</CVV2>
-	</Card>
-	<Order>
-		<OrderID></OrderID>
-		<GroupID></GroupID>
-		<AddressList>
-			<Address>
-				<Type>S</Type>
-				<Name></Name>
-				<LastName></LastName>
-				<Company></Company>
-				<Text></Text>
-				<District></District>
-				<City></City>
-				<PostalCode></PostalCode>
-				<Country></Country>
-				<PhoneNumber></PhoneNumber>
-			</Address>
-		</AddressList>
-	</Order>
-	<Transaction>
-		<Type>rewardinq</Type>
-		<InstallmentCnt></InstallmentCnt>
-		<Amount>1</Amount>
-		<CurrencyCode>949</CurrencyCode>
-		<CardholderPresentCode>0</CardholderPresentCode>
-		<MotoInd>N</MotoInd>
-		<Secure3D>
-			<AuthenticationCode></AuthenticationCode>
-			<SecurityLevel></SecurityLevel>
-			<TxnID></TxnID>
-			<Md></Md>
-		</Secure3D>
-	</Transaction>
+    <Mode>PROD</Mode>
+    <Version>v0.01</Version>
+    <ChannelCode></ChannelCode>
+    <Terminal>
+        <ProvUserID>PROVAUT</ProvUserID>
+        <HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
+        <UserID>XXXX</UserID>
+        <ID>30691292</ID>
+        <MerchantID>3424113</MerchantID>
+    </Terminal>
+    <Customer>
+        <IPAddress>127.0.0.1</IPAddress>
+        <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+    </Customer>
+    <Card>
+        <Number>5549609023403012</Number>
+        <ExpireDate>1015</ExpireDate>
+        <CVV2>788</CVV2>
+    </Card>
+    <Order>
+        <OrderID></OrderID>
+        <GroupID></GroupID>
+        <AddressList>
+            <Address>
+                <Type>S</Type>
+                <Name></Name>
+                <LastName></LastName>
+                <Company></Company>
+                <Text></Text>
+                <District></District>
+                <City></City>
+                <PostalCode></PostalCode>
+                <Country></Country>
+                <PhoneNumber></PhoneNumber>
+            </Address>
+        </AddressList>
+    </Order>
+    <Transaction>
+        <Type>rewardinq</Type>
+        <InstallmentCnt></InstallmentCnt>
+        <Amount>1</Amount>
+        <CurrencyCode>949</CurrencyCode>
+        <CardholderPresentCode>0</CardholderPresentCode>
+        <MotoInd>N</MotoInd>
+        <Secure3D>
+            <AuthenticationCode></AuthenticationCode>
+            <SecurityLevel></SecurityLevel>
+            <TxnID></TxnID>
+            <Md></Md>
+        </Secure3D>
+    </Transaction>
 </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -2550,68 +2568,68 @@ gerekmektedir.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <GVPSResponse>
-	<Mode />
-	<Terminal>
-		<ProvUserID>PROVAUT</ProvUserID>
-		<UserID>XXXX</UserID>
-		<ID>30691292</ID>
-		<MerchantID>3424113</MerchantID>
-	</Terminal>
-	<Customer>
-		<IPAddress>127.0.0.1</IPAddress>
-		<EmailAddress>eticaret@garanti.com.tr</EmailAddress>
-	</Customer>
-	<Order>
-		<OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
-		<GroupID />
-	</Order>
-	<Transaction>
-		<Response>
-			<Source>HOST</Source>
-			<Code>00</Code>
-			<ReasonCode>00</ReasonCode>
-			<Message>Approved</Message>
-			<ErrorMsg />
-			<SysErrMsg />
-		</Response>
-		<RetrefNum>311615674611</RetrefNum>
-		<AuthCode />
-		<BatchNum>000008</BatchNum>
-		<SequenceNum>000014</SequenceNum>
-		<ProvDate>20130426 15:34:34</ProvDate>
-		<CardNumberMasked>554960******3012</CardNumberMasked>
-		<CardHolderName />
-		<CardType>BONUS</CardType>
-		<HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
-		<HostMsgList />
-		<RewardInqResult>
-			<RewardList>
-				<Reward>
-					<Type>FBB</Type>
-					<TotalAmount>148988</TotalAmount>
-					<LastTxnGainAmount>0</LastTxnGainAmount>
-				</Reward>
-				<Reward>
-					<Type>BNS</Type>
-					<TotalAmount>4494</TotalAmount>
-					<LastTxnGainAmount>0</LastTxnGainAmount>
-				</Reward>
-			</RewardList>
-			<ChequeList>
-				<Cheque>
-					<Type>P</Type>
-					<Amount>500</Amount>
-					<Count>280</Count>
-					<ExpireDate>20200101</ExpireDate>
-					<UsageRate>0000</UsageRate>
-					<MinTxnAmount>1</MinTxnAmount>
-					<ID>0000006533</ID>
-					<Bitmap>3C00</Bitmap>
-					<Description />
-				</Cheque>
-			</ChequeList>
-		</RewardInqResult>
-	</Transaction>
+    <Mode />
+    <Terminal>
+        <ProvUserID>PROVAUT</ProvUserID>
+        <UserID>XXXX</UserID>
+        <ID>30691292</ID>
+        <MerchantID>3424113</MerchantID>
+    </Terminal>
+    <Customer>
+        <IPAddress>127.0.0.1</IPAddress>
+        <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+    </Customer>
+    <Order>
+        <OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
+        <GroupID />
+    </Order>
+    <Transaction>
+        <Response>
+            <Source>HOST</Source>
+            <Code>00</Code>
+            <ReasonCode>00</ReasonCode>
+            <Message>Approved</Message>
+            <ErrorMsg />
+            <SysErrMsg />
+        </Response>
+        <RetrefNum>311615674611</RetrefNum>
+        <AuthCode />
+        <BatchNum>000008</BatchNum>
+        <SequenceNum>000014</SequenceNum>
+        <ProvDate>20130426 15:34:34</ProvDate>
+        <CardNumberMasked>554960******3012</CardNumberMasked>
+        <CardHolderName />
+        <CardType>BONUS</CardType>
+        <HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
+        <HostMsgList />
+        <RewardInqResult>
+            <RewardList>
+                <Reward>
+                    <Type>FBB</Type>
+                    <TotalAmount>148988</TotalAmount>
+                    <LastTxnGainAmount>0</LastTxnGainAmount>
+                </Reward>
+                <Reward>
+                    <Type>BNS</Type>
+                    <TotalAmount>4494</TotalAmount>
+                    <LastTxnGainAmount>0</LastTxnGainAmount>
+                </Reward>
+            </RewardList>
+            <ChequeList>
+                <Cheque>
+                    <Type>P</Type>
+                    <Amount>500</Amount>
+                    <Count>280</Count>
+                    <ExpireDate>20200101</ExpireDate>
+                    <UsageRate>0000</UsageRate>
+                    <MinTxnAmount>1</MinTxnAmount>
+                    <ID>0000006533</ID>
+                    <Bitmap>3C00</Bitmap>
+                    <Description />
+                </Cheque>
+            </ChequeList>
+        </RewardInqResult>
+    </Transaction>
 </GVPSResponse>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -2619,40 +2637,40 @@ gerekmektedir.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <GVPSResponse>
-	<Mode>
-	</Mode>
-	<Order>
-		<OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
-		<GroupID>
-		</GroupID>
-	</Order>
-	<Transaction>
-		<Response>
-			<Source>HOST</Source>
-			<Code>54</Code>
-			<ReasonCode>54</ReasonCode>
-			<Message>Declined</Message>
-			<ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
-			<SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
-		</Response>
-		<RetrefNum>105809652540</RetrefNum>
-		<AuthCode>
-		</AuthCode>
-		<BatchNum>000574</BatchNum>
-		<SequenceNum>000510</SequenceNum>
-		<ProvDate>20110227 09:40:48</ProvDate>
-		<CardNumberMasked></CardNumberMasked>
-		<CardHolderName>HA*** YIL***</CardHolderName>
-		<HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
-		<HostMsgList>
-		</HostMsgList>
-		<RewardInqResult>
-			<RewardList>
-			</RewardList>
-			<ChequeList>
-			</ChequeList>
-		</RewardInqResult>
-	</Transaction>
+    <Mode>
+    </Mode>
+    <Order>
+        <OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
+        <GroupID>
+        </GroupID>
+    </Order>
+    <Transaction>
+        <Response>
+            <Source>HOST</Source>
+            <Code>54</Code>
+            <ReasonCode>54</ReasonCode>
+            <Message>Declined</Message>
+            <ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
+            <SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
+        </Response>
+        <RetrefNum>105809652540</RetrefNum>
+        <AuthCode>
+        </AuthCode>
+        <BatchNum>000574</BatchNum>
+        <SequenceNum>000510</SequenceNum>
+        <ProvDate>20110227 09:40:48</ProvDate>
+        <CardNumberMasked></CardNumberMasked>
+        <CardHolderName>HA*** YIL***</CardHolderName>
+        <HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
+        <HostMsgList>
+        </HostMsgList>
+        <RewardInqResult>
+            <RewardList>
+            </RewardList>
+            <ChequeList>
+            </ChequeList>
+        </RewardInqResult>
+    </Transaction>
 </GVPSResponse>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -2743,8 +2761,10 @@ Kart üzerindeki bonus bilgisinin alınması için kullanılan işlem tipidir.
 
  
 
-Java ile Yazılmış Örnekler
---------------------------
+ 
+
+Java Örnekleri
+--------------
 
 ### SanalPos
 
@@ -2774,8 +2794,8 @@ Aşağıdaki linkten projeyi indirebilirsiniz:
 
  
 
-PHP ile Yazılmış Örnekler
--------------------------
+PHP Örnekleri
+-------------
 
 ### SanalPos
 
@@ -2783,35 +2803,49 @@ PHP ile Yazılmış Örnekler
 
  
 
-IOS ile yazılmış örnekler
--------------------------
+ObjectiveC Örneği
+-----------------
 
-### SanalPos
+###  
 
-### CepBank
-
- 
-
-C\# ile Yazılmış Örnekler
--------------------------
-
-### SanalPos
-
-### CepBank
+Bir CepBank ve bir sanalpos servisinin ObjectiveC projesi üzerinden
+çağrılmasının gösterildiği örnek projedir. Projeyi indirip bir XCode programı
+olan bir makinede açtıktan sonra proje içerisindeki xcode.proj dosyasının
+çalıştırılması yeterlidir.  Projeyi çalıştırmadan önce SoapUI daki servislerin
+çalıştırılmış olması gerekmektedir.
 
  
 
-JavaScript ile Yazılmış Örnekler
---------------------------------
+[objectivec-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/ObjectiveC/GarantiBank%20Hackhaton>)
+
+ 
+
+C\# Örnekleri
+-------------
+
+ 
+
+İki proje örneği vardır. Biri sanal pos servisinin diğeri cepbank servisinin c\#
+ile nasıl çalıştırılabileceğini göstermektedir. Kodları deneyebilmek için SoapUI
+dan servisleri çalıştırmanız, aşağıdaki projeleri VisualStudi’ya  import etmeniz
+ve projelerin içindeki sln dosyalarını çalıştırmanız gerekmektedir.
+
+ 
+
+[cepbank-csharp-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/C%23/cepbank-csharp-client>)
+
+[sanalpos-csharp-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/C%23/sanalpos-csharp-client>)
+
+ 
+
+JavaScript Örnekleri
+--------------------
 
 ### SanalPos
 
 Bir sanal pos servisinin jquery ile çağrıldığı örnek projedir. Kodu deneyebilmek
 için SoapUI üzerinden Sanal Pos servislerini çalıştırmanız, ardından aşağıdaki
-linkten indireceğiniz projeyi bir uygulama sunucusuna deploy edip index.html
-dosyasını çalıştırmanız yeterlidir.
-
- 
+linkten indireceğiniz projedeki index.html dosyasını çalıştırmanız yeterlidir.
 
  
 
@@ -2823,12 +2857,24 @@ dosyasını çalıştırmanız yeterlidir.
 
 Bir CepBank servisinin jquery ile çağrıldığı örnek projedir. Kodu deneyebilmek
 için SoapUI üzerinden CepBank servislerini çalıştırmanız, ardından aşağıdaki
-linkten indireceğiniz projeyi bir uygulama sunucusuna deploy edip index.html
-dosyasını çalıştırmanız yeterlidir.
+linkten indireceğiniz projedeki index.html dosyasını çalıştırmanız yeterlidir.
 
  
 
 [CepBank-jquery-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/JavaScript/cepbank-jquery-client>)
+
+ 
+
+Android Örnekleri
+-----------------
+
+Bir CepBank ve bir sanalpos servisinin Android projesi üzerinden çağrılmasının
+gösterildiği örnek projedir. Projeyi indirip bir Android SDK sı üzerine
+yükledikten ve SoapUI dan servisleri çalıştırdıklan sonra kodu deneyebilirsiniz.
+
+ 
+
+[android-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Android/AndroidSampleProject>)
 
  
 
@@ -2841,14 +2887,28 @@ Advanced Rest Client
 --------------------
 
 Chrome tarayıcına eklenen bir Rest Client uygulamasıdır. Gireceğiniz bir adrese
-HTTP isteklerinin gönderilmesini ve cevabın alınmasını sağlar
+HTTP isteklerinin gönderilmesini ve cevabın alınmasını sağlar Menüden Eklentiler
+(Add-ons) seçilerek tarayıcıya eklenebilir.
 
  
+
+RestClient
+----------
+
+FireFox tarayıcına eklenen rest servislerini test edebilmenizi sağlayan bir
+uygulamadır. Gireceğiniz bir adrese HTTP isteklerinin gönderilmesini ve cevabın
+alınmasını sağlar
+
+Menüden More Tools/ Extensions seçilerek tarayıcıya eklenebilir.
 
  
 
 7.Hata Kodları
 ==============
 
+ 
+
 8.SSS
 =====
+
+ 
