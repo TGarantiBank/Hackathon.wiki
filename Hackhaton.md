@@ -2703,7 +2703,7 @@ Aşağıdaki linkten projeyi indirebilirsiniz:
 
  
 
-[Sanalpos-Java-Sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/Java/SanalPos>)
+[Sanalpos-Java-Sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Java/sanalpos-java-client>)
 
  
 
@@ -2717,7 +2717,7 @@ Aşağıdaki linkten projeyi indirebilirsiniz:
 
  
 
-[CepBank-Java-Sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/Java/CepBank>)
+[CepBank-Java-Sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Java/cepbank-java-client>)
 
  
 
@@ -2762,7 +2762,7 @@ dosyasını çalıştırmanız yeterlidir.
 
  
 
-[Sanalpos-jquery-sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/JavaScript/SanalPos>)
+[Sanalpos-jquery-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/JavaScript/sanalpos-jquery-client>)
 
  
 
@@ -2775,7 +2775,7 @@ dosyasını çalıştırmanız yeterlidir.
 
  
 
-[CepBank-jquery-sample](<https://github.com/TGarantiBank/Hackhaton/tree/master/%C3%96rnek%20Projeler/JavaScript/CepBank>)
+[CepBank-jquery-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/JavaScript/cepbank-jquery-client>)
 
  
 
