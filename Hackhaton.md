@@ -2915,7 +2915,7 @@ Menüden More Tools/ Extensions seçilerek tarayıcıya eklenebilir.
 
 ### Soru 1: Yazdığım mobil projeden bilgisayarımda çalışan SoapUI servislerine nasıl bağlanabileceğim?
 
-**Cevap : ** Eğer mobil uygulamanızı similatör üzerinden çalıştırıyorsanız
+**Cevap :** Eğer mobil uygulamanızı similatör üzerinden çalıştırıyorsanız
 SoapUI daki servisleri adresi localhost şeklinde girerek ulaşabilirsiniz. Ancak
 denemelerinizi cep telefonu üzerinden yapıyorsanız bilgisayarınız ile cep
 telefonunuzu aynı network’e bağlamanız ve cep telefonundaki uygulamaya sunucu
@@ -2925,7 +2925,7 @@ adresi olarak makinenizin IP adresini girmeniz gerekmektedir.
 
 ### Soru 2: Servisleri yazdığım koddan denediğimde hata alıyorum, sorunun serviste mi benim kodumda mı olduğunu nasıl anlayabilirim?
 
-**Cevap : ** Bilgisayarınıza bir RestClient uygulaması yükleyin. Bu SoapUI
+**Cevap :** Bilgisayarınıza bir RestClient uygulaması yükleyin. Bu SoapUI
 olabileceği gibi tarayıcılar üzerinde çalışan Chrome’daki AdvancedRestClient
 uygulaması gibi bir eklenti de olabilir.  Bu tip uygulamalardan URL ve request
 datasını verdiğinizde istediğiniz servisi çağırabiliyorsunuz. Servisleri
