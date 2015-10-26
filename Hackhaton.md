@@ -1,6 +1,5 @@
 1. Garanti Hackathon Nedir?
 ===========================
-
 Proje üretmekten zevk alan yazılımcı, tasarımcı ve girişimcilere sınırlı süre
 içerisinde fikirlerini ürüne dönüştürme imkanı veren Garanti Bankası’nın
 HACKATHON etkinliğidir.
@@ -11,13 +10,8 @@ Hackathon olacaktır.
 
 Başvuru ve detay bilgi için: <https://hackathon.garanti.com.tr/>
 
- 
-
 2. Geliştirme Ortamı Hazırlıkları
 =================================
-
- 
-
 Fikrinizi geliştireceğiniz projede Garanti Bankası servislerini kullanmanız
 gerekecektir. Bu amaçla size bankamızın servislerini simüle ettiğimiz bir servis
 alt yapısı sağlamaktayız. Kullanım kolaylığı sağlayabilmek için, sistemi kendi
@@ -25,11 +19,8 @@ bilgisayarınızdan çalıştırabileceğiniz şekilde ayarladık. SoapUI uygula
 kurarak ve aşağıdaki yönergeleri inceleyecek servis alt yapımızı bilgisayarınıza
 kurabilirsiniz.
 
- 
-
 SoapUI Nedir?
 -------------
-
 SoapUI çok yaygın kullanımı olan, ücretsiz bir fonksiyonel test etme aracıdır.
 Özellikle API testlerinde kullanılmaktadır. SoapUI SOAP, REST, HTTP, JMS, AMF ve
 JDBC gibi çok çeşitli platformları desteklemektedir. SoapUI kolay kullanımlı
@@ -37,11 +28,8 @@ grafik arayüzü sayesinde ileri düzey testleri çok hızlı yaratmanızı imka
 tanımaktadır. <http://www.soapui.org/> web sitesinden SoapUI hakkında detaylı
 bilgilere ulaşabilirsiniz.
 
- 
-
-SoapUI Uygulamasının Kurulması
+ SoapUI Uygulamasının Kurulması
 ------------------------------
-
 Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracılığı ile
 simüle edilmektedir. Bu nedenle kod geliştirmeye başlamadan önce SOAPUI'ın
 bilgisayarınıza kurulumunu gerçekleştirmelisiniz.
@@ -62,11 +50,8 @@ Kurulum tamamlandıktan sonra SoapUI uygulamasını çalıştırın. Çalıştı
 Windows için SoapUI'ın kurulduğu klasör içerisinde yer alan *bin* klasörü
 altındaki *SoapUI.exe* dosyasının çalıştırılması şeklinde yapılmaktadır.
 
- 
-
 Servislerin SoapUI Uygulamasına Import Edilmesi
 -----------------------------------------------
-
 Garanti Bankası Cep Bank ve Sanal Pos servisleri SoapUI üzerinde ve lokal
 makinelerinizde çalışan servisler aracılığı ile simüle edilmektedir. İlgili
 projeleri bilgisayarımıza indirebilmek için [Hackhaton ana
@@ -105,7 +90,6 @@ servislerinin simülasyonunu içermektedir.
 
 Servislerin Çalıştırılması
 --------------------------
-
 Yukarıda SoapUI uygulamasına import ettiğimiz projeleri localhost sunucusu
 üzerinden çalıştırıyor olacağız. Cep Bank servisleri 8888 portundan, sanal pos
 servisleri ise 9999 portundan hizmet verecektir.
@@ -123,19 +107,14 @@ Servislerin 8888 ve 9999 portlarından hizmet vermeye başladığını göreceks
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/sanalpos-started.PNG>)
 
- 
-
 Servislerin Test Edilmesi
 -------------------------
-
 Local sunucuda çalıştırdığınız servisleri deneyebilmeniz için SoapUI
 kullanılabileceği gibi tarayıcılara eklenti olarak yüklenebilen *Rest Client*
 uygulamaları da kullanılabilir. *Google Chrome* üzerine yüklenebilen *Advanced
 Rest Client* eklentisi buna bir örnektir.
 
 Servislerin tamamı *HTTP POST* ile çalışmaktadır.
-
- 
 
 Aşağıda bir CepBank servisinin *Advanced Rest Client* eklentisi üzerinden
 çağrılmasının ekran görüntüleri yer almaktadır:
@@ -148,32 +127,20 @@ Aşağıda bir CepBank servisinin *Advanced Rest Client* eklentisi üzerinden
 
 ![](<https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/Assets/restclient_response_sample.png>)
 
- 
-
 Aşağıda bir SanalPos servisinin *Advanced Rest Client* eklentisi üzerinden
 çağrılmasının ekran görüntüleri yer almaktadır:
 
- 
-
 ![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/sanalpos_request_sample.png>)
-
- 
 
 ![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/sanalpos_response_sample.png>)
 
 3.CepBank Servisleri
 ====================
-
- 
-
 CepBank Nedir?
 --------------
-
 CepBank, İnternet Şubesi ve Cep Şubesi’ne giriş yapmadan,  istediğiniz kişinin
 cep telefonuna Garanti’de hesabı ya da kartı olmasa bile anında güvenli bir
 şekilde para gönderebilmenizi sağlayan Garanti Bankası’nın bir uygulamasıdır.
-
- 
 
 ![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank.PNG>)
 
@@ -184,12 +151,8 @@ Cepbank; hiç banka kullanmayan veya az kullananlara yönelik sadece gönderenin
 Garantili olmasının yeterli olduğu basit setli uygulamadır. Alıcı kişinin
 telefon numarasının bilinmesi yeterlidir.
 
- 
-
 CepBank uygulaması ile iPhone Cep Şubesi, Android Cep Şubesi, SMS ( 3333
 ),İnternet bankacılığı, ATM kanallarından para gönderimi yapılabilir.
-
- 
 
 Hackathon kapsamında kullanabileceğiniz CepBank kapsamında yer alan servisler
 aşağıda verilmiştir:
@@ -199,27 +162,16 @@ aşağıda verilmiştir:
 -   Cüzdan uygulamaları için CepBank servisleri
 
     1.  Para Gönder
-
     2.  İptal Et
-
     3.  Hareket Listele
-
     4.  Para İste
-
 -   QR ile para çekme servisi
-
 -   ATM/Şube arama servisi
-
 -   Piyasa bilgileri/döviz kurları servisi
-
 -   Kredi başvuru servisi
-
 -   Kredi kartı başvuru servisi
-
 -   TL yükleme
-
 -   Kart borcu ödeme
-
 -   Bakiye Sorgulama
 
  
@@ -457,10 +409,38 @@ detaylıca gösterilir.
             "date": "24/08/2015 13:30",
             "trnAmnt": 7,
             "trnsType": "S",
-            "trnsName": "Para İsteme",
+            "trnsName": "Para Isteme",
             "status": "I",
             "tst": "2015-08-24-13.30.31.567589",
             "targetNo": "7775555555",
+            "cflg": "Y"
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "4894597",
+            "date": "20/08/2015 17:20",
+            "trnAmnt": 8,
+            "trnsType": "S",
+            "trnsName": "Para Isteme",
+            "status": "O",
+            "tst": "2015-08-20-17.20.48.318704",
+            "targetNo": "4445555555",
+            "cflg": "Y"
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "9185944",
+            "date": "18/08/2015 15:04",
+            "trnAmnt": 7,
+            "trnsType": "S",
+            "trnsName": "Para Isteme",
+            "status": "I",
+            "tst": "2015-08-18-15.04.41.757376",
+            "targetNo": "3335555555",
             "cflg": "Y"
         },
         {
@@ -471,12 +451,40 @@ detaylıca gösterilir.
             "date": "18/08/2015 14:59",
             "trnAmnt": 2,
             "trnsType": "S",
-            "trnsName": "Para İsteme",
+            "trnsName": "Para Isteme",
             "status": "I",
             "tst": "2015-08-18-14.59.34.221923",
             "targetNo": "444555555",
             "cflg": "Y"
-        },                
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "0259066",
+            "date": "28/07/2015 14:06",
+            "trnAmnt": 4,
+            "trnsType": "S",
+            "trnsName": "Para Isteme",
+            "status": "I",
+            "tst": "2015-07-28-14.06.53.841440",
+            "targetNo": "3335555555",
+            "cflg": "Y"
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "8120004",
+            "date": "28/07/2015 14:01",
+            "trnAmnt": 3,
+            "trnsType": "S",
+            "trnsName": "Para Isteme",
+            "status": "I",
+            "tst": "2015-07-28-14.01.41.559404",
+            "targetNo": "4445555555",
+            "cflg": "Y"
+        },
         {
             "accNo": null,
             "cardNo": null,
@@ -485,7 +493,7 @@ detaylıca gösterilir.
             "date": "28/07/2015 14:01",
             "trnAmnt": 2,
             "trnsType": "S",
-            "trnsName": "Para İsteme",
+            "trnsName": "Para Isteme",
             "status": "I",
             "tst": "2015-07-28-14.01.23.500704",
             "targetNo": "6665555555",
@@ -499,18 +507,47 @@ detaylıca gösterilir.
             "date": "28/07/2015 14:00",
             "trnAmnt": 2,
             "trnsType": "S",
-            "trnsName": "Para İsteme",
+            "trnsName": "Para Isteme",
             "status": "I",
             "tst": "2015-07-28-14.00.57.783140",
             "targetNo": "2225555555",
             "cflg": "Y"
-        }       
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "2430167",
+            "date": "27/07/2015 18:43",
+            "trnAmnt": 2,
+            "trnsType": "S",
+            "trnsName": "Para Isteme",
+            "status": "I",
+            "tst": "2015-07-27-18.43.12.108435",
+            "targetNo": "2225555555",
+            "cflg": "Y"
+        },
+        {
+            "accNo": null,
+            "cardNo": null,
+            "sPhoneNo": "5555555555",
+            "refNo": "3418485",
+            "date": "27/07/2015 09:27",
+            "trnAmnt": 4,
+            "trnsType": "S",
+            "trnsName": "Para Isteme",
+            "status": "I",
+            "tst": "2015-07-27-09.27.46.857791",
+            "targetNo": "2225555555",
+            "cflg": "Y"
+        }
     ],
     "deviceId": "apple or android device id",
     "returnMessage": "",
     "statusCode": 0,
     "channel": null
-}  
+}
+ 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -616,16 +653,15 @@ gönderme örnek mesaj: 5xx2223344 10 1234"
 res:
 {
     "phoneNumber": "1115555555",
-    "targetPhoneNum": "4445555555",
+    "targetPhoneNum": "4444653926",
     "tranAmount": 6,
     "deviceId": "apple or android id",
-    "returnMessage": "Sayın müşterimiz, 4445555555 nolu cep telefonuna hesabınızdan 6,00 TL gönderilmiştir. İşlem referansınız:1111111",
+    "returnMessage": "Sayin musterimiz, 4444653926 nolu cep telefonuna hesabinizdan 6  TL gonderilmistir. Islem referansiniz:1111111",
     "statusCode": 0,
     "channel": null
 }
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
- 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Para gönder iptal
 -----------------
@@ -658,15 +694,16 @@ Para gönder iptal
 **Başarılı İşlem Cevabı**
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-res:{
-    "cancelPhoneNumber": "1115555555",
+{
+    "cancelPhoneNumber": "5426476212",
     "referenceNum": "1111111",
     "phoneNumber": "1115555555",
     "deviceId": "android or apple id",
-    "returnMessage": "CepBank işleminiz iptal edilmiştir. İşlem tutarı ve işlem ücreti CepBank hesabınıza iade edilmiştir.",    
+    "returnMessage": "CepBank isleminiz iptal edilmistir. Islem tutari ve islem ucreti CepBank hesabiniza iade edilmistir.",
     "statusCode": 0,
     "channel": null
 }
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -858,11 +895,11 @@ TL yüklemesi yapabilirsiniz.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 {
     "phoneNumber": "1115555555",
-    "targetPhoneNum": "2225555555",
+    "targetPhoneNum": "5353558584",
     "targetOperator": "T",
     "tranAmount": 30,
     "deviceId": "apple or android id",
-    "returnMessage": "2225555555 nolu cep telefonuna 30TL yuklenmistir. Garanti Bankasi",
+    "returnMessage": "5353558584 nolu cep telefonuna 30TL yuklenmistir. Garanti Bankasi",
     "statusCode": 0,
     "channel": null
 }
@@ -1120,6 +1157,22 @@ data gönderilmemesi gerekmektedir.
             "pernc": "-0,15",
             "pernc_number": "-0.15",
             "last_mod": "09.09.2015 13:56:43"
+        },
+		       {
+            "symbol": "EUR",
+            "desc": "EURO / USD",
+            "last": "1,1153",
+            "pernc": "-0,43",
+            "pernc_number": "-0.43",
+            "last_mod": "09.09.2015 13:58:55"
+        },
+        {
+            "symbol": "REPO1",
+            "desc": "O/N Repo",
+            "last": "9,67",
+            "pernc": "0",
+            "pernc_number": "0.00",
+            "last_mod": ""
         },
         {
             "symbol": "KGC",
