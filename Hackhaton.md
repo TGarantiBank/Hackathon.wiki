@@ -2811,7 +2811,7 @@ ObjectiveC Örneği
 Bir CepBank ve bir sanalpos servisinin ObjectiveC projesi üzerinden
 çağrılmasının gösterildiği örnek projedir. Projeyi indirip bir XCode programı
 olan bir makinede açtıktan sonra proje içerisindeki xcode.proj dosyasının
-çalıştırılması yeterlidir.  Projeyi çalıştırmadan önce SoapUI daki servislerin
+çalıştırılması yeterlidir. Projeyi çalıştırmadan önce SoapUI daki servislerin
 çalıştırılmış olması gerekmektedir.
 
  
@@ -2827,7 +2827,7 @@ C\# Örnekleri
 
 İki proje örneği vardır. Biri sanal pos servisinin diğeri cepbank servisinin c\#
 ile nasıl çalıştırılabileceğini göstermektedir. Kodları deneyebilmek için SoapUI
-dan servisleri çalıştırmanız, aşağıdaki projeleri VisualStudi’ya  import etmeniz
+dan servisleri çalıştırmanız, aşağıdaki projeleri VisualStudi’ya import etmeniz
 ve projelerin içindeki sln dosyalarını çalıştırmanız gerekmektedir.
 
  
@@ -2869,8 +2869,14 @@ Android Örnekleri
 -----------------
 
 Bir CepBank ve bir sanalpos servisinin Android projesi üzerinden çağrılmasının
-gösterildiği örnek projedir. Projeyi indirip bir Android SDK sı üzerine
-yükledikten ve SoapUI dan servisleri çalıştırdıklan sonra kodu deneyebilirsiniz.
+gösterildiği örnek projedir. SoapUI dan servisleri çalıştırdıktan sonra kodu
+deneyebilirsiniz. Proje Android Studio ile açıldıktan sonra karşınıza gelecek
+olan ekranda hostIP adlı bir değişken tanımlıdır. Bu değişkene, servislerin
+çalıştığı IP girilmelidir. Bundan sonra proje ister bir emülatörde, ister gerçek
+bir cihazda çalıştırılabilir, yalnız bu cihazın servisler ile aynı ağda olması
+gerekmektedir. Proje çalıştıktan sonra sanalpos ve cepbank servislerini
+çağırabilirsiniz, dönen cevaplar hem cihazın ekranına, hem de konsola
+yazdırılmaktadır.
 
  
 
@@ -2915,8 +2921,8 @@ Menüden More Tools/ Extensions seçilerek tarayıcıya eklenebilir.
 
 ### Soru 1: Yazdığım mobil projeden bilgisayarımda çalışan SoapUI servislerine nasıl bağlanabileceğim?
 
-**Cevap :** Eğer mobil uygulamanızı similatör üzerinden çalıştırıyorsanız
-SoapUI daki servisleri adresi localhost şeklinde girerek ulaşabilirsiniz. Ancak
+**Cevap :** Eğer mobil uygulamanızı similatör üzerinden çalıştırıyorsanız SoapUI
+daki servisleri adresi localhost şeklinde girerek ulaşabilirsiniz. Ancak
 denemelerinizi cep telefonu üzerinden yapıyorsanız bilgisayarınız ile cep
 telefonunuzu aynı network’e bağlamanız ve cep telefonundaki uygulamaya sunucu
 adresi olarak makinenizin IP adresini girmeniz gerekmektedir.
@@ -2927,7 +2933,7 @@ adresi olarak makinenizin IP adresini girmeniz gerekmektedir.
 
 **Cevap :** Bilgisayarınıza bir RestClient uygulaması yükleyin. Bu SoapUI
 olabileceği gibi tarayıcılar üzerinde çalışan Chrome’daki AdvancedRestClient
-uygulaması gibi bir eklenti de olabilir.  Bu tip uygulamalardan URL ve request
+uygulaması gibi bir eklenti de olabilir. Bu tip uygulamalardan URL ve request
 datasını verdiğinizde istediğiniz servisi çağırabiliyorsunuz. Servisleri
 çağırırken POST request yapıyor olduğunuzdan emin olun. Eğer cevap başarılı bir
 şekilde geliyorsa sorun kodunuzdadır. Cevap başarılı değilse XML datanız hatalı
