@@ -2790,9 +2790,14 @@ Aşağıdaki linkten projeyi indirebilirsiniz:
 PHP Örnekleri
 -------------
 
-### SanalPos
+Aşağıdaki linkte CepBank ve sanalpos servislerinin PHP programı ile nasıl
+çağrılabileceğinin örneği verilmektedir. Projeyi çalıştırmadan önce SoapUI daki
+servislerin çalıştırılmış olması gerekmektedir.
 
-### CepBank
+[PHP
+Örnekler](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/PHP>)
+
+ 
 
  
 
@@ -2904,7 +2909,14 @@ Menüden More Tools/ Extensions seçilerek tarayıcıya eklenebilir.
 
 7.Hata Kodları
 ==============
-Gerçek sistemde, kullanılmak istenen servisin işleyişine aykırı her durum için farklı hata kodları ve mesajları döndürülmektedir. İleride Garanti Bankası sistemlerine bağlanmanız gerektiğinde karşılaşabileceğiniz hata kodları sizinle paylaşılacaktır. Ancak Hackathon kapsamında kullandığınız servisler gerçek servisler olmadığından hata döndürme durumları gerçek sisteme göre oldukça basitleştirilmiştir. Basitleştirme sonucunda ulaşılan sonuçlar aşağıda özetlenmiştir:
+
+Gerçek sistemde, kullanılmak istenen servisin işleyişine aykırı her durum için
+farklı hata kodları ve mesajları döndürülmektedir. İleride Garanti Bankası
+sistemlerine bağlanmanız gerektiğinde karşılaşabileceğiniz hata kodları sizinle
+paylaşılacaktır. Ancak Hackathon kapsamında kullandığınız servisler gerçek
+servisler olmadığından hata döndürme durumları gerçek sisteme göre oldukça
+basitleştirilmiştir. Basitleştirme sonucunda ulaşılan sonuçlar aşağıda
+özetlenmiştir:
 
 CepBank servislerinin tamamı JSON objeleri ile çalışmaktadır. Bazı servislere
 input gönderilmemesi gerekmektedir.
@@ -2958,7 +2970,6 @@ içeren response gönderilir:
 ...
 </Transaction>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 
 8.SSS
 =====
