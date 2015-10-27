@@ -240,7 +240,6 @@ ATM Şube Arama
 
 CepBank’ta size en yakın ATM/Şube bilgileri verilir.
 
-<http://www.garanti.com.tr/tr/bireysel/subesiz/cep_bankaciligi/cepbank/islemler/kredi_karti_ile_gsm_tl_yukleme.page?>
 
 ![](<https://github.com/TGarantiBank/Hackathon/blob/master/Wiki/Assets/cepbank-atm-sube-arama.PNG>)
 
