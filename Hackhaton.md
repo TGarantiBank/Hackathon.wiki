@@ -31,8 +31,8 @@ grafik arayüzü sayesinde ileri düzey testleri çok hızlı yaratmanızı imka
 tanımaktadır. <http://www.soapui.org/> web sitesinden SoapUI hakkında detaylı
 bilgilere ulaşabilirsiniz.
 
- SoapUI Uygulamasının Kurulması
--------------------------------
+SoapUI Uygulamasının Kurulması
+------------------------------
 
 Garanti Bankası Web servisleri SOAPUI üzerinde çalışan uygulamalar aracılığı ile
 simüle edilmektedir. Bu nedenle kod geliştirmeye başlamadan önce SOAPUI'ın
@@ -1616,8 +1616,6 @@ taglar ile Transaction tagı altına bulunur.
 Garanti SanalPoS istek mesajı  **VPOSResponse**  datası içerisinde
 gönderilmektedir.
 
-\<VPOSResponse\>\</VPOSResponse\>
-
 Her sorgu işlemi için cevap mesajında işlem tipine özel bir sorgu tagı ile
 cevaplar döndürülmektedir.
 
@@ -1911,33 +1909,28 @@ VPOSResponse tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibid
 Sorgulama isteklerinde sorgu işleminin durumuyla ilgili cevap bu alanda
 döndürülür. Sorgu cevabı işleme özel cevap tagında yer alır.
 
+**Response;**  bu alanda işlemle ilgili cevap bilgisi geri döndürülmektedir.
+Response  tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibidir. Code
+değeri 00 ise işlem başarılı demektir.
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    **Response;**  bu alanda işlemle ilgili cevap bilgisi geri
-    döndürülmektedir.
+            <Response\>
 
-    Response  tag yapısı ve tag altında bununa tüm alanlar aşağıdaki
-    gibidir. Code değeri 00 ise işlem başarılı demektir.
+                        <Source\>HOST</Source\>
 
-     
+                        <Code\>96</Code\>
 
-            \<Response\>
+                        <ReasonCode\>9600</ReasonCode\>
 
-                        \<Source\>HOST\</Source\>
+                        <Message\>Declined</Message\>
 
-                        \<Code\>96\</Code\>
+                        <ErrorMsg\>Expire card</ErrorMsg\>
 
-                        \<ReasonCode\>9600\</ReasonCode\>
+                        <SysErrMsg\>Son kullanma tarihi hatali</SysErrMsg\>
 
-                        \<Message\>Declined\</Message\>
+                        <HashData\></HashData\>
 
-                        \<ErrorMsg\>Expire card\</ErrorMsg\>
-
-                        \<SysErrMsg\>Son kullanma tarihi
-    hatali\</SysErrMsg\>
-
-                        \<HashData\>\</HashData\>
-
-              \</Response\>
+              </Response\>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **DCCInqResult;** DCC sorgu işleminde DCC sonuç bilgilerinin dönüldüğü alandır.
@@ -2911,8 +2904,61 @@ Menüden More Tools/ Extensions seçilerek tarayıcıya eklenebilir.
 
 7.Hata Kodları
 ==============
+Gerçek sistemde, kullanılmak istenen servisin işleyişine aykırı her durum için farklı hata kodları ve mesajları döndürülmektedir. İleride Garanti Bankası sistemlerine bağlanmanız gerektiğinde karşılaşabileceğiniz hata kodları sizinle paylaşılacaktır. Ancak Hackathon kapsamında kullandığınız servisler gerçek servisler olmadığından hata döndürme durumları gerçek sisteme göre oldukça basitleştirilmiştir. Basitleştirme sonucunda ulaşılan sonuçlar aşağıda özetlenmiştir:
+
+CepBank servislerinin tamamı JSON objeleri ile çalışmaktadır. Bazı servislere
+input gönderilmemesi gerekmektedir.
+
+Eğer gönderdiğiniz data bozuksa ya da içerisindeki değerler işlenmek için
+yeterli/doğru değilse aşağıdaki JSON datası döndürülecektir.
 
  
+
+{ "errorID":"2023",
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+"exceptionInfo":"Özür dileriz, işleminizi şu anda gerçekleştiremiyoruz.
+Lütfen daha sonra tekrar deneyin.", "deviceId":null
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+}
+
+ 
+
+SanalPos servislerini XML data gönderilerek çalışmaktadır. Eğer
+\<GVPSRequest\>\</GVPSRequest\> elementi bulunmayan bir XML datası gönderirseniz
+aşağıdaki XML’i içeren response gönderilecektir:
+
+ 
+
+ 
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<GVPSResponse>
+    Invalid Transaction 
+</GVPSResponse>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ 
+
+XML’inizin formatı düzgün ise işlem tipine göre zorunlu olan alanların varlığına
+bakılır. Eğer zorunlu alanlar gönderilmemişse aşağıdaki gibi hata açıklamalarını
+içeren response gönderilir:
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<Transaction>
+    <Response>     
+        <Source>HOST</Source>                                                              
+        <Code>30</Code>
+        <ReasonCode>30</ReasonCode>
+        <Message>Declined</Message>
+        <ErrorMsg>Mesajin Formati Hatali</ErrorMsg>
+        <SysErrMsg>Card Number Alani bos gecilemez</SysErrMsg>  
+    </Response>
+...
+</Transaction>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
 8.SSS
 =====
