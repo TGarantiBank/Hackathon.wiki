@@ -204,14 +204,11 @@ yeterli/doğru değilse aşağıdaki JSON datası döndürülecektir.
 
  
 
-{ "errorID":"2023",
+    { "errorID":"2023",
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-"exceptionInfo":"Özür dileriz, işleminizi şu anda gerçekleştiremiyoruz.
-Lütfen daha sonra tekrar deneyin.", "deviceId":null
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-}
+    "exceptionInfo":"Özür dileriz, işleminizi şu anda gerçekleştiremiyoruz.
+    Lütfen daha sonra tekrar deneyin.", "deviceId":null
+    }
 
  
 
@@ -251,14 +248,6 @@ CepBank’ta size en yakın ATM/Şube bilgileri verilir.
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "unitType": "C",
-    "latitude": 36.599104891017426,
-    "longitude": 30.561593821958457,
-    "distance": 2
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
     {
         "unitType": "C",
@@ -272,78 +261,78 @@ CepBank’ta size en yakın ATM/Şube bilgileri verilir.
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "unitList": [
-        {
-            "code": "01317CRS001",
-            "name": "KEMER BAĞLI ŞUBE         ",
-            "address": "ATATÜRK CADDESİ NO:18/A 07980                     ",
-            "city": "ANTALYA",
-            "town": "KEMER",
-            "model": "NCR BNAY       ",
-            "hasEnv": "H",
-            "hasCoin": "E",
-            "hasCashPayment": "E",
-            "hasUsd": "H",
-            "hasEur": "H",
-            "hasGbp": "H",
-            "latitude": "36.599308",
-            "longitude": "30.561323",
-            "openTime": 0,
-            "closeTime": 0,
-            "hasUsdCashPayment": "E",
-            "unitType": "atm",
-            "distance": 0.03
-        },
-        {
-            "code": 1317,
-            "name": "KEMER BAĞLI ŞUBE",
-            "type": "T",
-            "address1": "Atatürk Caddesi No: 18 / A 07980",
-            "address2": "",
-            "address3": "",
-            "zipCode": 7980,
-            "areaCode": 242,
-            "telephone": "8143398",
-            "fax": "8143506",
-            "cityCode": "007",
-            "townCode": "00014",
-            "cityName": "ANTALYA        ",
-            "townName": "KEMER",
-            "latitude": "36.600335337588",
-            "longitude": "30.560574531555",
-            "openAfternoon": "H",
-            "afternoonHours": "(12:30-13:30)",
-            "unitType": "branch",
-            "distance": 0.16
-        },
-        {
-            "code": "00904CRS056",
-            "name": "KEMER MARİNA             ",
-            "address": "KEMER YAT LİMANI LİMAN CADDESİ                    ",
-            "city": "ANTALYA",
-            "town": "KEMER",
-            "model": "NCR BNAY       ",
-            "hasEnv": "H",
-            "hasCoin": "E",
-            "hasCashPayment": "E",
-            "hasUsd": "E",
-            "hasEur": "E",
-            "hasGbp": "H",
-            "latitude": "36.599775",
-            "longitude": "30.563361",
-            "openTime": 0,
-            "closeTime": 0,
-            "hasUsdCashPayment": "N",
-            "unitType": "atm",
-            "distance": 0.17
-        }
-    ],
-    "returnMessage": "OK",
-    "returnCode": 0
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "unitList": [
+            {
+                "code": "01317CRS001",
+                "name": "KEMER BAĞLI ŞUBE         ",
+                "address": "ATATÜRK CADDESİ NO:18/A 07980                     ",
+                "city": "ANTALYA",
+                "town": "KEMER",
+                "model": "NCR BNAY       ",
+                "hasEnv": "H",
+                "hasCoin": "E",
+                "hasCashPayment": "E",
+                "hasUsd": "H",
+                "hasEur": "H",
+                "hasGbp": "H",
+                "latitude": "36.599308",
+                "longitude": "30.561323",
+                "openTime": 0,
+                "closeTime": 0,
+                "hasUsdCashPayment": "E",
+                "unitType": "atm",
+                "distance": 0.03
+            },
+            {
+                "code": 1317,
+                "name": "KEMER BAĞLI ŞUBE",
+                "type": "T",
+                "address1": "Atatürk Caddesi No: 18 / A 07980",
+                "address2": "",
+                "address3": "",
+                "zipCode": 7980,
+                "areaCode": 242,
+                "telephone": "8143398",
+                "fax": "8143506",
+                "cityCode": "007",
+                "townCode": "00014",
+                "cityName": "ANTALYA        ",
+                "townName": "KEMER",
+                "latitude": "36.600335337588",
+                "longitude": "30.560574531555",
+                "openAfternoon": "H",
+                "afternoonHours": "(12:30-13:30)",
+                "unitType": "branch",
+                "distance": 0.16
+            },
+            {
+                "code": "00904CRS056",
+                "name": "KEMER MARİNA             ",
+                "address": "KEMER YAT LİMANI LİMAN CADDESİ                    ",
+                "city": "ANTALYA",
+                "town": "KEMER",
+                "model": "NCR BNAY       ",
+                "hasEnv": "H",
+                "hasCoin": "E",
+                "hasCashPayment": "E",
+                "hasUsd": "E",
+                "hasEur": "E",
+                "hasGbp": "H",
+                "latitude": "36.599775",
+                "longitude": "30.563361",
+                "openTime": 0,
+                "closeTime": 0,
+                "hasUsdCashPayment": "N",
+                "unitType": "atm",
+                "distance": 0.17
+            }
+        ],
+        "returnMessage": "OK",
+        "returnCode": 0
+    }
+
 
  
 
@@ -360,36 +349,36 @@ Cepbank’tan Bakiye Sorgulama işlemi yapabilirsiniz.
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-10.25.50.192",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt token",
-    "deviceName": "iPhone5,2",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android device id",
-    "pin": "****",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-10.25.50.192",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt token",
+        "deviceName": "iPhone5,2",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android device id",
+        "pin": "****",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "phoneNumber": "5555555555",
-    "balance": 6.71,
-    "availableBalance": 656.71,
-    "deviceId": "apple or android device id",
-    "returnMessage": "CepBank hesap ELMA bakiyesi 6,71 TL ,Avans Hesap limiti 650,00 TL ,toplam kullanilabilir bakiyesi 656,71 TL 'dir.",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "phoneNumber": "5555555555",
+        "balance": 6.71,
+        "availableBalance": 656.71,
+        "deviceId": "apple or android device id",
+        "returnMessage": "CepBank hesap ELMA bakiyesi 6,71 TL ,Avans Hesap limiti 650,00 TL ,toplam kullanilabilir bakiyesi 656,71 TL 'dir.",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -407,177 +396,177 @@ detaylıca gösterilir.
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-13.31.39.944",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt token",
-    "deviceName": "iPhone5,2",
-    "listType": "C",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android device id",
-    "pin": "****",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-13.31.39.944",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt token",
+        "deviceName": "iPhone5,2",
+        "listType": "C",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android device id",
+        "pin": "****",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "activityList": [
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "8848686",
-            "date": "24/08/2015 13:30",
-            "trnAmnt": 7,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-08-24-13.30.31.567589",
-            "targetNo": "7775555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "4894597",
-            "date": "20/08/2015 17:20",
-            "trnAmnt": 8,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "O",
-            "tst": "2015-08-20-17.20.48.318704",
-            "targetNo": "4445555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "9185944",
-            "date": "18/08/2015 15:04",
-            "trnAmnt": 7,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-08-18-15.04.41.757376",
-            "targetNo": "3335555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "6225612",
-            "date": "18/08/2015 14:59",
-            "trnAmnt": 2,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-08-18-14.59.34.221923",
-            "targetNo": "444555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "0259066",
-            "date": "28/07/2015 14:06",
-            "trnAmnt": 4,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-07-28-14.06.53.841440",
-            "targetNo": "3335555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "8120004",
-            "date": "28/07/2015 14:01",
-            "trnAmnt": 3,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-07-28-14.01.41.559404",
-            "targetNo": "4445555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "0128576",
-            "date": "28/07/2015 14:01",
-            "trnAmnt": 2,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-07-28-14.01.23.500704",
-            "targetNo": "6665555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "1067431",
-            "date": "28/07/2015 14:00",
-            "trnAmnt": 2,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-07-28-14.00.57.783140",
-            "targetNo": "2225555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "2430167",
-            "date": "27/07/2015 18:43",
-            "trnAmnt": 2,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-07-27-18.43.12.108435",
-            "targetNo": "2225555555",
-            "cflg": "Y"
-        },
-        {
-            "accNo": null,
-            "cardNo": null,
-            "sPhoneNo": "5555555555",
-            "refNo": "3418485",
-            "date": "27/07/2015 09:27",
-            "trnAmnt": 4,
-            "trnsType": "S",
-            "trnsName": "Para Isteme",
-            "status": "I",
-            "tst": "2015-07-27-09.27.46.857791",
-            "targetNo": "2225555555",
-            "cflg": "Y"
-        }
-    ],
-    "deviceId": "apple or android device id",
-    "returnMessage": "",
-    "statusCode": 0,
-    "channel": null
-}
+
+    {
+        "activityList": [
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "8848686",
+                "date": "24/08/2015 13:30",
+                "trnAmnt": 7,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-08-24-13.30.31.567589",
+                "targetNo": "7775555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "4894597",
+                "date": "20/08/2015 17:20",
+                "trnAmnt": 8,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "O",
+                "tst": "2015-08-20-17.20.48.318704",
+                "targetNo": "4445555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "9185944",
+                "date": "18/08/2015 15:04",
+                "trnAmnt": 7,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-08-18-15.04.41.757376",
+                "targetNo": "3335555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "6225612",
+                "date": "18/08/2015 14:59",
+                "trnAmnt": 2,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-08-18-14.59.34.221923",
+                "targetNo": "444555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "0259066",
+                "date": "28/07/2015 14:06",
+                "trnAmnt": 4,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-07-28-14.06.53.841440",
+                "targetNo": "3335555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "8120004",
+                "date": "28/07/2015 14:01",
+                "trnAmnt": 3,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-07-28-14.01.41.559404",
+                "targetNo": "4445555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "0128576",
+                "date": "28/07/2015 14:01",
+                "trnAmnt": 2,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-07-28-14.01.23.500704",
+                "targetNo": "6665555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "1067431",
+                "date": "28/07/2015 14:00",
+                "trnAmnt": 2,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-07-28-14.00.57.783140",
+                "targetNo": "2225555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "2430167",
+                "date": "27/07/2015 18:43",
+                "trnAmnt": 2,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-07-27-18.43.12.108435",
+                "targetNo": "2225555555",
+                "cflg": "Y"
+            },
+            {
+                "accNo": null,
+                "cardNo": null,
+                "sPhoneNo": "5555555555",
+                "refNo": "3418485",
+                "date": "27/07/2015 09:27",
+                "trnAmnt": 4,
+                "trnsType": "S",
+                "trnsName": "Para Isteme",
+                "status": "I",
+                "tst": "2015-07-27-09.27.46.857791",
+                "targetNo": "2225555555",
+                "cflg": "Y"
+            }
+        ],
+        "deviceId": "apple or android device id",
+        "returnMessage": "",
+        "statusCode": 0,
+        "channel": null
+    }
  
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
  
 
@@ -597,38 +586,38 @@ CepBank ile kendinize veya başkasına ait Garanti Bankası Kredi Kartının bor
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "cardNum": "5555555555555555",
-    "timestamp": "2015-08-24-10.30.19.936",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "tranAmount": 2,
-    "operatingSystemType": "IOS",
-    "deviceName": "iPhone5,2",
-    "deviceToken": "unique gt id",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android id",
-    "pin": "****",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "cardNum": "5555555555555555",
+        "timestamp": "2015-08-24-10.30.19.936",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "tranAmount": 2,
+        "operatingSystemType": "IOS",
+        "deviceName": "iPhone5,2",
+        "deviceToken": "unique gt id",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android id",
+        "pin": "****",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "phoneNumber": "1115555555",
-    "cardNum": "5555555555555555",
-    "tranAmount": 2,
-    "deviceId": "apple or android id",
-    "returnMessage": "",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "phoneNumber": "1115555555",
+        "cardNum": "5555555555555555",
+        "tranAmount": 2,
+        "deviceId": "apple or android id",
+        "returnMessage": "",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -657,39 +646,39 @@ gönderme örnek mesaj: 5xx2223344 10 1234"
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-14.11.02.333",
-    "targetPhoneNum": "4444653926",
-    "msisdnToken": "",
-    "tranAmount": 6,
-    "operatingSystemType": "IOS",
-    "deviceName": "iPhone5,2",
-    "deviceToken": "unique gt id",
-    "crackFlag": "N",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android id",
-    "pin": "****",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-14.11.02.333",
+        "targetPhoneNum": "4444653926",
+        "msisdnToken": "",
+        "tranAmount": 6,
+        "operatingSystemType": "IOS",
+        "deviceName": "iPhone5,2",
+        "deviceToken": "unique gt id",
+        "crackFlag": "N",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android id",
+        "pin": "****",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 res:
-{
-    "phoneNumber": "1115555555",
-    "targetPhoneNum": "4444653926",
-    "tranAmount": 6,
-    "deviceId": "apple or android id",
-    "returnMessage": "Sayin musterimiz, 4444653926 nolu cep telefonuna hesabinizdan 6  TL gonderilmistir. Islem referansiniz:1111111",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    {
+        "phoneNumber": "1115555555",
+        "targetPhoneNum": "4444653926",
+        "tranAmount": 6,
+        "deviceId": "apple or android id",
+        "returnMessage": "Sayin musterimiz, 4444653926 nolu cep telefonuna hesabinizdan 6  TL gonderilmistir. Islem referansiniz:1111111",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
 Para gönder iptal
 -----------------
@@ -700,38 +689,38 @@ Para gönder iptal
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "referenceNum": "1111111",
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-14.11.59.009",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt id",
-    "deviceName": "iPhone5,2",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "android or apple id",
-    "pin": "****",
-    "cancelPhoneNum": "5426476212",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "referenceNum": "1111111",
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-14.11.59.009",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt id",
+        "deviceName": "iPhone5,2",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "android or apple id",
+        "pin": "****",
+        "cancelPhoneNum": "5426476212",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "cancelPhoneNumber": "5426476212",
-    "referenceNum": "1111111",
-    "phoneNumber": "1115555555",
-    "deviceId": "android or apple id",
-    "returnMessage": "CepBank isleminiz iptal edilmistir. Islem tutari ve islem ucreti CepBank hesabiniza iade edilmistir.",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "cancelPhoneNumber": "5426476212",
+        "referenceNum": "1111111",
+        "phoneNumber": "1115555555",
+        "deviceId": "android or apple id",
+        "returnMessage": "CepBank isleminiz iptal edilmistir. Islem tutari ve islem ucreti CepBank hesabiniza iade edilmistir.",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -755,45 +744,45 @@ anında para gönderimi sağlanabilir.
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-10.27.25.438",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt id",
-    "deviceName": "iPhone5,2",
-    "requestInfo": {
-        "tarPhone": "8885555555",
-        "tranAmnt": 4
-    },
-    "userPhoneNum": "",
-    "deviceId": "apple or android id",
-    "hashKey": "for security",
-    "requestType": "Para",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-10.27.25.438",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt id",
+        "deviceName": "iPhone5,2",
+        "requestInfo": {
+            "tarPhone": "8885555555",
+            "tranAmnt": 4
+        },
+        "userPhoneNum": "",
+        "deviceId": "apple or android id",
+        "hashKey": "for security",
+        "requestType": "Para",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "requestType": "Para",
-    "requestInfo": {
-        "tarPhone": "8885555555",
-        "refNum": "1111111",
-        "tranAmnt": 4,
-        "stat": null
-    },
-    "phoneNumber": "1115555555",
-    "deviceId": "apple or android id",
-    "returnMessage": "",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "requestType": "Para",
+        "requestInfo": {
+            "tarPhone": "8885555555",
+            "refNum": "1111111",
+            "tranAmnt": 4,
+            "stat": null
+        },
+        "phoneNumber": "1115555555",
+        "deviceId": "apple or android id",
+        "returnMessage": "",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -806,36 +795,36 @@ Para isteme onay
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "referenceNum": "1111111",
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-14.15.58.419",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt id",
-    "deviceName": "iPhone5,2",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple of android id",
-    "pin": "****",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "referenceNum": "1111111",
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-14.15.58.419",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt id",
+        "deviceName": "iPhone5,2",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple of android id",
+        "pin": "****",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "referenceNum": "1111111",
-    "phoneNumber": "1115555555",
-    "deviceId": "apple of android id",
-    "returnMessage": "<b>(530) 555 5555</b> nolu cep telefonuna hesabınızdan <b>9,00 TL </b> gönderilmiştir. İşlem referansınız <b>1111111</b>.",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "referenceNum": "1111111",
+        "phoneNumber": "1115555555",
+        "deviceId": "apple of android id",
+        "returnMessage": "<b>(530) 555 5555</b> nolu cep telefonuna hesabınızdan <b>9,00 TL </b> gönderilmiştir. İşlem referansınız <b>1111111</b>.",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -848,38 +837,38 @@ Para isteme iptal
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "referenceNum": "1111111",
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-13.31.39.493",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt id",
-    "deviceName": "iPhone5,2",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android id",
-    "pin": "****",
-    "cancelPhoneNum": "1115555555",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "referenceNum": "1111111",
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-13.31.39.493",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt id",
+        "deviceName": "iPhone5,2",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android id",
+        "pin": "****",
+        "cancelPhoneNum": "1115555555",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "cancelPhoneNumber": "1115555555",
-    "referenceNum": "1111111",
-    "phoneNumber": "1115555555",
-    "deviceId": "apple or android id",
-    "returnMessage": "<b>1115555555</b> telefon numarasından gelen para isteme talebi iptal edilmiştir.",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "cancelPhoneNumber": "1115555555",
+        "referenceNum": "1111111",
+        "phoneNumber": "1115555555",
+        "deviceId": "apple or android id",
+        "returnMessage": "<b>1115555555</b> telefon numarasından gelen para isteme talebi iptal edilmiştir.",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -897,40 +886,40 @@ TL yüklemesi yapabilirsiniz.
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "targetOperator": "T",
-    "timestamp": "2015-08-24-10.28.01.771",
-    "targetPhoneNum": "5353558584",
-    "msisdnToken": "",
-    "tranAmount": 30,
-    "operatingSystemType": "IOS",
-    "deviceName": "iPhone5,2",
-    "deviceToken": "unique gt id",
-    "crackFlag": "N",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android id",
-    "pin": "****",
-    "operatingSystemName": "iPhone OS 9.0"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "targetOperator": "T",
+        "timestamp": "2015-08-24-10.28.01.771",
+        "targetPhoneNum": "5353558584",
+        "msisdnToken": "",
+        "tranAmount": 30,
+        "operatingSystemType": "IOS",
+        "deviceName": "iPhone5,2",
+        "deviceToken": "unique gt id",
+        "crackFlag": "N",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android id",
+        "pin": "****",
+        "operatingSystemName": "iPhone OS 9.0"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "phoneNumber": "1115555555",
-    "targetPhoneNum": "5353558584",
-    "targetOperator": "T",
-    "tranAmount": 30,
-    "deviceId": "apple or android id",
-    "returnMessage": "5353558584 nolu cep telefonuna 30TL yuklenmistir. Garanti Bankasi",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "phoneNumber": "1115555555",
+        "targetPhoneNum": "5353558584",
+        "targetOperator": "T",
+        "tranAmount": 30,
+        "deviceId": "apple or android id",
+        "returnMessage": "5353558584 nolu cep telefonuna 30TL yuklenmistir. Garanti Bankasi",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -941,25 +930,25 @@ Kredi Lead
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "nameText": "Mehmet",
-    "surnameText": "Yılmaz",
-    "mobilePhoneNum": 6474649,
-    "mobilePhoneAreaCode": 536,
-    "emailAddressText": "admin@hmail.com.tr",
-    "reason": "Evlilik"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "nameText": "Mehmet",
+        "surnameText": "Yılmaz",
+        "mobilePhoneNum": 6474649,
+        "mobilePhoneAreaCode": 536,
+        "emailAddressText": "admin@hmail.com.tr",
+        "reason": "Evlilik"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "returnCode": "0000",
-    "explanationText": "Bilgileriniz Gönderilmiştir."
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "returnCode": "0000",
+        "explanationText": "Bilgileriniz Gönderilmiştir."
+    }
+
 
  
 
@@ -972,31 +961,31 @@ Kredi Kart Lead
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "nameText": "Mehmet",
-    "surnameText": "Yılmaz",
-    "nationalNum": 11111111111,
-    "emailAddressText": "admin@hmail.com.tr",
-    "mobilePhoneNum": 1111111,
-    "mobilePhoneAreaCode": 533,
-    "homePhoneNum": 2221111,
-    "homePhoneAreaCode": 212,
-    "officePhoneNum": 6665544,
-    "officePhoneAreaCode": 212,
-    "productNum": 345,
-    "sourceCode": "5C060039"
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "nameText": "Mehmet",
+        "surnameText": "Yılmaz",
+        "nationalNum": 11111111111,
+        "emailAddressText": "admin@hmail.com.tr",
+        "mobilePhoneNum": 1111111,
+        "mobilePhoneAreaCode": 533,
+        "homePhoneNum": 2221111,
+        "homePhoneAreaCode": 212,
+        "officePhoneNum": 6665544,
+        "officePhoneAreaCode": 212,
+        "productNum": 345,
+        "sourceCode": "5C060039"
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "returnCode": "0000",
-    "explanationText": "Başvurunuz alınmıştır."
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "returnCode": "0000",
+        "explanationText": "Başvurunuz alınmıştır."
+    }
+
 
  
 
@@ -1015,125 +1004,125 @@ data gönderilmemesi gerekmektedir.
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "date": "09092015",
-    "time": "0000",
-    "operation": "C",
-    "dovizKurlariList": [
-        {
-            "dovizKodu": "USD",
-            "dovizAdi": "Amerikan Doları",
-            "alisFiyatiS": "0.00000",
-            "satisFiyatiS": "0.00000",
-            "alisFiyatiM": "3.01450",
-            "satisFiyatiM": "3.01990",
-            "alisFiyatiA": "2.98000",
-            "satisFiyatiA": "3.04000"
-        },
-        {
-            "dovizKodu": "EUR",
-            "dovizAdi": "Euro",
-            "alisFiyatiS": "0.00000",
-            "satisFiyatiS": "0.00000",
-            "alisFiyatiM": "3.36820",
-            "satisFiyatiM": "3.37430",
-            "alisFiyatiA": "3.33240",
-            "satisFiyatiA": "3.39950"
-        },
-        {
-            "dovizKodu": "AUD",
-            "dovizAdi": "Avustralya Doları",
-            "alisFiyatiS": "2.10640",
-            "satisFiyatiS": "2.11700",
-            "alisFiyatiM": "2.09910",
-            "satisFiyatiM": "2.11280",
-            "alisFiyatiA": "2.09090",
-            "satisFiyatiA": "2.13300"
-        },
-        {
-            "dovizKodu": "CAD",
-            "dovizAdi": "Kanada Doları",
-            "alisFiyatiS": "2.27250",
-            "satisFiyatiS": "2.28390",
-            "alisFiyatiM": "2.27070",
-            "satisFiyatiM": "2.28090",
-            "alisFiyatiA": "2.25830",
-            "satisFiyatiA": "2.30370"
-        },
-        {
-            "dovizKodu": "CHF",
-            "dovizAdi": "İsviçre Frangı",
-            "alisFiyatiS": "3.06570",
-            "satisFiyatiS": "3.08110",
-            "alisFiyatiM": "3.08000",
-            "satisFiyatiM": "3.09980",
-            "alisFiyatiA": "3.04580",
-            "satisFiyatiA": "3.10710"
-        },
-        {
-            "dovizKodu": "DKK",
-            "dovizAdi": "Danimarka Kronu",
-            "alisFiyatiS": "0.45070",
-            "satisFiyatiS": "0.45300",
-            "alisFiyatiM": "0.45073",
-            "satisFiyatiM": "0.45294",
-            "alisFiyatiA": "0.44661",
-            "satisFiyatiA": "0.45560"
-        },
-        {
-            "dovizKodu": "GBP",
-            "dovizAdi": "İngiliz Sterlini",
-            "alisFiyatiS": "4.62180",
-            "satisFiyatiS": "4.64490",
-            "alisFiyatiM": "4.62620",
-            "satisFiyatiM": "4.65030",
-            "alisFiyatiA": "4.58130",
-            "satisFiyatiA": "4.67350"
-        },
-        {
-            "dovizKodu": "JPY",
-            "dovizAdi": "100 Japon Yeni",
-            "alisFiyatiS": "2.50550",
-            "satisFiyatiS": "2.51800",
-            "alisFiyatiM": "2.50630",
-            "satisFiyatiM": "2.52290",
-            "alisFiyatiA": "2.48950",
-            "satisFiyatiA": "2.53960"
-        },
-        {
-            "dovizKodu": "NOK",
-            "dovizAdi": "Norveç Kronu",
-            "alisFiyatiS": "0.36450",
-            "satisFiyatiS": "0.36630",
-            "alisFiyatiM": "0.36313",
-            "satisFiyatiM": "0.36557",
-            "alisFiyatiA": "0.36178",
-            "satisFiyatiA": "0.36906"
-        },
-        {
-            "dovizKodu": "SAR",
-            "dovizAdi": "S. Arabistan Riyali",
-            "alisFiyatiS": "0.80040",
-            "satisFiyatiS": "0.80440",
-            "alisFiyatiM": "0.80374",
-            "satisFiyatiM": "0.80519",
-            "alisFiyatiA": "0.79144",
-            "satisFiyatiA": "0.81386"
-        },
-        {
-            "dovizKodu": "SEK",
-            "dovizAdi": "İsveç Kronu",
-            "alisFiyatiS": "0.35710",
-            "satisFiyatiS": "0.35890",
-            "alisFiyatiM": "0.35572",
-            "satisFiyatiM": "0.35940",
-            "alisFiyatiA": "0.35432",
-            "satisFiyatiA": "0.36146"
-        }
-    ]
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "date": "09092015",
+        "time": "0000",
+        "operation": "C",
+        "dovizKurlariList": [
+            {
+                "dovizKodu": "USD",
+                "dovizAdi": "Amerikan Doları",
+                "alisFiyatiS": "0.00000",
+                "satisFiyatiS": "0.00000",
+                "alisFiyatiM": "3.01450",
+                "satisFiyatiM": "3.01990",
+                "alisFiyatiA": "2.98000",
+                "satisFiyatiA": "3.04000"
+            },
+            {
+                "dovizKodu": "EUR",
+                "dovizAdi": "Euro",
+                "alisFiyatiS": "0.00000",
+                "satisFiyatiS": "0.00000",
+                "alisFiyatiM": "3.36820",
+                "satisFiyatiM": "3.37430",
+                "alisFiyatiA": "3.33240",
+                "satisFiyatiA": "3.39950"
+            },
+            {
+                "dovizKodu": "AUD",
+                "dovizAdi": "Avustralya Doları",
+                "alisFiyatiS": "2.10640",
+                "satisFiyatiS": "2.11700",
+                "alisFiyatiM": "2.09910",
+                "satisFiyatiM": "2.11280",
+                "alisFiyatiA": "2.09090",
+                "satisFiyatiA": "2.13300"
+            },
+            {
+                "dovizKodu": "CAD",
+                "dovizAdi": "Kanada Doları",
+                "alisFiyatiS": "2.27250",
+                "satisFiyatiS": "2.28390",
+                "alisFiyatiM": "2.27070",
+                "satisFiyatiM": "2.28090",
+                "alisFiyatiA": "2.25830",
+                "satisFiyatiA": "2.30370"
+            },
+            {
+                "dovizKodu": "CHF",
+                "dovizAdi": "İsviçre Frangı",
+                "alisFiyatiS": "3.06570",
+                "satisFiyatiS": "3.08110",
+                "alisFiyatiM": "3.08000",
+                "satisFiyatiM": "3.09980",
+                "alisFiyatiA": "3.04580",
+                "satisFiyatiA": "3.10710"
+            },
+            {
+                "dovizKodu": "DKK",
+                "dovizAdi": "Danimarka Kronu",
+                "alisFiyatiS": "0.45070",
+                "satisFiyatiS": "0.45300",
+                "alisFiyatiM": "0.45073",
+                "satisFiyatiM": "0.45294",
+                "alisFiyatiA": "0.44661",
+                "satisFiyatiA": "0.45560"
+            },
+            {
+                "dovizKodu": "GBP",
+                "dovizAdi": "İngiliz Sterlini",
+                "alisFiyatiS": "4.62180",
+                "satisFiyatiS": "4.64490",
+                "alisFiyatiM": "4.62620",
+                "satisFiyatiM": "4.65030",
+                "alisFiyatiA": "4.58130",
+                "satisFiyatiA": "4.67350"
+            },
+            {
+                "dovizKodu": "JPY",
+                "dovizAdi": "100 Japon Yeni",
+                "alisFiyatiS": "2.50550",
+                "satisFiyatiS": "2.51800",
+                "alisFiyatiM": "2.50630",
+                "satisFiyatiM": "2.52290",
+                "alisFiyatiA": "2.48950",
+                "satisFiyatiA": "2.53960"
+            },
+            {
+                "dovizKodu": "NOK",
+                "dovizAdi": "Norveç Kronu",
+                "alisFiyatiS": "0.36450",
+                "satisFiyatiS": "0.36630",
+                "alisFiyatiM": "0.36313",
+                "satisFiyatiM": "0.36557",
+                "alisFiyatiA": "0.36178",
+                "satisFiyatiA": "0.36906"
+            },
+            {
+                "dovizKodu": "SAR",
+                "dovizAdi": "S. Arabistan Riyali",
+                "alisFiyatiS": "0.80040",
+                "satisFiyatiS": "0.80440",
+                "alisFiyatiM": "0.80374",
+                "satisFiyatiM": "0.80519",
+                "alisFiyatiA": "0.79144",
+                "satisFiyatiA": "0.81386"
+            },
+            {
+                "dovizKodu": "SEK",
+                "dovizAdi": "İsveç Kronu",
+                "alisFiyatiS": "0.35710",
+                "satisFiyatiS": "0.35890",
+                "alisFiyatiM": "0.35572",
+                "satisFiyatiM": "0.35940",
+                "alisFiyatiA": "0.35432",
+                "satisFiyatiA": "0.36146"
+            }
+        ]
+    }
+
 
 Piyasa bilgileri
 ----------------
@@ -1150,76 +1139,76 @@ data gönderilmemesi gerekmektedir.
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "marketList": [
-        {
-            "symbol": "XU100",
-            "desc": "BIST 100",
-            "last": "72.536",
-            "pernc": "0,67",
-            "pernc_number": "0.67",
-            "last_mod": "09.09.2015 13:42:30"
-        },
-        {
-            "symbol": "KUSD",
-            "desc": "USD",
-            "last": "3,0145",
-            "pernc": "0,00",
-            "pernc_number": "0.00",
-            "last_mod": "09.09.2015 13:56:43"
-        },
-        {
-            "symbol": "KEUR",
-            "desc": "EURO",
-            "last": "3,3605",
-            "pernc": "-0,33",
-            "pernc_number": "-0.33",
-            "last_mod": "09.09.2015 13:56:34"
-        },
-        {
-            "symbol": "KBP",
-            "desc": "GBP",
-            "last": "4,6318",
-            "pernc": "-0,15",
-            "pernc_number": "-0.15",
-            "last_mod": "09.09.2015 13:56:43"
-        },
-               {
-            "symbol": "EUR",
-            "desc": "EURO / USD",
-            "last": "1,1153",
-            "pernc": "-0,43",
-            "pernc_number": "-0.43",
-            "last_mod": "09.09.2015 13:58:55"
-        },
-        {
-            "symbol": "REPO1",
-            "desc": "O/N Repo",
-            "last": "9,67",
-            "pernc": "0",
-            "pernc_number": "0.00",
-            "last_mod": ""
-        },
-        {
-            "symbol": "KGC",
-            "desc": "Altın",
-            "last": "108,431",
-            "pernc": "-0,06",
-            "pernc_number": "-0.06",
-            "last_mod": "09.09.2015 13:57:39"
-        },
-        {
-            "symbol": "NASDAQ",
-            "desc": "NASDAQ",
-            "last": "4.811,93",
-            "pernc": "2,73",
-            "pernc_number": "2.73",
-            "last_mod": "08.09.2015 23:00:01"
-        }
-    ]
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "marketList": [
+            {
+                "symbol": "XU100",
+                "desc": "BIST 100",
+                "last": "72.536",
+                "pernc": "0,67",
+                "pernc_number": "0.67",
+                "last_mod": "09.09.2015 13:42:30"
+            },
+            {
+                "symbol": "KUSD",
+                "desc": "USD",
+                "last": "3,0145",
+                "pernc": "0,00",
+                "pernc_number": "0.00",
+                "last_mod": "09.09.2015 13:56:43"
+            },
+            {
+                "symbol": "KEUR",
+                "desc": "EURO",
+                "last": "3,3605",
+                "pernc": "-0,33",
+                "pernc_number": "-0.33",
+                "last_mod": "09.09.2015 13:56:34"
+            },
+            {
+                "symbol": "KBP",
+                "desc": "GBP",
+                "last": "4,6318",
+                "pernc": "-0,15",
+                "pernc_number": "-0.15",
+                "last_mod": "09.09.2015 13:56:43"
+            },
+                   {
+                "symbol": "EUR",
+                "desc": "EURO / USD",
+                "last": "1,1153",
+                "pernc": "-0,43",
+                "pernc_number": "-0.43",
+                "last_mod": "09.09.2015 13:58:55"
+            },
+            {
+                "symbol": "REPO1",
+                "desc": "O/N Repo",
+                "last": "9,67",
+                "pernc": "0",
+                "pernc_number": "0.00",
+                "last_mod": ""
+            },
+            {
+                "symbol": "KGC",
+                "desc": "Altın",
+                "last": "108,431",
+                "pernc": "-0,06",
+                "pernc_number": "-0.06",
+                "last_mod": "09.09.2015 13:57:39"
+            },
+            {
+                "symbol": "NASDAQ",
+                "desc": "NASDAQ",
+                "last": "4.811,93",
+                "pernc": "2,73",
+                "pernc_number": "2.73",
+                "last_mod": "08.09.2015 23:00:01"
+            }
+        ]
+    }
+
 
  
 
@@ -1245,37 +1234,37 @@ basın,
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "applicationName": "CepBank",
-    "timestamp": "2015-08-24-10.25.50.192",
-    "crackFlag": "N",
-    "msisdnToken": "",
-    "operatingSystemType": "IOS",
-    "deviceToken": "unique gt token",
-    "deviceName": "iPhone5,2",
-    "hashKey": "for security",
-    "userPhoneNum": "",
-    "deviceId": "apple or android device id",
-    "pin": "****",
-    "tranAmount": 50,
-    "qrCode" : "qr hash for the operation",
-    "operatingSystemName": "iPhone OS 9.0",
-    "latitude": 36.599104891017426,
-    "longitude": 30.561593821958457
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "applicationName": "CepBank",
+        "timestamp": "2015-08-24-10.25.50.192",
+        "crackFlag": "N",
+        "msisdnToken": "",
+        "operatingSystemType": "IOS",
+        "deviceToken": "unique gt token",
+        "deviceName": "iPhone5,2",
+        "hashKey": "for security",
+        "userPhoneNum": "",
+        "deviceId": "apple or android device id",
+        "pin": "****",
+        "tranAmount": 50,
+        "qrCode" : "qr hash for the operation",
+        "operatingSystemName": "iPhone OS 9.0",
+        "latitude": 36.599104891017426,
+        "longitude": 30.561593821958457
+    }
+
 
 **Başarılı İşlem Cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-{
-    "deviceId": "apple or android id",
-    "returnMessage": "Sayın müşterimiz, 50 TL'lik başlattığınız para çekme işlemine Paramatik üzerinden devam edebilirsiniz.",
-    "statusCode": 0,
-    "channel": null
-}
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    {
+        "deviceId": "apple or android id",
+        "returnMessage": "Sayın müşterimiz, 50 TL'lik başlattığınız para çekme işlemine Paramatik üzerinden devam edebilirsiniz.",
+        "statusCode": 0,
+        "channel": null
+    }
+
 
  
 
@@ -1396,185 +1385,185 @@ tipine göre gönderilmesi gereken veya boş bırakılabilecek parametreler bulu
 
 Tüm parametreler ve bulundukları alanlar aşağı da yer almaktadır.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<VPOSRequest>
-    <Mode></Mode>
-    <APIVersion></APIVersion>
-    <Terminal>
-        <ProvUserID></ProvUserID>
-        <HashData></HashData>
-        <UserID></UserID>
-        <ID></ID>
-        <MerchantID></MerchantID>
-    </Terminal>
-    <Customer>
-        <IPAddress></IPAddress>
-        <EmailAddr></EmailAddr>
-    </Customer>
-    <Card>
-        <Number></Number>
-        <ExpireDate></ExpireDate>
-        <CVV2></CVV2>
-    </Card>
 
-    <Order>
-        <ID></ID>
-        <GroupID></GroupID>
-        <ItemList>
-            <Item>
-                <Number></Number>
-                <ProductID></ProductID>
-                <ProductCode></ProductCode>
-                <Quantity></Quantity>
-                <Price></Price>
-                <TotalAmount></TotalAmount>
-                <Description></Description>
-            </Item>
-        </ItemList>
-        <AddressList>
-            <Address>
-                <Type></Type>
-                <Name></Name>
-                <LastName></LastName>
-                <Company></Company>
-                <Text></Text>
-                <District></District>
-                <City></City>
-                <PostalCode></PostalCode>
-                <Country></Country>
-                <PhoneNumber></PhoneNumber>
-            </Address>
-        </AddressList>
-        <Recurring>
-            <Type></Type>
-            <TotalPaymentNum></TotalPaymentNum>
-            <FrequencyType></FrequencyType>
-            <FrequencyInterval></FrequencyInterval>
-            <StartDate></StartDate>
-            <PaymentNum></PaymentNum>
-            <PaymentList>
-                <Payment>
-                    < PaymentNum ></ PaymentNum >
-                    < Amount ></ Amount >
-                </Payment>
-            </PaymentList>
-            </ Recurring >
-            <CommentList>
-                <Comment>
+    <VPOSRequest>
+        <Mode></Mode>
+        <APIVersion></APIVersion>
+        <Terminal>
+            <ProvUserID></ProvUserID>
+            <HashData></HashData>
+            <UserID></UserID>
+            <ID></ID>
+            <MerchantID></MerchantID>
+        </Terminal>
+        <Customer>
+            <IPAddress></IPAddress>
+            <EmailAddr></EmailAddr>
+        </Customer>
+        <Card>
+            <Number></Number>
+            <ExpireDate></ExpireDate>
+            <CVV2></CVV2>
+        </Card>
+
+        <Order>
+            <ID></ID>
+            <GroupID></GroupID>
+            <ItemList>
+                <Item>
                     <Number></Number>
+                    <ProductID></ProductID>
+                    <ProductCode></ProductCode>
+                    <Quantity></Quantity>
+                    <Price></Price>
+                    <TotalAmount></TotalAmount>
+                    <Description></Description>
+                </Item>
+            </ItemList>
+            <AddressList>
+                <Address>
+                    <Type></Type>
+                    <Name></Name>
+                    <LastName></LastName>
+                    <Company></Company>
                     <Text></Text>
-                </Comment>
-            </CommentList>
-            <StartDate>01/12/2010 11:11</StartDate>
-            <EndDate>08/12/2010 11:11</EndDate>
-            <ListPageNum></ ListPageNum >
-    </Order>
-    <Transaction>
-        <Type></Type>
-        <SubType>extre</SubType>
-        <ChannelCode></ChannelCode>
-        <InstallmentCnt></InstallmentCnt>
-        <Amount></Amount>
-        <CurrencyCode></CurrencyCode>
-        <OriginalRetrefNum></OriginalRetrefNum>
-        <DelayDayCount></DelayDayCount>
-        <DownPaymentRate></DownPaymentRate>
-        <CardholderPresentCode></CardholderPresentCode>
-        <MotoInd></MotoInd> <!-- E/H -->
-        <BatchNum>546</BatchNum>
-        <CampaingCode>51170390</CampaingCode>
-        <FirmCardNo>6072140039194927</FirmCardNo>
-        <UtilityPaymentInq>
-            <InstitutionCode></InstitutionCode>
-            <SubscriberCode></SubscriberCode>
-        </UtilityPaymentInq>
-        <UtilityPaymentVoidInq>
-            <InstitutionCode></InstitutionCode>
-            <SubscriberCode></SubscriberCode>
-        </UtilityPaymentVoidInq>
-        <GSMUnitInq>
-            <InstitutionCode></InstitutionCode>
-            <SubscriberCode></SubscriberCode>
-            <Quantity></Quantity>
-        </GSMUnitInq>
-        <UtilityPayment>
-            <InstitutionCode></InstitutionCode>
-            <SubscriberCode></SubscriberCode>
-            <InvoiceID></InvoiceID>
-            <Amount></Amount>
-        </UtilityPayment>
-        <GSMUnitSales>
-            <InstitutionCode></InstitutionCode>
-            <SubscriberCode></SubscriberCode>
-            <UnitID></UnitID>
-            <Quantity></Quantity>
-            <Amount></Amount>
-        </GSMUnitSales>
-        <CepBank>
-            <GSMNumber></GSMNumber>
-            <PaymentType>Credit / Debit / Account</PaymentType>
-        </CepBank>
-        <CepBankInq>
-            <GSMNumber></GSMNumber>
-        </CepBankInq>
-        <3DSecure>
-        <AuthenticationCode></AuthenticationCode>
-        <SecurityLevel></SecurityLevel>
-        <TxnID></TxnID>
-        <MD></MD>
-        </3DSecure>
-        <RewardList>
-            <Reward>
+                    <District></District>
+                    <City></City>
+                    <PostalCode></PostalCode>
+                    <Country></Country>
+                    <PhoneNumber></PhoneNumber>
+                </Address>
+            </AddressList>
+            <Recurring>
                 <Type></Type>
-                <UsedAmount></UsedAmount>
-                <GainedAmount></GainedAmount>
-            </Reward>
-        </RewardList>
-        <ChequeList>
-            <Cheque>
-                <Type>Player / Sözünüze Ürün</Type>
+                <TotalPaymentNum></TotalPaymentNum>
+                <FrequencyType></FrequencyType>
+                <FrequencyInterval></FrequencyInterval>
+                <StartDate></StartDate>
+                <PaymentNum></PaymentNum>
+                <PaymentList>
+                    <Payment>
+                        < PaymentNum ></ PaymentNum >
+                        < Amount ></ Amount >
+                    </Payment>
+                </PaymentList>
+                </ Recurring >
+                <CommentList>
+                    <Comment>
+                        <Number></Number>
+                        <Text></Text>
+                    </Comment>
+                </CommentList>
+                <StartDate>01/12/2010 11:11</StartDate>
+                <EndDate>08/12/2010 11:11</EndDate>
+                <ListPageNum></ ListPageNum >
+        </Order>
+        <Transaction>
+            <Type></Type>
+            <SubType>extre</SubType>
+            <ChannelCode></ChannelCode>
+            <InstallmentCnt></InstallmentCnt>
+            <Amount></Amount>
+            <CurrencyCode></CurrencyCode>
+            <OriginalRetrefNum></OriginalRetrefNum>
+            <DelayDayCount></DelayDayCount>
+            <DownPaymentRate></DownPaymentRate>
+            <CardholderPresentCode></CardholderPresentCode>
+            <MotoInd></MotoInd> <!-- E/H -->
+            <BatchNum>546</BatchNum>
+            <CampaingCode>51170390</CampaingCode>
+            <FirmCardNo>6072140039194927</FirmCardNo>
+            <UtilityPaymentInq>
+                <InstitutionCode></InstitutionCode>
+                <SubscriberCode></SubscriberCode>
+            </UtilityPaymentInq>
+            <UtilityPaymentVoidInq>
+                <InstitutionCode></InstitutionCode>
+                <SubscriberCode></SubscriberCode>
+            </UtilityPaymentVoidInq>
+            <GSMUnitInq>
+                <InstitutionCode></InstitutionCode>
+                <SubscriberCode></SubscriberCode>
+                <Quantity></Quantity>
+            </GSMUnitInq>
+            <UtilityPayment>
+                <InstitutionCode></InstitutionCode>
+                <SubscriberCode></SubscriberCode>
+                <InvoiceID></InvoiceID>
                 <Amount></Amount>
-                <Count></Count> <!-- Player -->
-                <ID></ID> <!-- Sözünüze Ürün -->
-                <Bitmap></Bitmap>
-            </Cheque>
-        </ChequeList>
-        <MoneyCard>
-            <InvoiceAmount></InvoiceAmount>
-            <MigrosCCDiscountAmount></MigrosCCDiscountAmount>
-            <PaymentAmount></PaymentAmount>
-            <ExtraDiscountAmount></ExtraDiscountAmount>
-            <ProductBasedDiscountAmount></ProductBasedDiscountAmount>
-        </MoneyCard>
-        BINInq>
-        <Group>A</Group>
-        <CardType>A</CardType>
-    </BINInq>
-        <Verification>
-            <Identity>51766596320</Identity>
-        </Verification>
-        <DCC>
-            <Currency>949</Currency>
-        </DCC>
-        <DelayedSales>
-            <DelayedSalesType>1</DelayedSalesType>
-            <PaymentList>
-                <Payment>
-                    <PaymentNum>1</PaymentNum>
-                    <DueDate>20110501</DueDate>
-                    <Amount>1010</Amount>
-                </Payment>
-            </PaymentList>
-        </DelayedSales>
-        <Prepaid>
-            <UniqueID>200510534479</UniqueID>
-        </Prepaid>
-    </Transaction>
-    <SettlementInq>
-        <Date>20110301</Date>
-    </SettlementInq>
-</VPOSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            </UtilityPayment>
+            <GSMUnitSales>
+                <InstitutionCode></InstitutionCode>
+                <SubscriberCode></SubscriberCode>
+                <UnitID></UnitID>
+                <Quantity></Quantity>
+                <Amount></Amount>
+            </GSMUnitSales>
+            <CepBank>
+                <GSMNumber></GSMNumber>
+                <PaymentType>Credit / Debit / Account</PaymentType>
+            </CepBank>
+            <CepBankInq>
+                <GSMNumber></GSMNumber>
+            </CepBankInq>
+            <3DSecure>
+            <AuthenticationCode></AuthenticationCode>
+            <SecurityLevel></SecurityLevel>
+            <TxnID></TxnID>
+            <MD></MD>
+            </3DSecure>
+            <RewardList>
+                <Reward>
+                    <Type></Type>
+                    <UsedAmount></UsedAmount>
+                    <GainedAmount></GainedAmount>
+                </Reward>
+            </RewardList>
+            <ChequeList>
+                <Cheque>
+                    <Type>Player / Sözünüze Ürün</Type>
+                    <Amount></Amount>
+                    <Count></Count> <!-- Player -->
+                    <ID></ID> <!-- Sözünüze Ürün -->
+                    <Bitmap></Bitmap>
+                </Cheque>
+            </ChequeList>
+            <MoneyCard>
+                <InvoiceAmount></InvoiceAmount>
+                <MigrosCCDiscountAmount></MigrosCCDiscountAmount>
+                <PaymentAmount></PaymentAmount>
+                <ExtraDiscountAmount></ExtraDiscountAmount>
+                <ProductBasedDiscountAmount></ProductBasedDiscountAmount>
+            </MoneyCard>
+            BINInq>
+            <Group>A</Group>
+            <CardType>A</CardType>
+        </BINInq>
+            <Verification>
+                <Identity>51766596320</Identity>
+            </Verification>
+            <DCC>
+                <Currency>949</Currency>
+            </DCC>
+            <DelayedSales>
+                <DelayedSalesType>1</DelayedSalesType>
+                <PaymentList>
+                    <Payment>
+                        <PaymentNum>1</PaymentNum>
+                        <DueDate>20110501</DueDate>
+                        <Amount>1010</Amount>
+                    </Payment>
+                </PaymentList>
+            </DelayedSales>
+            <Prepaid>
+                <UniqueID>200510534479</UniqueID>
+            </Prepaid>
+        </Transaction>
+        <SettlementInq>
+            <Date>20110301</Date>
+        </SettlementInq>
+    </VPOSRequest>
+
 
  
 
@@ -1632,281 +1621,281 @@ VPOSResponse tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibid
 
  
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<VPOSResponse>
-          <Mode></Mode>
-          <Order>
-                    <OrderID></OrderID>
-                    <GroupID></GroupID>
-<CommercialCardLimit>257217315</CommercialCardLimit> 
-                    <GroupID>
-                              <ChargeType></ChargeType>
-                              <PreAuthAmount></PreAuthAmount>
-                              <PreAuthDate></PreAuthDate>
-                              <AuthAmount></AuthAmount>
-                              <AuthDate> </AuthDate>
-                    </GroupID>
-                    <OrderHistInqResult>
-                              <OrderHistInqResult>
-                                       <OrderTxn>
-                                                 <Type></Type>
-                                                 <Status></Status>
-                                                 <PreAuthAmount></PreAuthAmount>
-                                                 <AuthAmount></AuthAmount>
-                                                 <PreAuthDate> </PreAuthDate>
-                                                 <AuthDate> </AuthDate>
-                                                 <VoidDate> </VoidDate>
-                                                 <RetrefNum> </RetrefNum>
-                                                 <AuthCode> </AuthCode>
-                                                 <ReturnCode> </ReturnCode>
-                                                 <BatchNum> </BatchNum>
-                                       </OrderTxn>
-                              </OrderHistInqResult>
-                    </OrderHistInqResult>
-<OrderListInqResult>
-<OrderTxnList>
-<TotalTxnCount>13</TotalTxnCount> 
-<TotalPageCount>1</TotalPageCount> 
-<ActPageNum>1</ActPageNum> 
-<OrderTxn>
-<Id>1</Id> 
-<LastTrxDate>2010-12-01 11:50:38</LastTrxDate> 
-<TrxType>Satis</TrxType> 
-<OrderID>ZAMAN123456789XYZ142</OrderID> 
-<Name /> 
-<CardNumberMasked></CardNumberMasked> 
-<ExpireDate>1212</ExpireDate> 
-<BankBin>467293</BankBin> 
-<BatchNum>53400</BatchNum> 
-<AuthCode>552343</AuthCode> 
-<RetrefNum>033511648343</RetrefNum> 
-<OrigRetrefNum /> 
-<InstallmentCnt>Pesin</InstallmentCnt> 
-<Status>Basarili</Status> 
-<AuthAmount>100</AuthAmount> 
-<CurrencyCode>TL</CurrencyCode> 
-<SafeType /> 
-<Comment1 /> 
-<Comment2 /> 
-<Comment3 /> 
-<UserId>PROVAUT</UserId> 
-<Settlement>Y</Settlement> 
-<EmailAddress /> 
-<RecurringTotalPaymentNum></RecurringTotalPaymentNum> 
-<RecurringLastPaymentNum>0</RecurringLastPaymentNum> 
-<RecurringTxnAmount>null</RecurringTxnAmount> 
-<ResponseCode>00</ResponseCode> 
-<SysErrMsg /> 
-</OrderTxn>
-                              <OrderListInqResult>
-<OrderTxnList>
-<ItemInqResult>
-<ItemInqList>
-<Item>
-<Number>1</Number> 
-<ProductID>1063616729</ProductID> 
-<ProductCode>1063616729</ProductCode> 
-<Quantity>1</Quantity> 
-<Price>100</Price> 
-<TotalAmount>100</TotalAmount> 
-<Description>Cvv Control</Description> 
-<TrxRetrefNum>214316664556</TrxRetrefNum> 
-<TrxResponseMessage>Declined</TrxResponseMessage> 
-<TrxResponseCode>58</TrxResponseCode> 
-<TrxReasonCode>58</TrxReasonCode> 
-</Item>
-</ItemInqList>
-</ItemInqResult>
-<CardListInqResult>
-<CardTxnList>
-<TotalTxnCount>22</TotalTxnCount> 
-<TotalPageCount>1</TotalPageCount> 
-<ActPageNum>1</ActPageNum> 
-<CardTxn>
-<Id>1</Id> 
-<LastTrxDate>2010-12-01 11:04:49</LastTrxDate> 
-<TrxType>Satis</TrxType> 
-<OrderID>SISTCE1D937EA508A002375</OrderID> 
-<Name /> 
-<CardNumberMasked></CardNumberMasked> 
-<BankBin>554960</BankBin> 
-<BatchNum>53400</BatchNum> 
-<AuthCode>831579</AuthCode> 
-<RetrefNum>033511648341</RetrefNum> 
-<InstallmentCnt>Pesin</InstallmentCnt> 
-<Status>Basarili</Status> 
-<AuthAmount>100</AuthAmount> 
-<CurrencyCode>TL</CurrencyCode> 
-<SafeType /> 
-<Comment1 /> 
-<Comment2 /> 
-<Comment3 /> 
-</CardTxn>
-</CardTxnList>
-</CardListInqResult>
-          </Order>
-          <Transaction>
-                    <Response>
-                              <Source>HOST</Source>
-                              <Code>96</Code>
-                              <ReasonCode>9600</ReasonCode>
-                              <Message>Declined</Message>
-                              <ErrorMsg>Expire card</ErrorMsg>
-                              <SysErrMsg>Son kullanma tarihi hatali</SysErrMsg>
-                              <HashData></HashData>
-                    </Response>
-                    <RetrefNum></RetrefNum>
-                    <AuthCode></AuthCode>
-                    <BatchNum></BatchNum>
-                    <SequenceNum></SequenceNum>
-                    <ProvDate></ProvDate>
-                    <CardNumberMasked>558699******8019</CardNumberMasked> 
-<CardHolderName></CardHolderName > 
-<CardType>ORTAK</CardType> 
-                    <HostMsgList>
-                              <HostMsg></HostMsg>
-                    </HostMsgList>
-                    <ExtendedCreditResult>
-                              <TotalAmount></TotalAmount>
-                              <InterestAmount></InterestAmount>
-                              <BITTAmount></BITTAmount>
-                              <RUSFAmount></RUSFAmount>
-                              <InterestRate></InterestRate>
-                              <BITTRate></BITTRate>
-                              <RUSFRate></RUSFRate>
-                              <InstallmentCnt></InstallmentCnt>
-                              <PaymentList>
-                                       <Payment> 
-                                                 <InstallmentNumber></InstallmentNumber>
 
-                                                 <DueDate></DueDate>
-                                                 <Amount></Amount>
-                                       </Payment>
-                              </PaymentList>
-                    </ExtendedCreditResult>
-                    <RewardInqResult>
-                              <RewardList>
-                                       <Reward>
-                                                 <Type> BNS, FirmBasedBns</Type>
-                                                 <TotalAmount></TotalAmount>
-                                                 <LastTxnGainAmount></LastTxnGainAmount>
-                                       </Reward>
-                              </RewardList>
-                              <ChequeList>
-                                       <Cheque>
-                                                 <Type>Player / Sozunuze Urun</Type>
-                                                 <Count></Count> <!-- Player -->
-                                                 <ExpireDate></ExpireDate>
-                                                 <Amount></Amount>
-                                                 <UsageRate></UsageRate>
-                                                 <MinTxnAmount></MinTxnAmount>
-                                                 <CampaignID></CampaignID> <!-- Player -->
-                                                 <ID></ID> <!-- Sozunuze Urun -->
-                                                 <Bitmap></Bitmap>
-                                       </Cheque>
-                              </ChequeList>
-                    </RewardInqResult>
-                    <UtilityPaymentInqResult>
-                              <InstitutionCode></InstitutionCode>
-                              <SubscriberCode></SubscriberCode>
-                              <SubscriberName></SubscriberName>
-                              <InvoiceCount></InvoiceCount>
-                              <InvoiceList>
-                                       <Invoice>
-                                                 <ID></ID>
-                                                 <DueDate></DueDate>
-                                                 <Amount></Amount>
-                                                 <AmountChangeInd></AmountChangeInd> 
-                                                 <CommissionAmount></CommissionAmount>
-                                                 <RewardAmount></RewardAmount> 
-                                                 <RetrefNum></RetrefNum>
+    <VPOSResponse>
+              <Mode></Mode>
+              <Order>
+                        <OrderID></OrderID>
+                        <GroupID></GroupID>
+    <CommercialCardLimit>257217315</CommercialCardLimit> 
+                        <GroupID>
+                                  <ChargeType></ChargeType>
+                                  <PreAuthAmount></PreAuthAmount>
+                                  <PreAuthDate></PreAuthDate>
+                                  <AuthAmount></AuthAmount>
+                                  <AuthDate> </AuthDate>
+                        </GroupID>
+                        <OrderHistInqResult>
+                                  <OrderHistInqResult>
+                                           <OrderTxn>
+                                                     <Type></Type>
+                                                     <Status></Status>
+                                                     <PreAuthAmount></PreAuthAmount>
+                                                     <AuthAmount></AuthAmount>
+                                                     <PreAuthDate> </PreAuthDate>
+                                                     <AuthDate> </AuthDate>
+                                                     <VoidDate> </VoidDate>
+                                                     <RetrefNum> </RetrefNum>
+                                                     <AuthCode> </AuthCode>
+                                                     <ReturnCode> </ReturnCode>
+                                                     <BatchNum> </BatchNum>
+                                           </OrderTxn>
+                                  </OrderHistInqResult>
+                        </OrderHistInqResult>
+    <OrderListInqResult>
+    <OrderTxnList>
+    <TotalTxnCount>13</TotalTxnCount> 
+    <TotalPageCount>1</TotalPageCount> 
+    <ActPageNum>1</ActPageNum> 
+    <OrderTxn>
+    <Id>1</Id> 
+    <LastTrxDate>2010-12-01 11:50:38</LastTrxDate> 
+    <TrxType>Satis</TrxType> 
+    <OrderID>ZAMAN123456789XYZ142</OrderID> 
+    <Name /> 
+    <CardNumberMasked></CardNumberMasked> 
+    <ExpireDate>1212</ExpireDate> 
+    <BankBin>467293</BankBin> 
+    <BatchNum>53400</BatchNum> 
+    <AuthCode>552343</AuthCode> 
+    <RetrefNum>033511648343</RetrefNum> 
+    <OrigRetrefNum /> 
+    <InstallmentCnt>Pesin</InstallmentCnt> 
+    <Status>Basarili</Status> 
+    <AuthAmount>100</AuthAmount> 
+    <CurrencyCode>TL</CurrencyCode> 
+    <SafeType /> 
+    <Comment1 /> 
+    <Comment2 /> 
+    <Comment3 /> 
+    <UserId>PROVAUT</UserId> 
+    <Settlement>Y</Settlement> 
+    <EmailAddress /> 
+    <RecurringTotalPaymentNum></RecurringTotalPaymentNum> 
+    <RecurringLastPaymentNum>0</RecurringLastPaymentNum> 
+    <RecurringTxnAmount>null</RecurringTxnAmount> 
+    <ResponseCode>00</ResponseCode> 
+    <SysErrMsg /> 
+    </OrderTxn>
+                                  <OrderListInqResult>
+    <OrderTxnList>
+    <ItemInqResult>
+    <ItemInqList>
+    <Item>
+    <Number>1</Number> 
+    <ProductID>1063616729</ProductID> 
+    <ProductCode>1063616729</ProductCode> 
+    <Quantity>1</Quantity> 
+    <Price>100</Price> 
+    <TotalAmount>100</TotalAmount> 
+    <Description>Cvv Control</Description> 
+    <TrxRetrefNum>214316664556</TrxRetrefNum> 
+    <TrxResponseMessage>Declined</TrxResponseMessage> 
+    <TrxResponseCode>58</TrxResponseCode> 
+    <TrxReasonCode>58</TrxReasonCode> 
+    </Item>
+    </ItemInqList>
+    </ItemInqResult>
+    <CardListInqResult>
+    <CardTxnList>
+    <TotalTxnCount>22</TotalTxnCount> 
+    <TotalPageCount>1</TotalPageCount> 
+    <ActPageNum>1</ActPageNum> 
+    <CardTxn>
+    <Id>1</Id> 
+    <LastTrxDate>2010-12-01 11:04:49</LastTrxDate> 
+    <TrxType>Satis</TrxType> 
+    <OrderID>SISTCE1D937EA508A002375</OrderID> 
+    <Name /> 
+    <CardNumberMasked></CardNumberMasked> 
+    <BankBin>554960</BankBin> 
+    <BatchNum>53400</BatchNum> 
+    <AuthCode>831579</AuthCode> 
+    <RetrefNum>033511648341</RetrefNum> 
+    <InstallmentCnt>Pesin</InstallmentCnt> 
+    <Status>Basarili</Status> 
+    <AuthAmount>100</AuthAmount> 
+    <CurrencyCode>TL</CurrencyCode> 
+    <SafeType /> 
+    <Comment1 /> 
+    <Comment2 /> 
+    <Comment3 /> 
+    </CardTxn>
+    </CardTxnList>
+    </CardListInqResult>
+              </Order>
+              <Transaction>
+                        <Response>
+                                  <Source>HOST</Source>
+                                  <Code>96</Code>
+                                  <ReasonCode>9600</ReasonCode>
+                                  <Message>Declined</Message>
+                                  <ErrorMsg>Expire card</ErrorMsg>
+                                  <SysErrMsg>Son kullanma tarihi hatali</SysErrMsg>
+                                  <HashData></HashData>
+                        </Response>
+                        <RetrefNum></RetrefNum>
+                        <AuthCode></AuthCode>
+                        <BatchNum></BatchNum>
+                        <SequenceNum></SequenceNum>
+                        <ProvDate></ProvDate>
+                        <CardNumberMasked>558699******8019</CardNumberMasked> 
+    <CardHolderName></CardHolderName > 
+    <CardType>ORTAK</CardType> 
+                        <HostMsgList>
+                                  <HostMsg></HostMsg>
+                        </HostMsgList>
+                        <ExtendedCreditResult>
+                                  <TotalAmount></TotalAmount>
+                                  <InterestAmount></InterestAmount>
+                                  <BITTAmount></BITTAmount>
+                                  <RUSFAmount></RUSFAmount>
+                                  <InterestRate></InterestRate>
+                                  <BITTRate></BITTRate>
+                                  <RUSFRate></RUSFRate>
+                                  <InstallmentCnt></InstallmentCnt>
+                                  <PaymentList>
+                                           <Payment> 
+                                                     <InstallmentNumber></InstallmentNumber>
 
-                                       </Invoice>
-                              </InvoiceList>
-                    </UtilityPaymentInqResult>
-                    <GSMUnitInqResult>
-                              <InstitutionCode></InstitutionCode>
-                              <SubscriberCode></SubscriberCode>
-                              <SubscriberName></SubscriberName>
-                              <ItemCount></ItemCount>
-                              <ItemList>
-                                       <Item>
-                                                 <UnitID></UnitID>
-                                                 <Quantity></Quantity>
-                                                 <Amount></Amount>
-                                                 <CommissionAmount></CommissionAmount>
-                                       </Item>
-                              </ItemList>
-                    </GSMUnitInqResult>
-                    <UtilityPaymentVoidInqResult>
-                              <InstitutionCode></InstitutionCode>
-                              <SubscriberCode></SubscriberCode>
-                              <SubscriberName></SubscriberName>
-                              <InvoiceCount></InvoiceCount>
-                              <InvoiceList>
-                                       <Invoice>
-                                                 <ID></ID>
-                                                 <DueDate></DueDate>
-                                                 <Amount></Amount>
-                                                 <RetrefNum></RetrefNum>
-                                       </Invoice>
-                              </InvoiceList>
-                    </UtilityPaymentVoidInqResult>
-                    <CepBankInqResult>
-                              <GSMNumber></GSMNumber>
-                              <TxnStatusCode></TxnStatusCode>
-                              <SentClient></SentClient>
-                              <PaymentType>Credit / Debit / Account</PaymentType>
-                              <TxnAmount></TxnAmount>
-                              <BonusAmount></BonusAmount>
-                              <InstallmentCnt></InstallmentCnt>
-                              <Status></Status>
-                              <Message></Message>
-                    </CepBankInqResult>
-          </Transaction>
-          <SettlementInqResult>
-                    <Date></Date>
-                    <TransactionSummList>
-                              <TransactionSumm>
-                                       <Type></Type>
-                                       <Count></Count>
-                                       <Amount></Amount>
-                              </TransactionSumm>
-                    </TransactionSummList>
-          </SettlementInqResult>
-<DCCInqResult>
-<Count>01</Count> 
-<Markup>0300</Markup> 
-<CommisionRate>0100</CommisionRate> 
-<DCC>
-<Currency>0124</Currency> 
-<CurrencySymbol>CAD</CurrencySymbol> 
-<TrxAmount>000000005889</TrxAmount> 
-<DecimalPoint>02</DecimalPoint> 
-<Display>0001</Display> 
-<ExchangeRate>017681</ExchangeRate> 
-</DCC>
-</DCCInqResult>
-<BatchInqResult>
-<BatchInqList>
-<TotalTxnCount>85</TotalTxnCount> 
-<TotalPageCount>1</TotalPageCount> 
-<ActPageNum>1</ActPageNum> 
-<BathcTxn>
-<ID>1</ID> 
-<OrderID>SIST0D26254CEB885146523E2E8D2B</OrderID> 
-<TrxType>On Otorizasyon Kapama</TrxType> 
-<RetrefNum>035815648971</RetrefNum> 
-<CardNumberMasked>37*****015</CardNumberMasked> 
-<TxnAmount>1000</TxnAmount> 
-<Currency>949</Currency> 
-<InstallmentCnt>0</InstallmentCnt> 
-<ProvDate>2010-12-24 15:29:13.296</ProvDate> 
-</BathcTxn>
-</BatchInqList>
-</BatchInqResult>
-</VPOSResponse>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                                     <DueDate></DueDate>
+                                                     <Amount></Amount>
+                                           </Payment>
+                                  </PaymentList>
+                        </ExtendedCreditResult>
+                        <RewardInqResult>
+                                  <RewardList>
+                                           <Reward>
+                                                     <Type> BNS, FirmBasedBns</Type>
+                                                     <TotalAmount></TotalAmount>
+                                                     <LastTxnGainAmount></LastTxnGainAmount>
+                                           </Reward>
+                                  </RewardList>
+                                  <ChequeList>
+                                           <Cheque>
+                                                     <Type>Player / Sozunuze Urun</Type>
+                                                     <Count></Count> <!-- Player -->
+                                                     <ExpireDate></ExpireDate>
+                                                     <Amount></Amount>
+                                                     <UsageRate></UsageRate>
+                                                     <MinTxnAmount></MinTxnAmount>
+                                                     <CampaignID></CampaignID> <!-- Player -->
+                                                     <ID></ID> <!-- Sozunuze Urun -->
+                                                     <Bitmap></Bitmap>
+                                           </Cheque>
+                                  </ChequeList>
+                        </RewardInqResult>
+                        <UtilityPaymentInqResult>
+                                  <InstitutionCode></InstitutionCode>
+                                  <SubscriberCode></SubscriberCode>
+                                  <SubscriberName></SubscriberName>
+                                  <InvoiceCount></InvoiceCount>
+                                  <InvoiceList>
+                                           <Invoice>
+                                                     <ID></ID>
+                                                     <DueDate></DueDate>
+                                                     <Amount></Amount>
+                                                     <AmountChangeInd></AmountChangeInd> 
+                                                     <CommissionAmount></CommissionAmount>
+                                                     <RewardAmount></RewardAmount> 
+                                                     <RetrefNum></RetrefNum>
+
+                                           </Invoice>
+                                  </InvoiceList>
+                        </UtilityPaymentInqResult>
+                        <GSMUnitInqResult>
+                                  <InstitutionCode></InstitutionCode>
+                                  <SubscriberCode></SubscriberCode>
+                                  <SubscriberName></SubscriberName>
+                                  <ItemCount></ItemCount>
+                                  <ItemList>
+                                           <Item>
+                                                     <UnitID></UnitID>
+                                                     <Quantity></Quantity>
+                                                     <Amount></Amount>
+                                                     <CommissionAmount></CommissionAmount>
+                                           </Item>
+                                  </ItemList>
+                        </GSMUnitInqResult>
+                        <UtilityPaymentVoidInqResult>
+                                  <InstitutionCode></InstitutionCode>
+                                  <SubscriberCode></SubscriberCode>
+                                  <SubscriberName></SubscriberName>
+                                  <InvoiceCount></InvoiceCount>
+                                  <InvoiceList>
+                                           <Invoice>
+                                                     <ID></ID>
+                                                     <DueDate></DueDate>
+                                                     <Amount></Amount>
+                                                     <RetrefNum></RetrefNum>
+                                           </Invoice>
+                                  </InvoiceList>
+                        </UtilityPaymentVoidInqResult>
+                        <CepBankInqResult>
+                                  <GSMNumber></GSMNumber>
+                                  <TxnStatusCode></TxnStatusCode>
+                                  <SentClient></SentClient>
+                                  <PaymentType>Credit / Debit / Account</PaymentType>
+                                  <TxnAmount></TxnAmount>
+                                  <BonusAmount></BonusAmount>
+                                  <InstallmentCnt></InstallmentCnt>
+                                  <Status></Status>
+                                  <Message></Message>
+                        </CepBankInqResult>
+              </Transaction>
+              <SettlementInqResult>
+                        <Date></Date>
+                        <TransactionSummList>
+                                  <TransactionSumm>
+                                           <Type></Type>
+                                           <Count></Count>
+                                           <Amount></Amount>
+                                  </TransactionSumm>
+                        </TransactionSummList>
+              </SettlementInqResult>
+    <DCCInqResult>
+    <Count>01</Count> 
+    <Markup>0300</Markup> 
+    <CommisionRate>0100</CommisionRate> 
+    <DCC>
+    <Currency>0124</Currency> 
+    <CurrencySymbol>CAD</CurrencySymbol> 
+    <TrxAmount>000000005889</TrxAmount> 
+    <DecimalPoint>02</DecimalPoint> 
+    <Display>0001</Display> 
+    <ExchangeRate>017681</ExchangeRate> 
+    </DCC>
+    </DCCInqResult>
+    <BatchInqResult>
+    <BatchInqList>
+    <TotalTxnCount>85</TotalTxnCount> 
+    <TotalPageCount>1</TotalPageCount> 
+    <ActPageNum>1</ActPageNum> 
+    <BathcTxn>
+    <ID>1</ID> 
+    <OrderID>SIST0D26254CEB885146523E2E8D2B</OrderID> 
+    <TrxType>On Otorizasyon Kapama</TrxType> 
+    <RetrefNum>035815648971</RetrefNum> 
+    <CardNumberMasked>37*****015</CardNumberMasked> 
+    <TxnAmount>1000</TxnAmount> 
+    <Currency>949</Currency> 
+    <InstallmentCnt>0</InstallmentCnt> 
+    <ProvDate>2010-12-24 15:29:13.296</ProvDate> 
+    </BathcTxn>
+    </BatchInqList>
+    </BatchInqResult>
+    </VPOSResponse>
+
 
  
 
@@ -1922,7 +1911,7 @@ döndürülür. Sorgu cevabı işleme özel cevap tagında yer alır.
 Response  tag yapısı ve tag altında bununa tüm alanlar aşağıdaki gibidir. Code
 değeri 00 ise işlem başarılı demektir.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
             <Response\>
 
                         <Source\>HOST</Source\>
@@ -1940,7 +1929,7 @@ değeri 00 ise işlem başarılı demektir.
                         <HashData\></HashData\>
 
               </Response\>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
 **DCCInqResult;** DCC sorgu işleminde DCC sonuç bilgilerinin dönüldüğü alandır.
 
@@ -2006,7 +1995,7 @@ gönderilmesi gerekmektedir.
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
    <GVPSRequest>
         <Mode>TEST</Mode>
         <ChannelCode>S</ChannelCode>
@@ -2034,11 +2023,11 @@ gönderilmesi gerekmektedir.
             <MotoInd>N</MotoInd>
         </Transaction>
     </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
 **Başarılı işlem cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSResponse>
         <Mode></Mode>
         <Order>
