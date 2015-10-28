@@ -258,18 +258,16 @@ CepBank’ta size en yakın ATM/Şube bilgileri verilir.
     "longitude": 30.561593821958457,
     "distance": 2
 }
-
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-`
-{
-    "unitType": "C",
-    "latitude": 36.599104891017426,
-    "longitude": 30.561593821958457,
-    "distance": 2
-}
+    {
+        "unitType": "C",
+        "latitude": 36.599104891017426,
+        "longitude": 30.561593821958457,
+        "distance": 2
+    }
 
-`
+
 
 
 **Başarılı İşlem Cevabı**
