@@ -2059,11 +2059,11 @@ gönderilmesi gerekmektedir.
             </RewardInqResult>
         </Transaction>
     </GVPSResponse>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
 **Başarısız işlem cevabı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSResponse>
         <Mode> </Mode>
         <Order>
@@ -2093,7 +2093,7 @@ gönderilmesi gerekmektedir.
             </RewardInqResult>
         </Transaction>
     </GVPSResponse>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
  
 
@@ -2120,40 +2120,25 @@ bu alanda değer gönderilmemelidir.
  
 
 \<Mode\>
-
 \<Version\>
-
 \<ProvUserID
-
 \<HashData\>
-
 \<UserID\>
-
 \<ID\>
-
 \<MerchantID\>
-
 \<IPAddress\>
-
 \<EmailAddress\>
-
 \<Number\>
-
 \<ExpireDate\>
-
 \<Type\>
-
 \<Amount\>
-
 \<CurrencyCode\>
-
 \<MotoInd\>
-
 \<InstallmentCnt\>
 
 **İstek mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSRequest>
         <Mode>TEST</Mode>
         <ChannelCode>S</ChannelCode>
@@ -2182,7 +2167,7 @@ bu alanda değer gönderilmemelidir.
             <InstallmentCnt>2</InstallmentCnt>
         </Transaction>
     </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
  
 
