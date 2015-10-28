@@ -2182,52 +2182,30 @@ işlem tipinin gönderilmesiyle gerçekleştirilir.
 
 \<Type\>preauth\</Type\>
 
- 
-
 Ön otorizasyon isteği, ön oto kapaması gelemediği sürece işyeri hesaplarına ve
 kart dönem içi işlemlerine yansımaz.       
 
- 
-
 **Zorunlu alanlar**
 
- 
-
 \<Mode\>
-
 \<Version\>
-
 \<ProvUserID
-
 \<HashData\>
-
 \<UserID\>
-
 \<ID\>
-
 \<MerchantID\>
-
 \<IPAddress\>
-
 \<EmailAddress\>
-
 \<Number\>
-
 \<ExpireDate\>
-
 \<Type\>
-
 \<Amount\>
-
 \<CurrencyCode\>
-
-\<MotoInd\>
-
- 
+\<MotoInd\> 
 
 **İstek mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSRequest>
         <Mode>TEST</Mode>
         <ChannelCode>S</ChannelCode>
@@ -2255,7 +2233,7 @@ kart dönem içi işlemlerine yansımaz.       
             <MotoInd>N</MotoInd>
         </Transaction>
     </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
 Kapama, Ön otorizasyon yapılan bir işlemin kapamasının yapılabilmesi için
 kullanılan işlem tipidir.
@@ -2269,19 +2247,13 @@ parametrelerin az ya da fazla kapamaya göre ayarlanması gereklidir.
 yapılacak sipariş numarası yollanmalıdır.  Amount alanında kapama tutarı
 gönderilir.
 
- 
-
 \<OrderID\>SIST2FE2A2B9F4834E43947704B5E1C806CB\</OrderID\>
-
 \<Type\>postauth\</Type\>
-
-\<Amount\>1000\</Amount\>
-
- 
+\<Amount\>1000\</Amount\> 
 
 Cevap mesajı satış işlemi ile aynıdır.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSRequest>
         <Mode>TEST</Mode>
         <Version>v0.1</Version>
@@ -2305,7 +2277,6 @@ Cevap mesajı satış işlemi ile aynıdır.
             <OriginalRetrefNum>105811652549</OriginalRetrefNum>
         </Transaction>
     </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
 
@@ -2321,32 +2292,18 @@ durumda ipal edilen işlemin tekrar yaptırılması gerekmektedir.
 
 **Zorunlu alanlar**
 
- 
-
 \<Mode\>
-
 \<Version\>
-
 \<ProvUserID\>
-
 \<OrderID\>
-
 \<HashData\>
-
 \<UserID\>
-
 \<ID\>
-
 \<MerchantID\>
-
 \<IPAddress\>
-
 \<Type\>
-
 \<Amount\>
-
 \<MotoInd\>
-
 \<OriginalRetrefNum\>
 
 İptal ve iade işlemlerinde provuserID alanında PROVRFN kullanıcısı bulunmalıdır.
@@ -2358,7 +2315,7 @@ OrderID alanında iptali yapılacak siparişin numarasının gönderilmesi
 gerekmektedir. OrijinalRetrefnum alanında iptal edilecek işlemin numarası
 yollanmalıdır. Cevap mesajı satış işlemi ile aynıdır.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSRequest>
         <Mode>TEST</Mode>
         <Version>v0.1</Version>
@@ -2379,10 +2336,7 @@ yollanmalıdır. Cevap mesajı satış işlemi ile aynıdır.
             <Type>void</Type>
             <OriginalRetrefNum>105810652541</OriginalRetrefNum>
         </Transaction>
-    </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
- 
+    </GVPSRequest> 
 
 İade
 ----
@@ -2392,32 +2346,18 @@ için tamamının ya da bir kısminın karta geri yansıtılması için yapılan
 
 **Zorunlu alanlar**
 
- 
-
 \<Mode\>
-
 \<Version\>
-
 \<ProvUserID\>
-
 \<OrderID\>
-
 \<HashData\>
-
 \<UserID\>
-
 \<ID\>
-
 \<MerchantID\>
-
 \<IPAddress\>
-
 \<Type\>
-
 \<Amount\>
-
 \<MotoInd\>
-
 \<OriginalRetrefNum\>
 
 İptal ve iade işlemlerinde provuserID alanında PROVRFN kullanıcısı bulunmalıdır.
@@ -2431,7 +2371,7 @@ işlem tutarında yüksek bir tutar olamaz.
 
 Cevap mesajı satış işlemi ile aynıdır.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSRequest>
         <Mode>TEST</Mode>
         <Version>v0.1</Version>
@@ -2454,7 +2394,6 @@ Cevap mesajı satış işlemi ile aynıdır.
             <CurrencyCode>949</CurrencyCode>
         </Transaction>
     </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
 
@@ -2472,183 +2411,176 @@ Satış işlemi ile aynı yapıdadır. Sadece işlem tipi alanında sales yerine
 Sorgulama sonucunda “RewardInqResult” alanında kartta var BNS, FBB bonus
 miktarları ayrıca çek tanımı varsa tanımlı olan çekler döner.
 
- 
-
 Amount alanı boş gönderilmemelidir. Minimun 1 değerinin gönderilmesi
 gerekmektedir.
 
- 
 
 **İstek Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<?xml version="1.0" encoding="UTF-8"?>
-<GVPSRequest>
-    <Mode>PROD</Mode>
-    <Version>v0.01</Version>
-    <ChannelCode></ChannelCode>
-    <Terminal>
-        <ProvUserID>PROVAUT</ProvUserID>
-        <HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
-        <UserID>XXXX</UserID>
-        <ID>30691292</ID>
-        <MerchantID>3424113</MerchantID>
-    </Terminal>
-    <Customer>
-        <IPAddress>127.0.0.1</IPAddress>
-        <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
-    </Customer>
-    <Card>
-        <Number>5549609023403012</Number>
-        <ExpireDate>1015</ExpireDate>
-        <CVV2>788</CVV2>
-    </Card>
-    <Order>
-        <OrderID></OrderID>
-        <GroupID></GroupID>
-        <AddressList>
-            <Address>
-                <Type>S</Type>
-                <Name></Name>
-                <LastName></LastName>
-                <Company></Company>
-                <Text></Text>
-                <District></District>
-                <City></City>
-                <PostalCode></PostalCode>
-                <Country></Country>
-                <PhoneNumber></PhoneNumber>
-            </Address>
-        </AddressList>
-    </Order>
-    <Transaction>
-        <Type>rewardinq</Type>
-        <InstallmentCnt></InstallmentCnt>
-        <Amount>1</Amount>
-        <CurrencyCode>949</CurrencyCode>
-        <CardholderPresentCode>0</CardholderPresentCode>
-        <MotoInd>N</MotoInd>
-        <Secure3D>
-            <AuthenticationCode></AuthenticationCode>
-            <SecurityLevel></SecurityLevel>
-            <TxnID></TxnID>
-            <Md></Md>
-        </Secure3D>
-    </Transaction>
-</GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+    <GVPSRequest>
+        <Mode>PROD</Mode>
+        <Version>v0.01</Version>
+        <ChannelCode></ChannelCode>
+        <Terminal>
+            <ProvUserID>PROVAUT</ProvUserID>
+            <HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
+            <UserID>XXXX</UserID>
+            <ID>30691292</ID>
+            <MerchantID>3424113</MerchantID>
+        </Terminal>
+        <Customer>
+            <IPAddress>127.0.0.1</IPAddress>
+            <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+        </Customer>
+        <Card>
+            <Number>5549609023403012</Number>
+            <ExpireDate>1015</ExpireDate>
+            <CVV2>788</CVV2>
+        </Card>
+        <Order>
+            <OrderID></OrderID>
+            <GroupID></GroupID>
+            <AddressList>
+                <Address>
+                    <Type>S</Type>
+                    <Name></Name>
+                    <LastName></LastName>
+                    <Company></Company>
+                    <Text></Text>
+                    <District></District>
+                    <City></City>
+                    <PostalCode></PostalCode>
+                    <Country></Country>
+                    <PhoneNumber></PhoneNumber>
+                </Address>
+            </AddressList>
+        </Order>
+        <Transaction>
+            <Type>rewardinq</Type>
+            <InstallmentCnt></InstallmentCnt>
+            <Amount>1</Amount>
+            <CurrencyCode>949</CurrencyCode>
+            <CardholderPresentCode>0</CardholderPresentCode>
+            <MotoInd>N</MotoInd>
+            <Secure3D>
+                <AuthenticationCode></AuthenticationCode>
+                <SecurityLevel></SecurityLevel>
+                <TxnID></TxnID>
+                <Md></Md>
+            </Secure3D>
+        </Transaction>
+    </GVPSRequest>
  
 
 **Başarılı İşlem Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<GVPSResponse>
-    <Mode />
-    <Terminal>
-        <ProvUserID>PROVAUT</ProvUserID>
-        <UserID>XXXX</UserID>
-        <ID>30691292</ID>
-        <MerchantID>3424113</MerchantID>
-    </Terminal>
-    <Customer>
-        <IPAddress>127.0.0.1</IPAddress>
-        <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
-    </Customer>
-    <Order>
-        <OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
-        <GroupID />
-    </Order>
-    <Transaction>
-        <Response>
-            <Source>HOST</Source>
-            <Code>00</Code>
-            <ReasonCode>00</ReasonCode>
-            <Message>Approved</Message>
-            <ErrorMsg />
-            <SysErrMsg />
-        </Response>
-        <RetrefNum>311615674611</RetrefNum>
-        <AuthCode />
-        <BatchNum>000008</BatchNum>
-        <SequenceNum>000014</SequenceNum>
-        <ProvDate>20130426 15:34:34</ProvDate>
-        <CardNumberMasked>554960******3012</CardNumberMasked>
-        <CardHolderName />
-        <CardType>BONUS</CardType>
-        <HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
-        <HostMsgList />
-        <RewardInqResult>
-            <RewardList>
-                <Reward>
-                    <Type>FBB</Type>
-                    <TotalAmount>148988</TotalAmount>
-                    <LastTxnGainAmount>0</LastTxnGainAmount>
-                </Reward>
-                <Reward>
-                    <Type>BNS</Type>
-                    <TotalAmount>4494</TotalAmount>
-                    <LastTxnGainAmount>0</LastTxnGainAmount>
-                </Reward>
-            </RewardList>
-            <ChequeList>
-                <Cheque>
-                    <Type>P</Type>
-                    <Amount>500</Amount>
-                    <Count>280</Count>
-                    <ExpireDate>20200101</ExpireDate>
-                    <UsageRate>0000</UsageRate>
-                    <MinTxnAmount>1</MinTxnAmount>
-                    <ID>0000006533</ID>
-                    <Bitmap>3C00</Bitmap>
-                    <Description />
-                </Cheque>
-            </ChequeList>
-        </RewardInqResult>
-    </Transaction>
-</GVPSResponse>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    <GVPSResponse>
+        <Mode />
+        <Terminal>
+            <ProvUserID>PROVAUT</ProvUserID>
+            <UserID>XXXX</UserID>
+            <ID>30691292</ID>
+            <MerchantID>3424113</MerchantID>
+        </Terminal>
+        <Customer>
+            <IPAddress>127.0.0.1</IPAddress>
+            <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+        </Customer>
+        <Order>
+            <OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
+            <GroupID />
+        </Order>
+        <Transaction>
+            <Response>
+                <Source>HOST</Source>
+                <Code>00</Code>
+                <ReasonCode>00</ReasonCode>
+                <Message>Approved</Message>
+                <ErrorMsg />
+                <SysErrMsg />
+            </Response>
+            <RetrefNum>311615674611</RetrefNum>
+            <AuthCode />
+            <BatchNum>000008</BatchNum>
+            <SequenceNum>000014</SequenceNum>
+            <ProvDate>20130426 15:34:34</ProvDate>
+            <CardNumberMasked>554960******3012</CardNumberMasked>
+            <CardHolderName />
+            <CardType>BONUS</CardType>
+            <HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
+            <HostMsgList />
+            <RewardInqResult>
+                <RewardList>
+                    <Reward>
+                        <Type>FBB</Type>
+                        <TotalAmount>148988</TotalAmount>
+                        <LastTxnGainAmount>0</LastTxnGainAmount>
+                    </Reward>
+                    <Reward>
+                        <Type>BNS</Type>
+                        <TotalAmount>4494</TotalAmount>
+                        <LastTxnGainAmount>0</LastTxnGainAmount>
+                    </Reward>
+                </RewardList>
+                <ChequeList>
+                    <Cheque>
+                        <Type>P</Type>
+                        <Amount>500</Amount>
+                        <Count>280</Count>
+                        <ExpireDate>20200101</ExpireDate>
+                        <UsageRate>0000</UsageRate>
+                        <MinTxnAmount>1</MinTxnAmount>
+                        <ID>0000006533</ID>
+                        <Bitmap>3C00</Bitmap>
+                        <Description />
+                    </Cheque>
+                </ChequeList>
+            </RewardInqResult>
+        </Transaction>
+    </GVPSResponse>
+
 
 **Başarısız İşlem Mesajı**
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<GVPSResponse>
-    <Mode>
-    </Mode>
-    <Order>
-        <OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
-        <GroupID>
-        </GroupID>
-    </Order>
-    <Transaction>
-        <Response>
-            <Source>HOST</Source>
-            <Code>54</Code>
-            <ReasonCode>54</ReasonCode>
-            <Message>Declined</Message>
-            <ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
-            <SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
-        </Response>
-        <RetrefNum>105809652540</RetrefNum>
-        <AuthCode>
-        </AuthCode>
-        <BatchNum>000574</BatchNum>
-        <SequenceNum>000510</SequenceNum>
-        <ProvDate>20110227 09:40:48</ProvDate>
-        <CardNumberMasked></CardNumberMasked>
-        <CardHolderName>HA*** YIL***</CardHolderName>
-        <HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
-        <HostMsgList>
-        </HostMsgList>
-        <RewardInqResult>
-            <RewardList>
-            </RewardList>
-            <ChequeList>
-            </ChequeList>
-        </RewardInqResult>
-    </Transaction>
-</GVPSResponse>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    <GVPSResponse>
+        <Mode>
+        </Mode>
+        <Order>
+            <OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
+            <GroupID>
+            </GroupID>
+        </Order>
+        <Transaction>
+            <Response>
+                <Source>HOST</Source>
+                <Code>54</Code>
+                <ReasonCode>54</ReasonCode>
+                <Message>Declined</Message>
+                <ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
+                <SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
+            </Response>
+            <RetrefNum>105809652540</RetrefNum>
+            <AuthCode>
+            </AuthCode>
+            <BatchNum>000574</BatchNum>
+            <SequenceNum>000510</SequenceNum>
+            <ProvDate>20110227 09:40:48</ProvDate>
+            <CardNumberMasked></CardNumberMasked>
+            <CardHolderName>HA*** YIL***</CardHolderName>
+            <HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
+            <HostMsgList>
+            </HostMsgList>
+            <RewardInqResult>
+                <RewardList>
+                </RewardList>
+                <ChequeList>
+                </ChequeList>
+            </RewardInqResult>
+        </Transaction>
+    </GVPSResponse>
+
 
  
 
@@ -2669,25 +2601,17 @@ geçilir. Kullanılan bonus kart bonuslarından  düşürülür.
 
 **İşleme Özel Alanlar**
 
- 
-
 \<RewardList\>
-
 \<Reward\>
-
 \<Type\>BNS\</Type\>
-
 \<UsedAmount\>955\</UsedAmount\>
-
 \</Reward\>
-
 \</RewardList\>
-
  
 
 Cevap mesajı satış işlemi ile aynıdır.
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
     <GVPSRequest>
         <Mode>TEST</Mode>
         <ChannelCode>S</ChannelCode>
@@ -2724,20 +2648,10 @@ Cevap mesajı satış işlemi ile aynıdır.
                 </RewardList>
         </Transaction>
     </GVPSRequest>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
- 
-
-Kart üzerindeki bonus bilgisinin alınması için kullanılan işlem tipidir.
-
  
 
 5.Örnek Projeler
 ================
-
- 
-
- 
 
 Java Örnekleri
 --------------
@@ -2750,10 +2664,7 @@ içerisindeki \_SanalPosTest\_ sınıfını çalıştırmanız gerekmektedir.
 
 Aşağıdaki linkten projeyi indirebilirsiniz:
 
- 
-
 [Sanalpos-Java-Sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Java/sanalpos-java-client>)
-
  
 
 ### CepBank
@@ -2764,11 +2675,7 @@ içerisindeki \_CepBankTest\_ sınıfını çalıştırmanız gerekmektedir.
 
 Aşağıdaki linkten projeyi indirebilirsiniz:
 
- 
-
 [CepBank-Java-Sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Java/cepbank-java-client>)
-
- 
 
 PHP Örnekleri
 -------------
@@ -2779,10 +2686,6 @@ servislerin çalıştırılmış olması gerekmektedir.
 
 [PHP
 Örnekler](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/PHP>)
-
- 
-
- 
 
 ObjectiveC Örneği
 -----------------
@@ -2795,29 +2698,19 @@ olan bir makinede açtıktan sonra proje içerisindeki xcode.proj dosyasının
 çalıştırılması yeterlidir. Projeyi çalıştırmadan önce SoapUI daki servislerin
 çalıştırılmış olması gerekmektedir.
 
- 
-
 [objectivec-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/ObjectiveC/GarantiBank%20Hackhaton>)
-
- 
 
 C\# Örnekleri
 -------------
-
- 
 
 İki proje örneği vardır. Biri sanal pos servisinin diğeri cepbank servisinin c\#
 ile nasıl çalıştırılabileceğini göstermektedir. Kodları deneyebilmek için SoapUI
 dan servisleri çalıştırmanız, aşağıdaki projeleri VisualStudi’ya import etmeniz
 ve projelerin içindeki sln dosyalarını çalıştırmanız gerekmektedir.
 
- 
-
 [cepbank-csharp-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/C%23/cepbank-csharp-client>)
 
 [sanalpos-csharp-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/C%23/sanalpos-csharp-client>)
-
- 
 
 JavaScript Örnekleri
 --------------------
@@ -2828,11 +2721,7 @@ Bir sanal pos servisinin jquery ile çağrıldığı örnek projedir. Kodu deney
 için SoapUI üzerinden Sanal Pos servislerini çalıştırmanız, ardından aşağıdaki
 linkten indireceğiniz projedeki index.html dosyasını çalıştırmanız yeterlidir.
 
- 
-
 [Sanalpos-jquery-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/JavaScript/sanalpos-jquery-client>)
-
- 
 
 ### CepBank
 
@@ -2840,11 +2729,7 @@ Bir CepBank servisinin jquery ile çağrıldığı örnek projedir. Kodu deneyeb
 için SoapUI üzerinden CepBank servislerini çalıştırmanız, ardından aşağıdaki
 linkten indireceğiniz projedeki index.html dosyasını çalıştırmanız yeterlidir.
 
- 
-
 [CepBank-jquery-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/JavaScript/cepbank-jquery-client>)
-
- 
 
 Android Örnekleri
 -----------------
@@ -2859,16 +2744,11 @@ gerekmektedir. Proje çalıştıktan sonra sanalpos ve cepbank servislerini
 çağırabilirsiniz, dönen cevaplar hem cihazın ekranına, hem de konsola
 yazdırılmaktadır.
 
- 
-
 [android-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Android/AndroidSampleProject>)
 
  
-
 6.Faydalı Araçlar
 =================
-
- 
 
 Advanced Rest Client
 --------------------
@@ -2876,8 +2756,6 @@ Advanced Rest Client
 Chrome tarayıcına eklenen bir Rest Client uygulamasıdır. Gireceğiniz bir adrese
 HTTP isteklerinin gönderilmesini ve cevabın alınmasını sağlar Menüden Eklentiler
 (Add-ons) seçilerek tarayıcıya eklenebilir.
-
- 
 
 RestClient
 ----------
@@ -2909,30 +2787,21 @@ yeterli/doğru değilse aşağıdaki JSON datası döndürülecektir.
 
  
 
-{ "errorID":"2023",
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-"exceptionInfo":"Özür dileriz, işleminizi şu anda gerçekleştiremiyoruz.
-Lütfen daha sonra tekrar deneyin.", "deviceId":null
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-}
+    { "errorID":"2023",
+        "exceptionInfo":"Özür dileriz, işleminizi şu anda gerçekleştiremiyoruz.
+        Lütfen daha sonra tekrar deneyin.", 
+        "deviceId":null
+    }
 
  
-
 SanalPos servislerini XML data gönderilerek çalışmaktadır. Eğer
 \<GVPSRequest\>\</GVPSRequest\> elementi bulunmayan bir XML datası gönderirseniz
 aşağıdaki XML’i içeren response gönderilecektir:
 
- 
 
- 
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<GVPSResponse>
-    Invalid Transaction 
-</GVPSResponse>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    <GVPSResponse>
+        Invalid Transaction 
+    </GVPSResponse>
 
  
 
@@ -2940,24 +2809,22 @@ XML’inizin formatı düzgün ise işlem tipine göre zorunlu olan alanların v
 bakılır. Eğer zorunlu alanlar gönderilmemişse aşağıdaki gibi hata açıklamalarını
 içeren response gönderilir:
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<Transaction>
-    <Response>     
-        <Source>HOST</Source>                                                              
-        <Code>30</Code>
-        <ReasonCode>30</ReasonCode>
-        <Message>Declined</Message>
-        <ErrorMsg>Mesajin Formati Hatali</ErrorMsg>
-        <SysErrMsg>Card Number Alani bos gecilemez</SysErrMsg>  
-    </Response>
-...
-</Transaction>
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    <Transaction>
+        <Response>     
+            <Source>HOST</Source>                                                              
+            <Code>30</Code>
+            <ReasonCode>30</ReasonCode>
+            <Message>Declined</Message>
+            <ErrorMsg>Mesajin Formati Hatali</ErrorMsg>
+            <SysErrMsg>Card Number Alani bos gecilemez</SysErrMsg>  
+        </Response>
+    ...
+    </Transaction>
+
 
 8.SSS
 =====
-
- 
 
 ### Soru 1: Yazdığım mobil projeden bilgisayarımda çalışan SoapUI servislerine nasıl bağlanabileceğim?
 
@@ -2966,8 +2833,6 @@ daki servisleri adresi localhost şeklinde girerek ulaşabilirsiniz. Ancak
 denemelerinizi cep telefonu üzerinden yapıyorsanız bilgisayarınız ile cep
 telefonunuzu aynı network’e bağlamanız ve cep telefonundaki uygulamaya sunucu
 adresi olarak makinenizin IP adresini girmeniz gerekmektedir.
-
- 
 
 ### Soru 2: Servisleri yazdığım koddan denediğimde hata alıyorum, sorunun serviste mi benim kodumda mı olduğunu nasıl anlayabilirim?
 
