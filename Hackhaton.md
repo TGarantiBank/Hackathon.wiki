@@ -2262,7 +2262,7 @@ Kapama, Ön otorizasyon yapılan bir işlemin kapamasının yapılabilmesi için
 kullanılan işlem tipidir.
 
 "postauth" işlem tipi ile gönderimi yapılır. Kapaması yapılacak siparişin,
-orderID si ve kapama yapılacak tutarın yollanması zorunludur. Ön oto tutarının
+orderID si ve kapama yapılacak tutarın yollanması zorunludur. Ön otorizasyon tutarının
 üstünde veya altında kapama işlemi yapılabilir. Bu durum için işyeri üzerindeki
 parametrelerin az ya da fazla kapamaya göre ayarlanması gereklidir.
 
@@ -2270,8 +2270,35 @@ parametrelerin az ya da fazla kapamaya göre ayarlanması gereklidir.
 yapılacak sipariş numarası yollanmalıdır.  Amount alanında kapama tutarı
 gönderilir.
 
-    \<OrderID\>SIST2FE2A2B9F4834E43947704B5E1C806CB\</OrderID\>
-    \<Type\>postauth\</Type\> \<Amount\>1000\</Amount\> 
+    <OrderID\>SIST2FE2A2B9F4834E43947704B5E1C806CB\</OrderID\>
+    <Type\>postauth\</Type\> 
+    <Amount\>1000\</Amount\> 
+
+Kapama işlemi örnek mesaj yapısı:
+
+    <GVPSRequest>
+        <Mode>TEST</Mode>
+        <Version>v0.1</Version>
+        <Terminal>
+            <ProvUserID>PROVAUT</ProvUserID>
+            <HashData>F17A6340B7FDCD1C027895A7842BDB69EF9381D0</HashData>
+            <UserID>DENE</UserID>
+            <ID>111995</ID>
+            <MerchantID>600218</MerchantID>
+        </Terminal>
+        <Customer>
+            <IPAddress>10.242.8.201</IPAddress>
+        </Customer>
+        <Order>
+            <OrderID>SIST2FE2A2B9F4834E43947704B5E1C806CB</OrderID>
+        </Order>
+        <Transaction>
+            <Type>postauth</Type>
+            <Amount>1000</Amount>
+            <CurrencyCode>949</CurrencyCode>
+            <OriginalRetrefNum>105811652549</OriginalRetrefNum>
+        </Transaction>
+    </GVPSRequest>
 
 Cevap mesajı satış işlemi ile aynıdır.
 
