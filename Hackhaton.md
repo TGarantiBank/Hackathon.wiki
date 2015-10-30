@@ -2338,7 +2338,7 @@ Cevap mesajı satış işlemi ile aynıdır.
 iptal edilmesi gerekiyorsa yapılması gereken işlem iadedir.
 
 İptal işleminin iptali yoktur. Bu sebeple yanlışlıkla bir iptal yapılırsa bu
-durumda ipal edilen işlemin tekrar yaptırılması gerekmektedir.
+durumda iptal edilen işlemin tekrar yaptırılması gerekmektedir.
 
 **Zorunlu alanlar**
 
@@ -2486,70 +2486,70 @@ Bonus sorgulama işlemi ile işlem yapılan kartta var olan tüm ödül tipleri 
 Satış işlemi ile aynı yapıdadır. Sadece işlem tipi alanında sales yerine
 “rewardinq” ifadesinin yollanması gerekir.
 
-\<Type\>rewardinq\</Type\>
+    <Type\>rewardinq\</Type\>
 
 Sorgulama sonucunda “RewardInqResult” alanında kartta var BNS, FBB bonus
 miktarları ayrıca çek tanımı varsa tanımlı olan çekler döner.
 
-Amount alanı boş gönderilmemelidir. Minimun 1 değerinin gönderilmesi
+Amount alanı boş gönderilmemelidir. Minimum 1 değerinin gönderilmesi
 gerekmektedir.
 
 **İstek Mesajı**
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<GVPSRequest>
-    <Mode>PROD</Mode>
-    <Version>v0.01</Version>
-    <ChannelCode></ChannelCode>
-    <Terminal>
-        <ProvUserID>PROVAUT</ProvUserID>
-        <HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
-        <UserID>XXXX</UserID>
-        <ID>30691292</ID>
-        <MerchantID>3424113</MerchantID>
-    </Terminal>
-    <Customer>
-        <IPAddress>127.0.0.1</IPAddress>
-        <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
-    </Customer>
-    <Card>
-        <Number>5549609023403012</Number>
-        <ExpireDate>1015</ExpireDate>
-        <CVV2>788</CVV2>
-    </Card>
-    <Order>
-        <OrderID></OrderID>
-        <GroupID></GroupID>
-        <AddressList>
-            <Address>
-                <Type>S</Type>
-                <Name></Name>
-                <LastName></LastName>
-                <Company></Company>
-                <Text></Text>
-                <District></District>
-                <City></City>
-                <PostalCode></PostalCode>
-                <Country></Country>
-                <PhoneNumber></PhoneNumber>
-            </Address>
-        </AddressList>
-    </Order>
-    <Transaction>
-        <Type>rewardinq</Type>
-        <InstallmentCnt></InstallmentCnt>
-        <Amount>1</Amount>
-        <CurrencyCode>949</CurrencyCode>
-        <CardholderPresentCode>0</CardholderPresentCode>
-        <MotoInd>N</MotoInd>
-        <Secure3D>
-            <AuthenticationCode></AuthenticationCode>
-            <SecurityLevel></SecurityLevel>
-            <TxnID></TxnID>
-            <Md></Md>
-        </Secure3D>
-    </Transaction>
-</GVPSRequest>
+    <GVPSRequest>
+        <Mode>PROD</Mode>
+        <Version>v0.01</Version>
+        <ChannelCode></ChannelCode>
+        <Terminal>
+            <ProvUserID>PROVAUT</ProvUserID>
+            <HashData>0924EF116070EE8381CFFC1C6BA670E585CF273E</HashData>
+            <UserID>XXXX</UserID>
+            <ID>30691292</ID>
+            <MerchantID>3424113</MerchantID>
+        </Terminal>
+        <Customer>
+            <IPAddress>127.0.0.1</IPAddress>
+            <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+        </Customer>
+        <Card>
+            <Number>5549609023403012</Number>
+            <ExpireDate>1015</ExpireDate>
+            <CVV2>788</CVV2>
+        </Card>
+        <Order>
+            <OrderID></OrderID>
+            <GroupID></GroupID>
+            <AddressList>
+                <Address>
+                    <Type>S</Type>
+                    <Name></Name>
+                    <LastName></LastName>
+                    <Company></Company>
+                    <Text></Text>
+                    <District></District>
+                    <City></City>
+                    <PostalCode></PostalCode>
+                    <Country></Country>
+                    <PhoneNumber></PhoneNumber>
+                </Address>
+            </AddressList>
+        </Order>
+        <Transaction>
+            <Type>rewardinq</Type>
+            <InstallmentCnt></InstallmentCnt>
+            <Amount>1</Amount>
+            <CurrencyCode>949</CurrencyCode>
+            <CardholderPresentCode>0</CardholderPresentCode>
+            <MotoInd>N</MotoInd>
+            <Secure3D>
+                <AuthenticationCode></AuthenticationCode>
+                <SecurityLevel></SecurityLevel>
+                <TxnID></TxnID>
+                <Md></Md>
+            </Secure3D>
+        </Transaction>
+    </GVPSRequest>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
@@ -2557,111 +2557,111 @@ gerekmektedir.
 **Başarılı İşlem Mesajı**
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<GVPSResponse>
-    <Mode />
-    <Terminal>
-        <ProvUserID>PROVAUT</ProvUserID>
-        <UserID>XXXX</UserID>
-        <ID>30691292</ID>
-        <MerchantID>3424113</MerchantID>
-    </Terminal>
-    <Customer>
-        <IPAddress>127.0.0.1</IPAddress>
-        <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
-    </Customer>
-    <Order>
-        <OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
-        <GroupID />
-    </Order>
-    <Transaction>
-        <Response>
-            <Source>HOST</Source>
-            <Code>00</Code>
-            <ReasonCode>00</ReasonCode>
-            <Message>Approved</Message>
-            <ErrorMsg />
-            <SysErrMsg />
-        </Response>
-        <RetrefNum>311615674611</RetrefNum>
-        <AuthCode />
-        <BatchNum>000008</BatchNum>
-        <SequenceNum>000014</SequenceNum>
-        <ProvDate>20130426 15:34:34</ProvDate>
-        <CardNumberMasked>554960******3012</CardNumberMasked>
-        <CardHolderName />
-        <CardType>BONUS</CardType>
-        <HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
-        <HostMsgList />
-        <RewardInqResult>
-            <RewardList>
-                <Reward>
-                    <Type>FBB</Type>
-                    <TotalAmount>148988</TotalAmount>
-                    <LastTxnGainAmount>0</LastTxnGainAmount>
-                </Reward>
-                <Reward>
-                    <Type>BNS</Type>
-                    <TotalAmount>4494</TotalAmount>
-                    <LastTxnGainAmount>0</LastTxnGainAmount>
-                </Reward>
-            </RewardList>
-            <ChequeList>
-                <Cheque>
-                    <Type>P</Type>
-                    <Amount>500</Amount>
-                    <Count>280</Count>
-                    <ExpireDate>20200101</ExpireDate>
-                    <UsageRate>0000</UsageRate>
-                    <MinTxnAmount>1</MinTxnAmount>
-                    <ID>0000006533</ID>
-                    <Bitmap>3C00</Bitmap>
-                    <Description />
-                </Cheque>
-            </ChequeList>
-        </RewardInqResult>
-    </Transaction>
-</GVPSResponse>
+    <GVPSResponse>
+        <Mode />
+        <Terminal>
+            <ProvUserID>PROVAUT</ProvUserID>
+            <UserID>XXXX</UserID>
+            <ID>30691292</ID>
+            <MerchantID>3424113</MerchantID>
+        </Terminal>
+        <Customer>
+            <IPAddress>127.0.0.1</IPAddress>
+            <EmailAddress>eticaret@garanti.com.tr</EmailAddress>
+        </Customer>
+        <Order>
+            <OrderID>SISTB2B7F49CDC5A44C6AFC3540689820D9F</OrderID>
+            <GroupID />
+        </Order>
+        <Transaction>
+            <Response>
+                <Source>HOST</Source>
+                <Code>00</Code>
+                <ReasonCode>00</ReasonCode>
+                <Message>Approved</Message>
+                <ErrorMsg />
+                <SysErrMsg />
+            </Response>
+            <RetrefNum>311615674611</RetrefNum>
+            <AuthCode />
+            <BatchNum>000008</BatchNum>
+            <SequenceNum>000014</SequenceNum>
+            <ProvDate>20130426 15:34:34</ProvDate>
+            <CardNumberMasked>554960******3012</CardNumberMasked>
+            <CardHolderName />
+            <CardType>BONUS</CardType>
+            <HashData>B33E3CEFC099ADA1F18234E39E2B5A12C45A4702</HashData>
+            <HostMsgList />
+            <RewardInqResult>
+                <RewardList>
+                    <Reward>
+                        <Type>FBB</Type>
+                        <TotalAmount>148988</TotalAmount>
+                        <LastTxnGainAmount>0</LastTxnGainAmount>
+                    </Reward>
+                    <Reward>
+                        <Type>BNS</Type>
+                        <TotalAmount>4494</TotalAmount>
+                        <LastTxnGainAmount>0</LastTxnGainAmount>
+                    </Reward>
+                </RewardList>
+                <ChequeList>
+                    <Cheque>
+                        <Type>P</Type>
+                        <Amount>500</Amount>
+                        <Count>280</Count>
+                        <ExpireDate>20200101</ExpireDate>
+                        <UsageRate>0000</UsageRate>
+                        <MinTxnAmount>1</MinTxnAmount>
+                        <ID>0000006533</ID>
+                        <Bitmap>3C00</Bitmap>
+                        <Description />
+                    </Cheque>
+                </ChequeList>
+            </RewardInqResult>
+        </Transaction>
+    </GVPSResponse>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Başarısız İşlem Mesajı**
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<GVPSResponse>
-    <Mode>
-    </Mode>
-    <Order>
-        <OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
-        <GroupID>
-        </GroupID>
-    </Order>
-    <Transaction>
-        <Response>
-            <Source>HOST</Source>
-            <Code>54</Code>
-            <ReasonCode>54</ReasonCode>
-            <Message>Declined</Message>
-            <ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
-            <SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
-        </Response>
-        <RetrefNum>105809652540</RetrefNum>
-        <AuthCode>
-        </AuthCode>
-        <BatchNum>000574</BatchNum>
-        <SequenceNum>000510</SequenceNum>
-        <ProvDate>20110227 09:40:48</ProvDate>
-        <CardNumberMasked></CardNumberMasked>
-        <CardHolderName>HA*** YIL***</CardHolderName>
-        <HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
-        <HostMsgList>
-        </HostMsgList>
-        <RewardInqResult>
-            <RewardList>
-            </RewardList>
-            <ChequeList>
-            </ChequeList>
-        </RewardInqResult>
-    </Transaction>
-</GVPSResponse>
+    <GVPSResponse>
+        <Mode>
+        </Mode>
+        <Order>
+            <OrderID>SISTE20C15E38F1446AF92DABFB4059E87F6</OrderID>
+            <GroupID>
+            </GroupID>
+        </Order>
+        <Transaction>
+            <Response>
+                <Source>HOST</Source>
+                <Code>54</Code>
+                <ReasonCode>54</ReasonCode>
+                <Message>Declined</Message>
+                <ErrorMsg>Isleminizi gerceklestiremiyoruz.Tekrar deneyiniz</ErrorMsg>
+                <SysErrMsg>SON KULLANMA TARIHI HATALI</SysErrMsg>
+            </Response>
+            <RetrefNum>105809652540</RetrefNum>
+            <AuthCode>
+            </AuthCode>
+            <BatchNum>000574</BatchNum>
+            <SequenceNum>000510</SequenceNum>
+            <ProvDate>20110227 09:40:48</ProvDate>
+            <CardNumberMasked></CardNumberMasked>
+            <CardHolderName>HA*** YIL***</CardHolderName>
+            <HashData>8D8E2BE7FC080AD985CA0506C50479035FC2C206</HashData>
+            <HostMsgList>
+            </HostMsgList>
+            <RewardInqResult>
+                <RewardList>
+                </RewardList>
+                <ChequeList>
+                </ChequeList>
+            </RewardInqResult>
+        </Transaction>
+    </GVPSResponse>
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
  
