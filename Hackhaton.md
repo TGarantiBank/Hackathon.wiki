@@ -2834,7 +2834,8 @@ yazdırılmaktadır.
 
 [android-sample](<https://github.com/TGarantiBank/Hackathon/tree/master/%C3%96rnek%20Projeler/Android/AndroidSampleProject>)
 
-  6.Faydalı Araçlar =================
+6.Faydalı Araçlar
+=================
 
 Advanced Rest Client
 --------------------
