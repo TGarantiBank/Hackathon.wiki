@@ -1996,32 +1996,32 @@ gönderilmesi gerekmektedir.
 **İstek Mesajı**
 
 
-   <GVPSRequest>
-        <Mode>TEST</Mode>
-        <ChannelCode>S</ChannelCode>
-        <Version>v0.1</Version>
-        <Terminal>
-            <ProvUserID>PROVAUT</ProvUserID>
-            <HashData>D39B6417E0387F90F261D93805FA84F6CB3F9B</HashData>
-            <UserID>DENE</UserID>
-            <ID>111995</ID>
-            <MerchantID>600218</MerchantID>
-        </Terminal>
-        <Customer>
-            <IPAddress>10.242.8.201</IPAddress>
-            <EmailAddress>default@none.mail</EmailAddress>
-        </Customer>
-        <Card>
-            <Number>467293******8011</Number>
-            <ExpireDate>1212</ExpireDate>
-            <CVV2></CVV2>
-        </Card>
-        <Transaction>
-            <Type>sales</Type>
-            <Amount>1100</Amount>
-            <CurrencyCode>949</CurrencyCode>
-            <MotoInd>N</MotoInd>
-        </Transaction>
+    <GVPSRequest>
+            <Mode>TEST</Mode>
+            <ChannelCode>S</ChannelCode>
+            <Version>v0.1</Version>
+            <Terminal>
+                <ProvUserID>PROVAUT</ProvUserID>
+                <HashData>D39B6417E0387F90F261D93805FA84F6CB3F9B</HashData>
+                <UserID>DENE</UserID>
+                <ID>111995</ID>
+                <MerchantID>600218</MerchantID>
+            </Terminal>
+            <Customer>
+                <IPAddress>10.242.8.201</IPAddress>
+                <EmailAddress>default@none.mail</EmailAddress>
+            </Customer>
+            <Card>
+                <Number>467293******8011</Number>
+                <ExpireDate>1212</ExpireDate>
+                <CVV2></CVV2>
+            </Card>
+            <Transaction>
+                <Type>sales</Type>
+                <Amount>1100</Amount>
+                <CurrencyCode>949</CurrencyCode>
+                <MotoInd>N</MotoInd>
+            </Transaction>
     </GVPSRequest>
 
 
