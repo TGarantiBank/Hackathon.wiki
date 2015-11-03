@@ -1281,7 +1281,7 @@ Normal SanalPoS işlemleri için ;
 
  
 
-<http://sanalposprov.garanti.com.tr/VPServlet>
+<https://sanalposprov.garanti.com.tr/VPServlet>
 
  
 
