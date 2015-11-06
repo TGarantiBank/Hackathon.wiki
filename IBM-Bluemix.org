@@ -1,0 +1,23 @@
+Uygulamalarını bulut üzerinden geliştirmek isteyen katılımcılar, IBM Bluemix platformu üzerinden Garanti Bankası servislerini kullanabilirler.
+
+*API'ların Bluemix üzerinden kullanımı*
+
+CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanabilirsiniz.
+
+
+|       *API*            |                *Birincil URL*                                |      *Yedek URL*  |
+|ATM Şube Arama          |[[https://cepbankmobile.mybluemix.net/getAtmInfo]]            | 
+|Bakiye Sorgulama        |[[https://cepbankmobile.mybluemix.net/inquiryBalance]]        |
+|Hareket Listesi         |[[https://cepbankmobile.mybluemix.net/getActivities]]         |
+|Kart Borcu Ödeme        |[[https://cepbankmobile.mybluemix.net/cardPayment]]           | 
+|Para Gönder             |[[https://cepbankmobile.mybluemix.net/sendMoneyToPhone]]      |
+|Para Gönder İptal       |[[https://cepbankmobile.mybluemix.net/cancelSentMoney]]       |
+|Para İsteme             |[[https://cepbankmobile.mybluemix.net/requestMoney]]          |
+|Para İsteme Onay        |[[https://cepbankmobile.mybluemix.net/confirmRequestedMoney]] |
+|Para İsteme İptal       |[[https://cepbankmobile.mybluemix.net/cancelRequestedMoney]]  |
+|TL Yükleme              |[[https://cepbankmobile.mybluemix.net/gsmTLTopUpFromAccount]] |
+|Döviz Kurları           |[[https://cepbankmobile.mybluemix.net/getCurrency]]           |
+|Piyasa Bilgileri        |[[https://cepbankmobile.mybluemix.net/getMarket]]             |
+|Kredi Lead              |[[https://cepbankmobile.mybluemix.net/creditLead]]            |
+|Kredi Kart Lead         |[[https://cepbankmobile.mybluemix.net/creditCardLead]]        |
+|QR ile Para Çekme       |[[https://cepbankmobile.mybluemix.net/qrWithdrawMoney]]       |
