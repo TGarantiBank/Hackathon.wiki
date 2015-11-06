@@ -5,8 +5,8 @@ Uygulamalarını bulut üzerinden geliştirmek isteyen katılımcılar, IBM Blue
 CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanabilirsiniz.
 
 
-|       *API*            |                *Birincil URL*                                |      *Yedek URL*  |
-|ATM Şube Arama          |[[https://cepbankmobile.mybluemix.net/getAtmInfo]]            | 
+|       *API*            |                *Birincil URL*                                |
+|ATM Şube Arama          |[[https://cepbankmobile.mybluemix.net/getAtmInfo]]            |
 |Bakiye Sorgulama        |[[https://cepbankmobile.mybluemix.net/inquiryBalance]]        |
 |Hareket Listesi         |[[https://cepbankmobile.mybluemix.net/getActivities]]         |
 |Kart Borcu Ödeme        |[[https://cepbankmobile.mybluemix.net/cardPayment]]           | 
@@ -21,3 +21,22 @@ CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanab
 |Kredi Lead              |[[https://cepbankmobile.mybluemix.net/creditLead]]            |
 |Kredi Kart Lead         |[[https://cepbankmobile.mybluemix.net/creditCardLead]]        |
 |QR ile Para Çekme       |[[https://cepbankmobile.mybluemix.net/qrWithdrawMoney]]       |
+
+
+
+|    *API*               |               *Yedek URL*                                    |
+|ATM Şube Arama          |[[https://cepbankmobile.eu-gb.mybluemix.net/getAtmInfo]]      |
+|Bakiye Sorgulama        |[[https://cepbankmobile.eu-gb.mybluemix.net/inquiryBalance]]  |
+|Hareket Listesi         |[[https://cepbankmobile.eu-gb.mybluemix.net/getActivities]]   |
+|Kart Borcu Ödeme        |[[https://cepbankmobile.eu-gb.mybluemix.net/cardPayment]]     |
+|Para Gönder             |[[https://cepbankmobile.eu-gb.mybluemix.net/sendMoneyToPhone]]|
+|Para Gönder İptal       |[[https://cepbankmobile.eu-gb.mybluemix.net/cancelSentMoney]] |
+|Para İsteme             |[[https://cepbankmobile.eu-gb.mybluemix.net/requestMoney]]    |
+|Para İsteme Onay        |[[https://cepbankmobile.eu-gb.mybluemix.net/confirmRequestedMoney]] |
+|Para İsteme İptal       |[[https://cepbankmobile.eu-gb.mybluemix.net/cancelRequestedMoney]] |
+|TL Yükleme              |[[https://cepbankmobile.eu-gb.mybluemix.net/gsmTLTopUpFromAccount]] |
+|Döviz Kurları           |[[https://cepbankmobile.eu.gb.mybluemix.net/getCurrency]] |
+|Piyasa Bilgileri        |[[https://cepbankmobile.eu-gb.mybluemix.net/getMarket]]   |
+|Kredi Lead              |[[https://cepbankmobile.eu-gb.mybluemix.net/creditLead]]  |
+|Kredi Kartı Lead        |[[https://cepbankmobile.eu-gb.mybluemix.net/creditCardLead]] |
+|QR ile Para Çekme       |[[https://cepbankmobile.eu-gb.mybluemix.net/qrWithdrwaMoney]] |
