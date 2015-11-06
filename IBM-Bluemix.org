@@ -40,3 +40,11 @@ CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanab
 |Kredi Lead              |[[https://cepbankmobile.eu-gb.mybluemix.net/creditLead]]               |
 |Kredi Kartı Lead        |[[https://cepbankmobile.eu-gb.mybluemix.net/creditCardLead]]           |
 |QR ile Para Çekme       |[[https://cepbankmobile.eu-gb.mybluemix.net/qrWithdrawMoney]]          |
+
+
+*Örnek Kullanım:*
++ Döviz Kurları Görüntüleme:
+[[https://raw.githubusercontent.com/TGarantiBank/Hackhaton/master/Wiki/IBM%20Bluemix%20Assets/ibmBluemix_getCurrency.png]]
+
++  Bakiye Görüntüleme:
+[[https://raw.githubusercontent.com/TGarantiBank/Hackathon/master/Wiki/IBM%20Bluemix%20Assets/ibmBluemix_inquiryBalance.png]]
