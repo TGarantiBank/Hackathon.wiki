@@ -35,7 +35,7 @@ CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanab
 |Para İsteme Onay        |[[https://cepbankmobile.eu-gb.mybluemix.net/confirmRequestedMoney]] |
 |Para İsteme İptal       |[[https://cepbankmobile.eu-gb.mybluemix.net/cancelRequestedMoney]]  |
 |TL Yükleme              |[[https://cepbankmobile.eu-gb.mybluemix.net/gsmTLTopUpFromAccount]] |
-|Döviz Kurları           |[[https://cepbankmobile.eu.gb.mybluemix.net/getCurrency]]           |
+|Döviz Kurları           |[[https://cepbankmobile.eu-gb.mybluemix.net/getCurrency]]           |
 |Piyasa Bilgileri        |[[https://cepbankmobile.eu-gb.mybluemix.net/getMarket]]             |
 |Kredi Lead              |[[https://cepbankmobile.eu-gb.mybluemix.net/creditLead]]            |
 |Kredi Kartı Lead        |[[https://cepbankmobile.eu-gb.mybluemix.net/creditCardLead]]        |
