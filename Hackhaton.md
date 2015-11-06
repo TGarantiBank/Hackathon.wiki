@@ -163,38 +163,38 @@ telefon numarasının bilinmesi yeterlidir.
 CepBank uygulaması ile iPhone Cep Şubesi, Android Cep Şubesi, SMS ( 3333
 ),İnternet bankacılığı, ATM kanallarından para gönderimi yapılabilir.
 
-Hackathon kapsamında kullanabileceğiniz CepBank kapsamında yer alan servisler
-aşağıda verilmiştir:
+Hackathon kapsamında kullanabileceğiniz servisler aşağıda verilmiştir:
 
  
 
 -   Cüzdan uygulamaları için CepBank servisleri
 
-    1.  Para Gönder
+    -   Para Gönder
 
-    2.  İptal Et
+    -   İptal Et
 
-    3.  Hareket Listele
+    -   Hareket Listele
 
-    4.  Para İste
+    -   Para İste TL yükleme
 
--   QR ile para çekme servisi
+    -   Kart borcu ödeme
 
--   ATM/Şube arama servisi
+    -   Bakiye Sorgulama
 
--   Piyasa bilgileri/döviz kurları servisi
+    -   ATM/Şube arama servisi
 
--   Kredi başvuru servisi
+-   Diğer Servisler
 
--   Kredi kartı başvuru servisi
+      i.   QR ile para çekme servisi
 
--   TL yükleme
+     ii.   Piyasa bilgileri/döviz kurları servisi
 
--   Kart borcu ödeme
+    iii.   Kredi başvuru servisi
 
--   Bakiye Sorgulama
+     iv.   Kredi kartı başvuru servisi
 
- 
+
+
 
 Servislerin tamamı JSON objeleri ile çalışmaktadır. Bazı servislere input
 gönderilmemesi gerekmektedir.
