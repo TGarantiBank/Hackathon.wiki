@@ -6,4 +6,4 @@ Structure Developer Sayfası: http://structure.io/developers
 
 Unity Örneği: http://forums.structure.io/t/announcing-structure-sdk-0-5-3-featuring-much-improved-unity-support/4496
 
-Sensörlerin kullanımına ilişkin daha detaylı bilgiye [Structure Read Me](https://github.com/TGarantiBank/Hackathon/tree/master/Wiki/Structure%20Wiki%20Assets) dökümanından ulaşabilirsiniz.
+Sensörlerin kullanımına ilişkin daha detaylı bilgiye [Structure ReadMe](https://github.com/TGarantiBank/Hackathon/tree/master/Wiki/Structure%20Wiki%20Assets) dökümanından ulaşabilirsiniz.
