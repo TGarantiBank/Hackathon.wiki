@@ -2,7 +2,7 @@ Uygulamalarını bulut üzerinden geliştirmek isteyen katılımcılar, IBM Blue
 
 *API'ların Bluemix üzerinden kullanımı*
 
-CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanabilirsiniz.
++ CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanabilirsiniz.
 
 
 |       *API*            |                *Birincil URL*                                |
@@ -48,3 +48,8 @@ CepBank Mobile API'lerine erişim sağlamak için aşağıdaki URL'leri kullanab
 
 +  Bakiye Görüntüleme:
 [[https://raw.githubusercontent.com/TGarantiBank/Hackathon/master/Wiki/IBM%20Bluemix%20Assets/ibmBluemix_inquiryBalance.png]]
+
+
++ Sanal POS API'lerine erişim sağlamak için aşağıdaki URL'leri kullanabilirsiniz.
+|                *Birincil URL*     |   *Yedek Url* |
+|http://garanti-sanalpos.mybluemix.net/VPServlet | http://garanti-sanalpos.eu-gb.mybluemix.net/VPServlet |
