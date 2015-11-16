@@ -51,5 +51,8 @@ Uygulamalarını bulut üzerinden geliştirmek isteyen katılımcılar, IBM Blue
 
 
 + Sanal POS API'lerine erişim sağlamak için aşağıdaki URL'leri kullanabilirsiniz.
++ Sanal POS için XML formatında kullancağınız örnek requestlere [[https://github.com/TGarantiBank/Hackathon/wiki/Hackhaton#411-standart-alanlar][Sanal POS Requets Örnekleri]] linkinden ulaşabilirsiniz.
+
+
 |                *Birincil URL*     |   *Yedek Url* |
 |http://garanti-sanalpos.mybluemix.net/VPServlet | http://garanti-sanalpos.eu-gb.mybluemix.net/VPServlet |
