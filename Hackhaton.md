@@ -1322,7 +1322,7 @@ ulaşabilirsiniz.
 
  
 
-###4.1 SanalPoS Mesajlaşma Yapısı
+[4.1 SanalPoS Mesajlaşma Yapısı](https://github.com/TGarantiBank/Hackathon/wiki/Hackhaton#41-sanalpos-mesajla%C5%9Fma-yap%C4%B1s%C4%B1)
 ------------------------------
 
 SanalPoS işlemlerinde Garanti’nin provizyon adresine hazırlanacak bir XML
