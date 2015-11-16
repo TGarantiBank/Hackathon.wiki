@@ -1322,7 +1322,7 @@ ulaşabilirsiniz.
 
  
 
-4.1 SanalPoS Mesajlaşma Yapısı
+###4.1 SanalPoS Mesajlaşma Yapısı
 ------------------------------
 
 SanalPoS işlemlerinde Garanti’nin provizyon adresine hazırlanacak bir XML
