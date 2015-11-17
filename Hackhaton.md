@@ -1559,7 +1559,7 @@ Tüm parametreler ve bulundukları alanlar aşağı da yer almaktadır.
 
  
 
-VPOSRequest içerisinde her işlem için doğdurulması gereken alanlar;
+VPOSRequest içerisinde her işlem için doldurulması gereken alanlar;
 
  
 
