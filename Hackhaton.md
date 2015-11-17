@@ -14,8 +14,8 @@ Başvuru ve detay bilgi için: <https://hackathon.garanti.com.tr/>
 2. Geliştirme Ortamı Hazırlıkları
 =================================
 
-Fikrinizi geliştireceğiniz projede Garanti Bankası servislerini kullanmanız
-gerekecektir. Bu amaçla size bankamızın servislerini simüle ettiğimiz bir servis
+Fikrinizi geliştireceğiniz projede Garanti Bankası servislerini kullanabilirsiniz.
+Bu amaçla size bankamızın servislerini simüle ettiğimiz bir servis
 alt yapısı sağlamaktayız. Kullanım kolaylığı sağlayabilmek için, sistemi kendi
 bilgisayarınızdan çalıştırabileceğiniz şekilde ayarladık. SoapUI uygulamasını
 kurarak ve aşağıdaki yönergeleri inceleyecek servis alt yapımızı bilgisayarınıza
