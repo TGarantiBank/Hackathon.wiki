@@ -2917,7 +2917,7 @@ içeren response gönderilir:
 
 ### Soru 1: Yazdığım mobil projeden bilgisayarımda çalışan SoapUI servislerine nasıl bağlanabileceğim?
 
-**Cevap :** Eğer mobil uygulamanızı similatör üzerinden çalıştırıyorsanız SoapUI
+**Cevap :** Eğer mobil uygulamanızı simülatör üzerinden çalıştırıyorsanız SoapUI
 daki servisleri adresi localhost şeklinde girerek ulaşabilirsiniz. Ancak
 denemelerinizi cep telefonu üzerinden yapıyorsanız bilgisayarınız ile cep
 telefonunuzu aynı network’e bağlamanız ve cep telefonundaki uygulamaya sunucu
