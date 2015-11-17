@@ -18,7 +18,7 @@ Fikrinizi geliştireceğiniz projede Garanti Bankası servislerini kullanabilirs
 Bu amaçla size bankamızın servislerini simüle ettiğimiz bir servis
 alt yapısı sağlamaktayız. Kullanım kolaylığı sağlayabilmek için, sistemi kendi
 bilgisayarınızdan çalıştırabileceğiniz şekilde ayarladık. SoapUI uygulamasını
-kurarak ve aşağıdaki yönergeleri inceleyecek servis alt yapımızı bilgisayarınıza
+kurarak ve aşağıdaki yönergeleri inceleyerek servis alt yapımızı bilgisayarınıza
 kurabilirsiniz.
 
 SoapUI Nedir?
