@@ -1934,7 +1934,7 @@ alandır.
 Satış
 -----
 
-Satış; işlem tutarının karta peşin veya gönderilen taksit satısına bölünerek
+Satış; işlem tutarının karta peşin veya gönderilen taksit sayısına bölünerek
 borç geçilmesini sağlayan provizyon işlemidir.
 
 İşlem tipinin "sales" olarak gelmesi gerekmektedir.
